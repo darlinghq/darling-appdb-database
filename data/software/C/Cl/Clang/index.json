@@ -1,0 +1,13 @@
+{
+	"name": "Clang",
+	"links": {
+		"product": "https://clang.llvm.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
