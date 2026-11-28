@@ -1,0 +1,13 @@
+{
+	"name": "Ruby",
+	"links": {
+		"product": "https://www.ruby-lang.org/en/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}

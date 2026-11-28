@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "Ruby 4.0.10 successfully runs on Darling (macOS 11.7.4, x86_64).\n\nThe following tests were successfully completed:\n\nRuby interpreter execution and basic calculations.\n\nJSON and YAML serialization and parsing.\n\nZlib compression and decompression.\n\nOpenSSL RSA key generation and digital signature verification.\n\nSHA-256 digest calculation.\n\nFile read and write operations.\n\nRuby subprocess execution.\n\nConcurrent threads.\n\nLocal TCP socket communication.\n\nNative C extension compilation, linking and loading.\n\nHTTPS requests using Net::HTTP.\n\nTLS 1.3 negotiation, SNI and X.509 certificate verification.\n\nSuccessful HTTP 200 response from www.ruby-lang.org.\n\nA native Ruby extension was successfully compiled with Clang 15.0.1 and loaded as a Mach-O x86_64 bundle.\n\nKnown limitation: DNS resolution showed intermittent problems when used through Net::HTTP. HTTPS functionality was successfully verified by fixing the destination IP while preserving hostname verification and SNI.\n\nThe tested environment is Darling, not a native macOS installation.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
