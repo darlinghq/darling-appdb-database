@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "Clang 15.0.1 successfully runs on Darling (macOS 11.7.4, x86_64).\n\nThe official precompiled LLVM/Clang package for macOS Intel was downloaded and verified using its SHA-256 checksum.\n\nThe following tests were successfully completed:\n\nClang executable startup and version identification.\n\nx86_64-apple-darwin20.6.0 target recognition.\n\nC source compilation.\n\nMach-O x86_64 executable generation.\n\nLinking against the Darling system libraries.\n\nSuccessful execution of the generated native executable.\n\nCompilation and linking of a Ruby native C extension.\n\nSuccessful loading and execution of the compiled Ruby extension.\n\nThe compiler successfully generated a native executable that ran inside Darling.\n\nThe package was extracted into an isolated staging directory, without replacing the original Apple Clang 9 installation or modifying system compiler files.\n\nKnown limitations: Full LLVM toolchain compatibility has not yet been tested. The successful tests cover Clang compilation, linking and execution, including a real Ruby native extension build.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
