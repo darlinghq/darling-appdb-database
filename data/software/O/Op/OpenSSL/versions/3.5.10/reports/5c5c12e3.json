@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "OpenSSL 3.5.10 was successfully compiled and installed under Darling running on Debian Linux.\n\nBuild environment:\n\nTarget: darwin64-x86_64-cc\n\nCompiler: Apple LLVM 9.0.0 (Clang)\n\nBuild configuration: shared, no-asm, no-tests\n\nInstallation prefix: /Users/francione/opt/openssl\n\nVerified functionality:\n\nOpenSSL executable starts and reports version 3.5.10.\n\nShared libraries libssl and libcrypto are installed and load successfully.\n\nOpenSSL headers and development files are installed.\n\nLegacy provider is installed.\n\nA separately compiled curl 8.14.1 successfully links against this OpenSSL installation.\n\nHTTPS connections using the OpenSSL backend succeed.\n\nTLS 1.3 negotiation and certificate verification were successfully tested.\n\nThe OpenSSL installation is isolated under the user's home directory and does not replace system libraries.\n\nCompatibility assessment: OpenSSL appears to work well for the tested command-line, shared-library loading and TLS use cases. The Silver rating reflects successful practical integration with curl and verified HTTPS operation. The complete OpenSSL test suite was not run, so broader cryptographic compatibility remains unverified.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
