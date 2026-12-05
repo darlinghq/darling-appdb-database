@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "Git 2.56.1 (Dugite Native macOS x64 build) was tested under Darling on Darwin 20.6.0 (x86_64). Version reporting, local repository operations, commits, branches, merge, tags, stash, local push/fetch, fsck, shallow HTTPS clone, and GitHub ls-remote passed. This build requires a wrapper to set GIT_EXEC_PATH and GIT_TEMPLATE_DIR; automatic maintenance is disabled in the wrapper. Direct execution does not locate the HTTPS remote helper. This is an application-oriented build used by GitHub Desktop, not a general-purpose end-user distribution.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
