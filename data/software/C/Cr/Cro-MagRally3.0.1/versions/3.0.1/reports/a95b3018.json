@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "Tested on Darling master of 2026-12-06 (x86_64 slice, X11, software rendering).\n\nThe `Symbol not found: _NSBackingPropertyOldScaleFactorKey` error in the earlier report is fixed: AppKit exports that symbol in builds from 2026-11-13 onward. Update Darling if you still see it.\n\n- The game starts with no dyld errors and shows the intro, the title screen and the main menu.\n- The attract-mode race renders correctly: track, karts, HUD and minimap.\n- The arrow keys move the menu selection. Return opens the next menu, but some short Return presses are missed, so menus sometimes need a second press.\n- Not tested: driving a race yourself, sound, gamepads, Wayland and the arm64 slice.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
