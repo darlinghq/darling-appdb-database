@@ -1,0 +1,8 @@
+{
+	"status": "gold",
+	"description": "Tested on Darling master of 2026-12-06 (x86_64 slice, X11, software rendering).\n\n- The game starts and shows the intro, the title screen and the menus.\n- Keyboard input works: the arrow keys move the menu selections and Return confirms them.\n- A practice race can be started (mode, track, character and vehicle selection) and driven: accelerating and steering work, and the track, karts, HUD and minimap render correctly.\n- Not tested: sound, gamepads, multiplayer, Wayland and the arm64 slice.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
