@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Word 2011",
+	"links": {
+		"product": "https://word.cloud.microsoft/en-us/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"business"
+	]
+}
