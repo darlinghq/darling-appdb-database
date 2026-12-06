@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\n./Cro-Mag\\ Rally.app/Contents/MacOS/CroMagRally \ndyld: Symbol not found: _NSBackingPropertyOldScaleFactorKey\n  Referenced from: /Volumes/CroMagRally-3.0.1-mac/Cro-Mag Rally.app/Contents/MacOS/../Frameworks/SDL2.framework/Versions/A/SDL2\n  Expected in: /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit\n in /Volumes/CroMagRally-3.0.1-mac/Cro-Mag Rally.app/Contents/MacOS/../Frameworks/SDL2.framework/Versions/A/SDL2\nabort_with_payload: reason: Symbol not found: _NSBackingPropertyOldScaleFactorKey\n  Referenced from: /Volumes/CroMagRally-3.0.1-mac/Cro-Mag Rally.app/Contents/MacOS/../Frameworks/SDL2.framework/Versions/A/SDL2\n  Expected in: /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit\n in /Volumes/CroMagRally-3.0.1-mac/Cro-Mag Rally.app/Contents/MacOS/../Frameworks/SDL2.framework/Versions/A/SDL2; code: 4\nAbort trap: 6 (core dumped)\nDarling [/Volumes/CroMagRally-3.0.1-\n```"
+}
