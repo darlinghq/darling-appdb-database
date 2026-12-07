@@ -1,0 +1,14 @@
+{
+	"name": "Pac The Man X",
+	"links": {
+		"product": "https://www.macintoshrepository.org/15503-pac-the-man-x"
+	},
+	"cpu": [
+		"x86-64",
+		"i386"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
