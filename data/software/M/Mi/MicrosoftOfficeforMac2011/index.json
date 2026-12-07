@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Office for Mac 2011",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Microsoft_Office_for_Mac_2011"
+	},
+	"cpu": [
+		"i386"
+	],
+	"free": false,
+	"categories": [
+		"productivity"
+	]
+}
