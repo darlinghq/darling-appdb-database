@@ -1,0 +1,7 @@
+{
+	"status": "platinum",
+	"description": "Sound does not stutter, works :)\n\nStill logs a lot of\n```\n2026-12-07 14:10:04.235 scummvm[751:3e8] ************** X11 ERROR!\n2026-12-07 14:10:04.235 scummvm[751:3e8] Request code: 140:20\n2026-12-07 14:10:04.235 scummvm[751:3e8] Error code: 148\n``` ",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
