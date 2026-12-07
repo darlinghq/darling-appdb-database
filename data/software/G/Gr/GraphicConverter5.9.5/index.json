@@ -1,0 +1,13 @@
+{
+	"name": "GraphicConverter 5.9.5",
+	"links": {
+		"product": "https://www.lemkesoft.de/en/products/graphicconverter/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
