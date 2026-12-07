@@ -1,0 +1,13 @@
+{
+	"name": "OpenLara",
+	"links": {
+		"product": "https://xproger.github.io/OpenLara/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
