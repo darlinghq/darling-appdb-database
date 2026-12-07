@@ -1,0 +1,13 @@
+{
+	"name": "Adobe Photoshop CS6",
+	"links": {
+		"product": "https://helpx.adobe.com/creative-suite/kb/cs6-install-instructions.html"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
