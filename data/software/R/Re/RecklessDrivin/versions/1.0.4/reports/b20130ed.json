@@ -1,0 +1,8 @@
+{
+	"status": "gold",
+	"description": "Tested on Darling master of 2026-12-07 (i386, the app's only slice, run in-process; X11, software rendering).\n\n- The game starts and shows the title screen and the menus.\n- A new game can be started and driven with the keyboard: accelerating and steering work, and the road, cars and HUD render correctly.\n- Sound works: the engine and crash sounds play.\n- The game logs X11 errors and a missing 'Cl16' resource at startup; neither has a visible effect.\n- Not tested: gamepads, Wayland, the full game to the end.\n\nThe abort on glCreateProgramObjectARB in the earlier report was fixed by darlinghq/darling#3203, and the failure to open the audio device by darlinghq/darling#3205.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
