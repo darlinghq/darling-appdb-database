@@ -1,0 +1,13 @@
+{
+	"name": "Bugdom 2",
+	"links": {
+		"product": "https://www.pangeasoft.net/bug2/index.html"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
