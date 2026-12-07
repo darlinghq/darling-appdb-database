@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "No audio. Crashes when the About box is opened.\n\nSDL2: error opening audio device: CoreAudio error (AudioUnitSetProperty (kAudioOutputUnitProperty_CurrentDevice)): -10879\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
