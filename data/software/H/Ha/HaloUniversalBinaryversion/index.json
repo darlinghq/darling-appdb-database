@@ -1,0 +1,14 @@
+{
+	"name": "Halo (Universal Binary version)",
+	"links": {
+		"product": "https://www.macintoshrepository.org/4400-halo-combat-evolved"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
