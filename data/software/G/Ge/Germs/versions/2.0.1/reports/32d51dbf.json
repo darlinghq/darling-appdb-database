@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "gets stuck at loading screen due to 2026-12-08 14:03:43.379 Germs[134:3e8] X11 selection: the owner of CLIPBOARD answered one target with the type of another\n2026-12-08 14:03:45.767 Germs[134:3e8] NSApplication got exception: -[NSColor_CGColor CGColorRef]: unrecognized selector sent to instance 0xef908a30\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
