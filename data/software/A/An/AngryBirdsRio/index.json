@@ -4,7 +4,7 @@
 		"product": "https://macintoshgarden.org/games/angry-birds-rio"
 	},
 	"cpu": [
-		"x86-64"
+		"i386"
 	],
 	"free": true,
 	"categories": [
