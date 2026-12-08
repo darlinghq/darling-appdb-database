@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "opens a blank window then:\n*** Assertion failure in -[SLBayeuxRequestHelper init], /Users/khafner/workarea/iphone/CoreSocial-Desktop/../CoreSocial/\n\nClasses/../Classes-Scoreloop/SLBayeuxRequestHelper.m:32\n2026-12-08 12:58:19.652 Cut the Rope[392:3e8] NSApplication got exception: CoreSocial.bundle or Scoreloop.bundle missing/incomplete\n"
+}
