@@ -1,0 +1,13 @@
+{
+	"name": "The Game of Life",
+	"links": {
+		"product": "https://macintoshgarden.org/games/monopoly-the-game-of-life"
+	},
+	"cpu": [
+		"i386"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
