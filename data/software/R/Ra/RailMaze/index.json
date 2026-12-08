@@ -1,0 +1,13 @@
+{
+	"name": "Rail Maze",
+	"links": {
+		"product": "https://apps.apple.com/gb/app/rail-maze-train-puzzler/id445853367"
+	},
+	"cpu": [
+		"i386"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
