@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "it seg faults: zsh: segmentation fault (core dumped)  ./Chess\n"
+}
