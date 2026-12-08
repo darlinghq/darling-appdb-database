@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "it crashes due to missing apis:\ndyld: lazy symbol binding failed: Symbol not found: _TickCount\n  Referenced from: /Applications/GooBall.app/Contents/MacOS/GooBall\n  Expected in: /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices\n\ndyld: Symbol not found: _TickCount\n  Referenced from: /Applications/GooBall.app/Contents/MacOS/GooBall\n  Expected in: /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices\n\nabort_with_payload: reason: Symbol not found: _TickCount\n  Referenced from: /Applications/GooBall.app/Contents/MacOS/GooBall\n  Expected in: /System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices\n; code: 4\n"
+}
