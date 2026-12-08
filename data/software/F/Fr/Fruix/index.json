@@ -1,0 +1,14 @@
+{
+	"name": "Fruix",
+	"links": {
+		"product": "https://www.macintoshrepository.org/74880-fruix"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
