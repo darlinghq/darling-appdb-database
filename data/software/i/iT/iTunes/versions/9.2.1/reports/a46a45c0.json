@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Missing iPod.framework\n```\ndyld: Library not loaded: /System/Library/PrivateFrameworks/iPod.framework/Versions/A/iPod\n  Referenced from: /Applications/iTunes.app/Contents/MacOS/iTunes\n  Reason: image not found\n```"
+}
