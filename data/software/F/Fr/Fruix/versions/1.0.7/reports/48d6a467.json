@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "Game Loads and is playable but graphics is tinted green for some reason and sometimes loads to a black screen, uses SDL",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
