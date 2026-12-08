@@ -1,0 +1,13 @@
+{
+	"name": "Chess",
+	"links": {
+		"product": "https://github.com/apple-oss-distributions/Chess"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
