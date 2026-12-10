@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp HotlineClient\\(M-Carbon\\) \nLaunchCFMApp: HotlineClient(M-Carbon): imported symbol not found: symbol \"GetFlavorFlags\" not found in \"CarbonLib\" (class 2)\n"
+}
