@@ -1,0 +1,13 @@
+{
+	"name": "curl",
+	"links": {
+		"product": "https://curl.se/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
