@@ -1,0 +1,13 @@
+{
+	"name": "PlayerPro",
+	"links": {
+		"product": "https://web.archive.org/web/20031202153822/http://www.quadmation.com/pphome.htm"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"audio"
+	]
+}
