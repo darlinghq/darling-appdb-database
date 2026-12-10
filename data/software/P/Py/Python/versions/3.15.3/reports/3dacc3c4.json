@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Python 3.15.3 was installed in Darling using the official macOS installer. The interpreter and imports for ssl, sqlite3, venv, and ensurepip were verified, and a virtual environment was created and run successfully. The installer reported post-installation errors while processing AppleDouble metadata files (._*), and venv displayed warnings for related activation-script files. Python 3.13.17 remains the default python3.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
