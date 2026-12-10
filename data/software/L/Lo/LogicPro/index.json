@@ -1,0 +1,13 @@
+{
+	"name": "Logic Pro",
+	"links": {
+		"product": "https://www.apple.com/logic-pro/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"audio"
+	]
+}
