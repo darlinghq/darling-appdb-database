@@ -1,0 +1,13 @@
+{
+	"name": "OpenSSL",
+	"links": {
+		"product": "https://www.openssl-library.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
