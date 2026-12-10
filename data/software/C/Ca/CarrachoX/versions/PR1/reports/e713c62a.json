@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Darling [/Carracho X PR 1.app/Contents/MacOS]$ ./Enchilada \ndyld: Symbol not found: __NSConstantStringClassReference\n  Referenced from: /Carracho X PR 1.app/Contents/MacOS/Enchilada\n  Expected in: /System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa\n\nabort_with_payload: reason: Symbol not found: __NSConstantStringClassReference\n  Referenced from: /Carracho X PR 1.app/Contents/MacOS/Enchilada\n  Expected in: /System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa\n; code: 4\nAbort trap: 6 (core dumped)\n"
+}
