@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "GNU Make 4.4.1 is a command-line build automation tool. Built from the official GNU source archive with Clang 15.0.1 and installed in the user's home directory on Darling x86_64 (Darwin 20.6.0). The version command works. The screenshot command below checks execution of a basic Makefile target.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
