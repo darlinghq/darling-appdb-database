@@ -1,0 +1,13 @@
+{
+	"name": "Hotline Connect",
+	"links": {
+		"product": "https://web.archive.org/web/*/http://hotspringsinc.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
