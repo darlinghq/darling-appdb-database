@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "GNU Midnight Commander (MC) 4.8.7 is a dual-pane, text-based file manager for Unix-like systems.\n\nThe application was installed in Darling on Debian Linux using the original Rudix macOS package (mc-4.8.7-0.pkg).\n\nInstallation was performed with the following command:\n\ninstaller -pkg mc-4.8.7-0.pkg -target /\n\nThe executable was installed at /usr/local/bin/mc.\n\nTest environment:\n\nHost OS: Debian Linux\n\nCompatibility layer: Darling\n\nArchitecture: x86_64\n\nPackage version: 4.8.7\n\nInstallation was confirmed. Further testing of interactive file management features is needed to establish the final compatibility rating.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
