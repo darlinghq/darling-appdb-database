@@ -1,0 +1,9 @@
+{
+	"status": "garbage",
+	"description": "- The installer doesn't work.\n- The app itself opens but silently exits whenever it tries to extract an archive.\n- The UI of \"Preferences\" appears a bit broken.\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
