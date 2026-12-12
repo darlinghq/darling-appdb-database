@@ -1,0 +1,13 @@
+{
+	"name": "Brave",
+	"links": {
+		"product": "https://brave.com/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
