@@ -1,0 +1,14 @@
+{
+	"name": "Doom Legacy for OS X",
+	"links": {
+		"product": "https://macintoshgarden.org/games/doom-legacy-os-x"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
