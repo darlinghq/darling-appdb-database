@@ -1,0 +1,14 @@
+{
+	"name": "StuffIt Expander",
+	"links": {
+		"product": "https://maccentre.ru/soft/software.phtml?id=12564"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"system"
+	]
+}
