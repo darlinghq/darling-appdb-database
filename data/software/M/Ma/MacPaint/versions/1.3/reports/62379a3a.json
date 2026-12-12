@@ -1,0 +1,9 @@
+{
+	"status": "bronze",
+	"description": "MacPaint 1.3 works well for drawing. It opens the classic black-and-white screen in one window with the tool palette, line widths and patterns, and it behaves the same under Wayland and X11.\n\nPencil, paintbrush, spray can, line, rectangle, oval, paint bucket with a gray pattern and text all drew correctly, and the strokes stay on the page when you switch tools. Moving a selection and lassoing a shape and dragging it away both work.\n\n**What does not work yet:** the Save As dialog appears but does not react to the mouse or keyboard, so I could not save a picture or reopen one, and the program has to be closed from outside. Quitting without changes is fine; quitting after drawing shows the \"Save changes?\" question, which also does not react. Printing I did not try.\n\n**What you need:** a current Darling development build (December 2026 or later; releases from before that cannot run classic 68K programs), built with PowerPC emulation enabled because classic applications go through it. I started the MacBinary file directly in the guest shell with `darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp <path to the .bin file>`; the window title shows the file name.\n\nTested on a Linux desktop under X11 (plus one Wayland check of 1.3, which behaved the same).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
