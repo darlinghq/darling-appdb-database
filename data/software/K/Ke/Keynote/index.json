@@ -1,0 +1,16 @@
+{
+	"name": "Keynote",
+	"links": {
+		"product": "https://www.apple.com/ca/keynote/"
+	},
+	"cpu": [
+		"x86-64",
+		"i386",
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"business",
+		"productivity"
+	]
+}
