@@ -1,0 +1,10 @@
+{
+	"name": "MacPaint",
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"graphics"
+	]
+}
