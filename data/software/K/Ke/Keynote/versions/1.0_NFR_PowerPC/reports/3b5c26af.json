@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Opens, shows the registration window, everything else does not work yet.\n\n[mldr/emu32] i386 socket option 6/11 is not translated: returning ENOSYS\n[mldr/emu32] ppc dlsym function setenv has pointer arguments of unknown types: refusing\n[mldr/emu32] ppc dlsym function unsetenv has pointer arguments of unknown types: refusing\n[mldr/emu32] ppc dlsym function access has pointer arguments of unknown types: refusing\n2026-12-12 19:58:17.911 Keynote[835:3e8] ************** X11 ERROR!\n2026-12-12 19:58:17.912 Keynote[835:3e8] Request code: 140:9\n2026-12-12 19:58:17.913 Keynote[835:3e8] Error code: 147\nO2TIFFReader: Sorry, can not handle image.\n2026-12-12 19:58:17.938 Keynote[835:3e8] Couldn't not decode TIFF Image at index 0\n2026-12-12 19:58:18.192 Keynote[835:3e8] Exception caught by top level: NSInvalidArgumentException : -[NSLayoutManager setTypesetterBehavior:]: unrecognized selector sent to instance 0xeccbc250",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	]
+}
