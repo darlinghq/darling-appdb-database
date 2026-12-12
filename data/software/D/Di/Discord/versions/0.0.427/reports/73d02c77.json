@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Successfully installs but fails first launch\n\ndyld: Library not loaded: /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility\n  Referenced from: /Users/kratcy/Library/Application Support/discord/app-0.0.427/Discord.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework\n  Reason: image not found\nabort_with_payload: reason: dyld: No shared cache present\nLibrary not loaded: /System/Library/Frameworks/Accessibility.framework/Versions/A/Accessibility\n  Referenced from: /Users/kratcy/Library/Application Support/discord/app-0.0.427/Discord.app/Contents/Frameworks/Electron Framework.framework/Versions/A/Electron Framework\n  Reason: image not found; code: 1\nzsh: abort (core dumped)  ./Discord"
+}
