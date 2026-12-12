@@ -1,0 +1,13 @@
+{
+	"name": "AppleWorks",
+	"links": {
+		"product": "www.apple.com/support/appleworks/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
