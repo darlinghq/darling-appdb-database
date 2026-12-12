@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "MacPaint 2.0 works well. It opens a tall \"Untitled-1\" drawing window with its own menu bar (File, Edit, Goodies, Font, Style, Patterns, Tools), and your desktop background stays visible around it. The small tool and pattern windows sit behind the drawing window, but the Tools and Patterns menus give you all of them.\n\nI drew with the pencil, paintbrush, spray can, line, rectangle, a gray-filled oval and the text tool, and moved a selection and a lassoed shape. Save As works, including typing a file name; I quit, started the program again, and File/Open brought the picture back, drawing included. Quitting after changes asks \"Save changes?\", and Yes and No both work. Page Setup opens a paper-size and orientation dialog, and Print offers \"PDF File\" and writes a PDF.\n\n**What does not work well yet:** the PDF has the right page size and my drawing is in it, but the picture comes out scrambled (parts shifted and wrapped around the page), so printing is not usable yet. Once, quitting after I had reopened a picture ended with a crash instead of a clean exit; I could not make it happen again. An extra empty window called \"Diagnostic\" is also created.\n\n**What you need:** a current Darling development build (mid-December 2026 or later; releases from before that cannot run classic 68K programs), built with PowerPC emulation enabled because classic applications go through it. I started the MacBinary file directly in the guest shell with `darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp <path to the .bin file>`; the window title shows the file name. The first start can take a little while before the picture appears, and saving or opening a picture takes several seconds.\n\nTested on a Linux desktop under X11 (plus a Wayland check of 1.3 and 2.0, which behaved the same).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png"
+	]
+}
