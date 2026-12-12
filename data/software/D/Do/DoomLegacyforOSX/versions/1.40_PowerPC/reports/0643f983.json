@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "- The launcher itself opens.\n- The launcher refuses to start the game if \"Colors\" is set to \"Thousands\" (\"Please try other displays and/or color\").\n- The launcher sees both of my monitors as one. \n- The game gets to the \"DOOM\" logo but crashes afterwards.\n\n[mldr/emu32] i386 socket option 6/11 is not translated: returning ENOSYS\n[mldr/emu32] ppc dlsym function setenv has pointer arguments of unknown types: refusing\n[mldr/emu32] ppc dlsym function unsetenv has pointer arguments of unknown types: refusing\n[mldr/emu32] ppc dlsym function access has pointer arguments of unknown types: refusing\n2026-12-12 18:22:59.072 DooMLegacy[2153:3e8] ************** X11 ERROR!\n2026-12-12 18:22:59.073 DooMLegacy[2153:3e8] Request code: 140:9\n2026-12-12 18:22:59.074 DooMLegacy[2153:3e8] Error code: 147\n2026-12-12 18:23:10.703 DooMLegacy[2153:3e8] An error has occured: W_CachePatchNum: 12116 \u003e= numlumps",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	]
+}
