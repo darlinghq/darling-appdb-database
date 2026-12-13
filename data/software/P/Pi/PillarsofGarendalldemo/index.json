@@ -4,7 +4,7 @@
 		"product": "https://web.archive.org/web/20060208072300/http://www.AmbrosiaSW.com/games/pog/"
 	},
 	"cpu": [
-		"x86-64"
+		"68k/ppc"
 	],
 	"free": false,
 	"categories": [
