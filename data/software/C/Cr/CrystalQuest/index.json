@@ -1,0 +1,13 @@
+{
+	"name": "Crystal Quest",
+	"links": {
+		"product": "https://macintoshgarden.org/games/crystal-quest"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
