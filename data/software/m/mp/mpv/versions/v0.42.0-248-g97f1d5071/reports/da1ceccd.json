@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "dyld: Library not loaded: /usr/lib/swift/libswiftCoreFoundation.dylib\n  Referenced from: /Volumes/SystemRoot/home/kratcy/Downloads/mpvmac/mpv.app/Contents/MacOS/mpv\n  Reason: image not found\nabort_with_payload: reason: dyld: No shared cache present\nLibrary not loaded: /usr/lib/swift/libswiftCoreFoundation.dylib\n  Referenced from: /Volumes/SystemRoot/home/kratcy/Downloads/mpvmac/mpv.app/Contents/MacOS/mpv\n  Reason: image not found; code: 1\nzsh: abort (core dumped)  ./mpv"
+}
