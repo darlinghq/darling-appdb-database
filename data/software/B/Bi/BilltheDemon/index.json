@@ -1,0 +1,11 @@
+{
+	"name": "Bill the Demon",
+	"links": {},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
