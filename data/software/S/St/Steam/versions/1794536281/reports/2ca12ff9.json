@@ -1,0 +1,11 @@
+{
+	"status": "gold",
+	"description": "Able to install it, login, download games, and play them. Version number is from the Steam client, v6.1 is the bootstrap version.\nCertain dialogs seem to flicker, but I have a feeling it's just because my Linux install doesn't have a composer.\nHaven't tested all the features, but the main ones seems to work fine.\nLast screenshot is to proof it is being ran under Linux",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg",
+		"screenshot-4.jpg"
+	]
+}
