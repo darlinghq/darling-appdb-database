@@ -1,0 +1,13 @@
+{
+	"name": "EV Nova",
+	"links": {
+		"product": "https://web.archive.org/web/20160228065905/http://www.ambrosiasw.com/games/evn/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
