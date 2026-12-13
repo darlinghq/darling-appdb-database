@@ -1,0 +1,13 @@
+{
+	"name": "F/A-18 Hornet",
+	"links": {
+		"product": "https://macintoshgarden.org/games/fa-18-hornet-201"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
