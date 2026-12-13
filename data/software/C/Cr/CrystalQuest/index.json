@@ -4,7 +4,7 @@
 		"product": "https://macintoshgarden.org/games/crystal-quest"
 	},
 	"cpu": [
-		"x86-64"
+		"68k/ppc"
 	],
 	"free": true,
 	"categories": [

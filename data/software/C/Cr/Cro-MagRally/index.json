@@ -4,7 +4,7 @@
 		"product": "https://www.pangeasoft.net/macGames.html"
 	},
 	"cpu": [
-		"x86-64"
+		"68k/ppc"
 	],
 	"free": true,
 	"categories": [
