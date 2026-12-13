@@ -42,7 +42,7 @@ MAX_OPEN_PRS = 5
 
 # Keep in sync with cpuArchitectures in darling-appdb-backend (validation.go)
 # and CPU_ARCHITECTURES in darling-appdb-frontend (src/app/category.service.ts).
-CPUS = {"x86-64", "i386", "arm64", "ppc"}
+CPUS = {"x86-64", "i386", "arm64", "ppc", "68k/ppc"}
 STATUSES = {"platinum", "gold", "silver", "bronze", "garbage"}
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "goo.gl", "is.gd", "ow.ly", "rb.gy", "cutt.ly", "buff.ly", "shorturl.at", "tiny.cc"}
 
