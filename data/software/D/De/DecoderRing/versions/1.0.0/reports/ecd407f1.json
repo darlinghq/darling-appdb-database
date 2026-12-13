@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\ndyld: Symbol not found: _OBJC_CLASS_$_NSFocusStack\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/DecoderRing.app/Contents/MacOS/../Frameworks/ASWAppKit.framework/Versions/A/ASWAppKit\n  Expected in: /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit\n in /Volumes/SystemRoot/mnt/stash/software/mac/DecoderRing.app/Contents/MacOS/../Frameworks/ASWAppKit.framework/Versions/A/ASWAppKit\nabort_with_payload: reason: Symbol not found: _OBJC_CLASS_$_NSFocusStack\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/DecoderRing.app/Contents/MacOS/../Frameworks/ASWAppKit.framework/Versions/A/ASWAppKit\n  Expected in: /System/Library/Frameworks/AppKit.framework/Versions/C/AppKit\n in /Volumes/SystemRoot/mnt/stash/software/mac/DecoderRing.app/Contents/MacOS/../Frameworks/ASWAppKit.framework/Versions/A/ASWAppKit; code: 4\nAbort trap: 6 (core dumped)\n\n```"
+}
