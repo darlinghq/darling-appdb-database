@@ -1,0 +1,4 @@
+{
+	"status": "silver",
+	"description": "Audio is working.\nMenubar stays visible (probably should be hidden)\nStill loses its window when the about box is open."
+}
