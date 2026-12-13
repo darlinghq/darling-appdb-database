@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\n/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp Deimos\\ Rising \nLaunchCFMApp: Deimos Rising: imported symbol not found: symbol \"PBSetForkPositionAsync\" not found in \"InterfaceLib\" (class 2)\nDarling [/Volumes/Deimos Rising/Applications/Deimos Rising]$ \n```\n"
+}
