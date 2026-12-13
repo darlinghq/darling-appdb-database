@@ -1,0 +1,13 @@
+{
+	"name": "Prince of Persia",
+	"links": {
+		"product": "https://macintoshgarden.org/games/prince-of-persia"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
