@@ -1,0 +1,13 @@
+{
+	"name": "Firefall Arcade Demo",
+	"links": {
+		"product": "https://www.classicmacdemos.com/download/firefall-arcade/"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
