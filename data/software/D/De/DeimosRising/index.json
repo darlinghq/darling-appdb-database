@@ -1,0 +1,13 @@
+{
+	"name": "Deimos Rising",
+	"links": {
+		"product": "https://web.archive.org/web/20160228065905/http://www.ambrosiasw.com/games/dr/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
