@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\n./Keynote \nSegmentation fault: 11 (core dumped)\n``` \n\n```\n      Message: Process 2115965 (mldr) of user 1000 terminated abnormally without generating a coredump.\n```"
+}
