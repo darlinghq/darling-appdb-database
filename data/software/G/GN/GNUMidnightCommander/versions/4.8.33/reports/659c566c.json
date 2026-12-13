@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "GNU Midnight Commander is a full-screen, text-mode file manager with a built-in editor, subshell support, background operations, and virtual file systems. This x86_64 Darling build uses GLib 2.88.4, ncurses 6.6, and PCRE2 10.49. It includes cpio, tar, sfs, extfs, FTP, and shell VFS support, with xterm mouse support. SFTP/SSH VFS support, ext2fs attributes, and unit tests were not included in this build.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
