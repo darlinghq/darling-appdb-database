@@ -1,0 +1,13 @@
+{
+	"name": "Star Wars: Dark Forces",
+	"links": {
+		"product": "https://macintoshgarden.org/games/star-wars-dark-forces"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
