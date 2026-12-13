@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp BurningRubber_1.2.3.bin \nLaunchCFMApp: BurningRubber_1.2.3.bin: imported symbol not found: symbol \"ClosePort\" not found in \"InterfaceLib\" (class 2)```"
+}
