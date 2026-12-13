@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "GLib is a low-level core library providing data structures, portability utilities, GObject, and GIO. This x86_64 Darling build is installed under the user's home directory and was used to compile GNU Midnight Commander 4.8.33, which reports GLib 2.88.4. The GLib test suite was disabled during the build, so full test coverage has not been verified.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
