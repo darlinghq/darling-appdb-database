@@ -1,0 +1,13 @@
+{
+	"name": "GUS GS",
+	"links": {
+		"product": "https://www.macintoshrepository.org/1625-gus-1-0d4"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
