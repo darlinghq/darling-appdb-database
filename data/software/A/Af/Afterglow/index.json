@@ -1,0 +1,13 @@
+{
+	"name": "Afterglow",
+	"links": {
+		"product": "https://morphing.cloud/afterglow/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
