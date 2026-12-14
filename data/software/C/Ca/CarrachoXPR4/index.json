@@ -1,0 +1,13 @@
+{
+	"name": "Carracho X PR4",
+	"links": {
+		"product": "https://www.carracho.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"internet"
+	]
+}
