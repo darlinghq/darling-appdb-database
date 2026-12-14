@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\nLaunchCFMApp: ./Gus 1.0d4: imported symbol not found: symbol \"AEInteractWithUser\" not found in \"InterfaceLib\" (class 2)\n```"
+}
