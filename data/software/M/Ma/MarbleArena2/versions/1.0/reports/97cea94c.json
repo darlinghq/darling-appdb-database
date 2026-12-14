@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "Main game works perfectly fine, including the level editor, and play testing levels. Don't set the game to be fullscreen in the launcher as it will brick the game with a segfault.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
