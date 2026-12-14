@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "dyld: Symbol not found: _kWSSOAPStyleDoc\n  Referenced from: /Microsoft Office 2008/Microsoft Word.app/Contents/MacOS/../Frameworks/MicrosoftComponentPlugin.framework/Versions/12/MicrosoftComponentPlugin\n  Expected in: /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices\n\nabort_with_payload: reason: Symbol not found: _kWSSOAPStyleDoc\n  Referenced from: /Microsoft Office 2008/Microsoft Word.app/Contents/MacOS/../Frameworks/MicrosoftComponentPlugin.framework/Versions/12/MicrosoftComponentPlugin\n  Expected in: /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices\n; code: 4\nAbort trap: 6 (core dumped)\n"
+}
