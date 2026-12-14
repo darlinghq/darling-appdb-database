@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "The Souls in the System demo (a 1996 Mac space shoot-'em-up, a fat 68K/PowerPC program that runs its PowerPC code) starts, shows its startup options and main menu, opens the Player Information dialog with the Difficulty pop-up showing \"Normal\", and starts a level in which the picture moves and the ship turns when the arrow keys are pressed. I tested the menu, the dialog and the first moments of a level on X11 and Wayland. I did not test firing, other levels, the other menu items beyond Prefs and Start Game, or sound (my test session had no audio server).\n\n**Quirks:**\n- The first pop-up in the Prefs dialog is empty (no label, no item); the Graphics Method pop-up under it shows its \"Recommended (Faster)\" item.\n- The window title starts with an empty box (a missing glyph).\n- The game reads the mouse button by polling, so a very short click can be missed: hold the button for about half a second.\n- On Wayland (sway) the game window's picture also appears a second time, with the title bar, in the top-left corner of the output.\n\n**Getting it running:**\n- Download the archive on the host, then unpack it inside Darling with its own `unar`, in a folder of your choice in the guest: `darling shell unar \"/Volumes/SystemRoot/<path to>/Souls in the System.sit\"` (host files show up under `/Volumes/SystemRoot`). The program and its data come out complete, with nothing to create by hand.\n- Start it in the guest with `darling shell open \"<guest folder>/Souls in the System Demo ƒ/Souls in the System™ Demo\"`. No Darling settings are needed. Click Okay in the Startup Options dialog (the program offers to switch the monitor to 640x480; it does so in its own window).\n- You need a Darling development build from 14 December 2026 or later, built with PowerPC emulation.\n\nTested on Linux (Arch) with X11 and with Wayland.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	]
+}
