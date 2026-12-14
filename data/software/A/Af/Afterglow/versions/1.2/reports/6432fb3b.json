@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\ndyld: Library not loaded: /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents\n  Referenced from: /Volumes/Afterglow/Afterglow.app/Contents/MacOS/Afterglow\n  Reason: image not found\nabort_with_payload: reason: dyld: No shared cache present\nLibrary not loaded: /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents\n  Referenced from: /Volumes/Afterglow/Afterglow.app/Contents/MacOS/Afterglow\n  Reason: image not found; code: 1\nAbort trap: 6 (core dumped)\n```"
+}
