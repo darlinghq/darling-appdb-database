@@ -1,0 +1,13 @@
+{
+	"name": "Clock",
+	"links": {
+		"product": "www.apple.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"system"
+	]
+}
