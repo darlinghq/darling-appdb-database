@@ -1,0 +1,13 @@
+{
+	"name": "Stickies",
+	"links": {
+		"product": "www.apple.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
