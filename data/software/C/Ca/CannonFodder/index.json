@@ -1,8 +1,6 @@
 {
 	"name": "Cannon Fodder",
-	"links": {
-		"product": "(none)"
-	},
+	"links": {},
 	"cpu": [
 		"x86-64"
 	],
