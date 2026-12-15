@@ -1,7 +1,7 @@
 {
 	"name": "Process Viewer",
 	"links": {
-		"product": "www.apple.com"
+		"product": "https://www.apple.com"
 	},
 	"cpu": [
 		"x86-64"
