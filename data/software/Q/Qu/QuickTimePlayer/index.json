@@ -1,0 +1,13 @@
+{
+	"name": "QuickTime Player",
+	"links": {
+		"product": "https://support.apple.com/en-us/106391"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"video"
+	]
+}
