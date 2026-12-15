@@ -1,0 +1,13 @@
+{
+	"name": "GarageBand",
+	"links": {
+		"product": "https://www.apple.com/mac/garageband/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"audio"
+	]
+}
