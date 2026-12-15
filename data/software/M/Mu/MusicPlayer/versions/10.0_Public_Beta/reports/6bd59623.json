@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "```\n./Music\\ Player.app/Contents/MacOS/Music\\ Player\nLaunchCFMApp: ./Music Player.app/Contents/MacOS/Music Player: imported symbol not found: symbol \"AEInteractWithUser\" not found in \"CarbonLib\" (class 2)\n``` "
+}

@@ -1,0 +1,13 @@
+{
+	"name": "Music Player",
+	"links": {
+		"product": "www.apple.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"audio"
+	]
+}
