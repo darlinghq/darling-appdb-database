@@ -1,0 +1,13 @@
+{
+	"name": "Flex",
+	"links": {
+		"product": "https://github.com/westes/flex"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
