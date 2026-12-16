@@ -1,0 +1,14 @@
+{
+	"name": "e2fsprogs",
+	"links": {
+		"product": "https://e2fsprogs.sourceforge.net/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools",
+		"system"
+	]
+}
