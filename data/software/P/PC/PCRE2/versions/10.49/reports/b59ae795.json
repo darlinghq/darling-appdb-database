@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "PCRE2 is a portable, open-source library for Perl-compatible regular expression matching. This Darling x86_64 build provides the 8-bit library (libpcre2-8); the 16-bit and 32-bit libraries were disabled during configuration. PCRE2 10.49 was used as the search engine when building GNU Midnight Commander 4.8.33. The build and integration with Midnight Commander were confirmed; regex behavior was not independently tested.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
