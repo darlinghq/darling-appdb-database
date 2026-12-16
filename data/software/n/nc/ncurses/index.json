@@ -1,0 +1,13 @@
+{
+	"name": "ncurses",
+	"links": {
+		"product": "https://invisible-island.net/ncurses/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
