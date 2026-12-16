@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "e2fsprogs is a collection of utilities and libraries for creating, checking, and maintaining ext2, ext3, and ext4 filesystems. Version 1.47.4 was compiled from the official source and installed under the user prefix ~/opt/e2fsprogs-1.47.4 in Darling. The installation includes the libext2fs shared and static libraries, headers, and tools such as e2fsck, mke2fs, tune2fs, dumpe2fs, and debugfs. Compilation and installation completed; individual tools still need runtime testing in Darling.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
