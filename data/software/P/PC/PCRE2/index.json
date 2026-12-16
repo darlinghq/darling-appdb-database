@@ -1,0 +1,13 @@
+{
+	"name": "PCRE2",
+	"links": {
+		"product": "https://www.pcre2.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
