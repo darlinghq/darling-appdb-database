@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "Description: ncurses is a terminal-handling library for text-based applications. This x86_64 Darling build was installed with wide-character support, shared and static libraries, and a terminfo database. GNU Midnight Commander 4.8.33 was successfully built using this ncurses installation and reports ncurses 6.6. Broader testing with other terminal applications has not been performed.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
