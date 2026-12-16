@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Check is a unit testing framework for C. This x86_64 Darling build was compiled and installed in the user's home prefix. The installation includes the Check library, development header, pkg-config metadata, and the checkmk utility. The library's own tests have not been run, and GNU Midnight Commander has not yet been reconfigured to detect Check.\n\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
