@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "S-Lang is a portable programming library that provides terminal display, keyboard input, and scripting features for interactive applications. Version 2.3.3 was downloaded and built for x86_64 Darling. The library installation was prepared as a dependency for GNU Midnight Commander; standalone S-Lang functionality has not been independently confirmed.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}

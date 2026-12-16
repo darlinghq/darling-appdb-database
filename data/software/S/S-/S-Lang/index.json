@@ -1,0 +1,13 @@
+{
+	"name": "S-Lang",
+	"links": {
+		"product": "https://www.jedsoft.org/slang/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
