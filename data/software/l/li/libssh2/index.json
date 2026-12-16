@@ -1,0 +1,14 @@
+{
+	"name": "libssh2",
+	"links": {
+		"product": "https://libssh2.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools",
+		"internet"
+	]
+}

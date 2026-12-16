@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "libssh2 is a client-side library implementing the SSH2 protocol, including SSH, SCP, and SFTP functionality. This Darling installation was built from the upstream development snapshot using Clang 15.0.1, CMake 3.23.2, and OpenSSL 3.5.10. Both shared and static libraries were installed under ~/opt/libssh2-1.11.2-dev. Zlib compression was disabled. This is a development version, not a stable release.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
