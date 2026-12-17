@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "GNU M4 is a general-purpose macro processor. Version 1.4.21 was compiled from the official source archive and installed in the user's Darling environment at ~/opt/m4-1.4.21. The m4 --version command was verified. Macro expansion should be confirmed with the terminal check below.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
