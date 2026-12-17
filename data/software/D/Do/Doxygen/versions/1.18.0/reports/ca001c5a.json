@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Doxygen is a documentation generator for source code. It parses documented comments and code structure to produce browsable, cross-referenced documentation. It supports languages including C, C++, Objective-C, Java, Python, Fortran, and VHDL, and can generate output in formats such as HTML, LaTeX, RTF, XML, man pages, and DocBook. (Doxygen: Getting started, Doxygen: Output formats)",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
