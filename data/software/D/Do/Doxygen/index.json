@@ -1,0 +1,13 @@
+{
+	"name": "Doxygen",
+	"links": {
+		"product": "https://www.doxygen.nl/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
