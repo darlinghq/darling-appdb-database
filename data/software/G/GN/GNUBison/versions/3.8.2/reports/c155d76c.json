@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "GNU Bison is a parser generator compatible with Yacc. Version 3.8.2 was built from the official source archive and installed in the Darling environment at ~/opt/bison-3.8.2. It is available as the default bison command. The terminal check below displays its version and generates a parser from a small grammar.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
