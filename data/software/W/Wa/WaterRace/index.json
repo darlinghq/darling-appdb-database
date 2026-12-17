@@ -1,0 +1,13 @@
+{
+	"name": "WaterRace",
+	"links": {
+		"product": "https://classicmacdemos.com/waterrace"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
