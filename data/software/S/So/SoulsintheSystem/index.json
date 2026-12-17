@@ -4,7 +4,7 @@
 		"product": "https://www.classicmacdemos.com/download/souls-in-the-system/"
 	},
 	"cpu": [
-		"ppc"
+		"68k/ppc"
 	],
 	"free": true,
 	"categories": [
