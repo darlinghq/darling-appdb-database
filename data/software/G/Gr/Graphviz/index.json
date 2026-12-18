@@ -1,0 +1,13 @@
+{
+	"name": "Graphviz",
+	"links": {
+		"product": "https://graphviz.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
