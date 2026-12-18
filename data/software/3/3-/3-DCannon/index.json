@@ -1,0 +1,13 @@
+{
+	"name": "3-D Cannon",
+	"links": {
+		"product": "https://ftp.funet.fi/pub/mac/info-mac/_Game/_Arcade/3d-cannon.hqx"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
