@@ -1,0 +1,13 @@
+{
+	"name": "Blox Arcade",
+	"links": {
+		"product": "https://ftp.funet.fi/pub/mac/info-mac/_Game/_Arcade/blox-arcade-102.hqx"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
