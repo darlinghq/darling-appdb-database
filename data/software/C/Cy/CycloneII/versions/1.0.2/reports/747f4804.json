@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "A space shooter in the style of the classic arcade games. It starts, plays with sound, and quits with Cmd+Q. Past the shareware screen I started a game from the main menu (press **S**) and watched the ship and the rings in play for a short while; I did not play a whole game.\n\nTwo things to know:\n- The game's graphics and sound files only have a resource fork. Unpacking the archive with `unar` leaves them without a data fork, and the game then says the graphics file is missing. Create an empty file with the same name next to each of them and it is happy. That's the one workaround I needed.\n- Tip: the buttons on the shareware screen only react if you keep the mouse button down for a moment, like a real click. A very quick tap (for example from an automation tool) is ignored by the game itself. Use **Not Yet** to go on.\n\nTo run it, use a Darling built with PowerPC support and start it through the classic launcher:\n`darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp \"/Volumes/SystemRoot/<path>/Cyclone II\"`\n\nTested on Arch Linux with X11 (the shareware screen also draws under Wayland).",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
