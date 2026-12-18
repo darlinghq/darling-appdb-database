@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "A Mahjong solitaire game. It starts, shows its shareware notice (**Not Yet** continues), and **File > New game** lays out the usual pyramid of tiles. The menus work, including Find move, Undo move and the layouts, and it quits with Cmd+Q.\n\nThe flaw I noticed: when I removed a pair of tiles, the spaces they left were drawn as black squares and stayed black. I did not finish a game, so I can't say whether the rest of the board stays right. I didn't hear any sound.\n\nTo run it, unpack the `.hqx` from the Info-Mac archive with a tool that keeps the resource fork (I used `unar`), use a Darling built with PowerPC support, and start it through the classic launcher:\n`darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp \"/Volumes/SystemRoot/<path>/Chinese Tiles 1.11\"`\n\nTested on Arch Linux with X11 (the shareware window also draws under Wayland).",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
