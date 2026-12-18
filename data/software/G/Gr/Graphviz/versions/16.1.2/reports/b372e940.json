@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Graphviz is an open-source graph visualization suite. It includes command-line tools for arranging and rendering graphs described in the DOT language. The dot layout engine is commonly used to generate diagrams from source files and by documentation tools such as Doxygen.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
