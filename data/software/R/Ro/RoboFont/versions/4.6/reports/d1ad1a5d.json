@@ -1,0 +1,9 @@
+{
+	"status": "silver",
+	"description": "I tried the 64-bit trial build of this font editor. After dismissing a start-up prompt it opens a font window with all glyph cells drawn, with their names and shapes the right way up.\n\nWhat I did and what worked, on both X11 and Wayland:\n- Created a new font, opened a glyph in the glyph editor, picked the pen tool and drew a closed triangular contour; the points, the filled shape, its outline and the metrics guide lines (with their labels) are drawn.\n- Saved the font as a UFO, quit, started again with the saved file (and on X11 also via File > Open) and the contour was still there.\n- Quit from the app menu; the program exits cleanly.\n- On Wayland the menu bar is shown from the start, also while the start-up prompt is up.\n\nWhat I did not test: generating fonts, extensions and scripts. The first-launch extension prompt should be answered with \"No\" (it wants the network). Only the trial features were used.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}

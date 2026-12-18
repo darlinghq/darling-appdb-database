@@ -1,0 +1,13 @@
+{
+	"name": "RoboFont",
+	"links": {
+		"product": "https://robofont.com/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
