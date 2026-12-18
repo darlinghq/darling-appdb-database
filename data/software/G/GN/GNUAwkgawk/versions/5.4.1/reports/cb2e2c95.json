@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "GNU Awk is a pattern-scanning and text-processing language. It reads input records, applies user-defined rules, and can transform or summarize structured text. It is commonly used in shell scripts and build workflows.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}

@@ -1,0 +1,13 @@
+{
+	"name": "GNU Awk (gawk)",
+	"links": {
+		"product": "https://www.gnu.org/software/gawk/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
