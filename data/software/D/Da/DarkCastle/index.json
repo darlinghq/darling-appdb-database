@@ -1,0 +1,13 @@
+{
+	"name": "Dark Castle",
+	"links": {
+		"product": "https://www.macintoshrepository.org/3868-dark-castle"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

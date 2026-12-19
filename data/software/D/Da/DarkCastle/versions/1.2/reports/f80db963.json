@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "The 1986 black-and-white action classic plays well, with sound, on both X11 and Wayland. I went from the title screen through the menu into the Great Hall, walked and jumped the hero around (D, W, A and S move, Q is the action key, E ducks, as the manual says), threw rocks with the mouse button, and went into the Fireball 1 and Trouble 1 rooms. Bats and rats move, the bonus counts down, dying and coming back in the Great Hall works, and the music and sound effects play. Command-Q leaves a game for the menu, and the menu's Quit button ends the game cleanly. I only played the first rooms and did not try the Demo, Info and Options screens.\n\nOne small flaw: once on X11 the hero ignored the movement keys in the Great Hall until I clicked in the window again. It did not happen every time, and never on Wayland.\n\nThe game comes on an 800K floppy image. Copy its four files (the application \"Data A\", \"Data B\", \"Castle Preferences\" and the \"Dark Castle\" launcher) into one folder, keeping their resource forks (for example as the ._name files that `unar -k hidden` writes), and start the game through the classic launcher: `darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp \"/Volumes/SystemRoot/<path>/Data A\"`. The game is not copy protected.\n\nTested on Arch Linux with a Darling build from December 2026.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png"
+	]
+}
