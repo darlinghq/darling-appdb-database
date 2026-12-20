@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "Crystal Quest Sample 2.2.5 starts and runs under LaunchCFMApp. Demo mode runs past the former abort and plays sound. All instruction screens show their text and illustrations, the Hall of Fame shows its text, and normal gameplay starts. Verified on X11 and on Wayland.\n\nYou need a Darling from 20 December 2026 or newer; older builds abort in demo mode at 0x00ffffff and draw the instruction screens without their text.\n\nThe two warnings about the SIZE resource at start-up are normal for this program.\n\nTested on Arch Linux with X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
