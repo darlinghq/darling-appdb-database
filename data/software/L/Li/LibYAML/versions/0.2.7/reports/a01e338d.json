@@ -1,0 +1,7 @@
+{
+	"status": "silver",
+	"description": "LibYAML is a C library for parsing and emitting YAML documents. It provides low-level parser and emitter functionality and can be used by applications and language bindings that require YAML processing.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
