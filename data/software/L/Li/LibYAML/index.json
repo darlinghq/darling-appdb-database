@@ -1,0 +1,13 @@
+{
+	"name": "LibYAML",
+	"links": {
+		"product": "https://github.com/yaml/libyaml"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
