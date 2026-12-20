@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Flashes its splash screen, shows the user registration screen. On \"Register later\", shows an empty error dialog. On clicking \"OK\", nothing further happens.\n\n```\n2026-12-20 08:48:05.733 Keynote[301:3e8] ************** X11 ERROR!\n2026-12-20 08:48:05.733 Keynote[301:3e8] Request code: 140:9\n2026-12-20 08:48:05.733 Keynote[301:3e8] Error code: 147\nO2TIFFReader: Sorry, can not handle image.\n2026-12-20 08:48:06.009 Keynote[301:3e8] Couldn't not decode TIFF Image at index 0\n\n[...]\n\n2026-12-20 08:48:26.481 Keynote[301:3e8] Exception caught by top level: NSInvalidArgumentException : -[NSLayoutManager setTypesetterBehavior:]: unrecognized selector sent to instance 0xe6d27550\n```",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
