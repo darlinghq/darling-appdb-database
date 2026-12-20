@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "An artillery game for black-and-white Macs. You and a second player take turns setting the powder and elevation of your cannon and firing at the other one across a randomly made landscape.\n\nIt plays now: the window opens with both cannons and the menu bar, and every menu opens with its choices (terrain, targets, wind, players, ball speed, sound and explosions). **Battle > START A BATTLE** brings up the Powder and Elevation bars and the Fire button; the ball flies across the sky, hits change the cannon's picture, and the panel moves to the other player for the next turn. While a battle is on, the menus are dimmed but still pull down, like on a real Mac. **File > Quit** ends it cleanly. It runs the same on X11 and on Wayland.\n\nSilver because I didn't hear any sound and didn't play a whole game to the end. You need a Darling from late December 2026 or newer; older builds stop right after the window flashes up.\n\nTo run it, get the file out of the 800K floppy image with a tool that reads HFS disks and keeps the resource fork (the program's code is all in it), then start it with the classic launcher:\n`darling shell /System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp \"/Volumes/SystemRoot/<path>/Cannon Fodder 1.0\"`\nThe note that it runs with 24-bit addressing is normal for this program.\n\nTested on Arch Linux with X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	]
+}
