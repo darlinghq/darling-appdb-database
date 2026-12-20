@@ -1,0 +1,9 @@
+{
+	"status": "bronze",
+	"description": "Displays a message stating there is not enough memory for the SoundManager.\nIf sound is disabled, runs.\nGraphical glitches on the title screen (see screenshot).\nPlays without colors albeit slowly. When the player crashes, doesn't put it back on the track.\n\nIn the console:\n```\n2026-12-20 08:37:58.263 LaunchCFMApp[231:231] Error loading /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio:  dlopen(/System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio, 262): Library not loaded: /System/Library/Frameworks/vecLib.framework/Versions/A/vecLib\n  Referenced from: /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio\n  Reason: no suitable image found.  Did find:\n\t/System/Library/Frameworks/vecLib.framework/Versions/A/vecLib: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/vecLib.framework/Versions/A/vecLib: stat() failed with errno=22\n\t/System/Library/Frameworks/vecLib.framework/Versions/A/vecLib: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/vecLib: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/vecLib: no matching architecture in universal wrapper\n\n```\n\n\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
