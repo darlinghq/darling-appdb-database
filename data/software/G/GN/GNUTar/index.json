@@ -1,0 +1,14 @@
+{
+	"name": "GNU Tar",
+	"links": {
+		"product": "https://www.gnu.org/software/tar/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools",
+		"system"
+	]
+}
