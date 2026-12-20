@@ -1,0 +1,7 @@
+{
+	"status": "gold",
+	"description": "GNU Tar 1.35 successfully compiled and installed under Darling on Debian Linux (Darwin 20.6.0, x86_64).\n\nThe build was performed using Clang 15.0.1 and GNU Make 4.4.1. A linker adjustment adding -liconv was required.\n\nThe application was installed to /usr/local/bin/tar, preserving the original system-provided BSD Tar.\n\nUSTAR archive creation, listing, extraction, and extracted-file content verification were all successful.\n\nThe complete test suite and other archive formats have not yet been verified.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
