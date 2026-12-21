@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Opens a dialog \"There was a problem reading the cursor resources.\" and exits.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
