@@ -1,0 +1,13 @@
+{
+	"name": "MacMAME",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/macmame-028-68k"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
