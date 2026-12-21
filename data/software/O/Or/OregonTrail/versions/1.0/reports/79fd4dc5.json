@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Oregon Trail: the trap PurgeSpace is not served yet (pc 0x0052185a (CODE 1:0x56d6))\n\n```"
+}
