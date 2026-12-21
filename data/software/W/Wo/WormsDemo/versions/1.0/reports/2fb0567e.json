@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Worms Demo: imported symbol not found: symbol \"OpenRF\" not found in \"InterfaceLib\" (class 2)\n\n```"
+}
