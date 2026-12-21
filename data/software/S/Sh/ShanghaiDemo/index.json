@@ -1,0 +1,13 @@
+{
+	"name": "Shanghai Demo",
+	"links": {
+		"product": "https://macintoshgarden.org/games/shanghai"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
