@@ -1,0 +1,13 @@
+{
+	"name": "Eric's Ultimate Solitaire Sample",
+	"links": {
+		"product": "https://macintoshgarden.org/games/erics-ultimate-solitaire"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
