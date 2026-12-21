@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Refuses to run if not in 256 color mode. If Okay is pressed, segfaults.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
