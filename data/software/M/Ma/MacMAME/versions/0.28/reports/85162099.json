@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Doesn't run:\n```\nLaunchCFMApp: ./MacMAME: imported symbol not found: symbol \"CheckUpdate\" not found in \"InterfaceLib\" (class 2)\n```"
+}
