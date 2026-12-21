@@ -1,0 +1,16 @@
+{
+	"name": "HyperCard",
+	"links": {
+		"product": "https://web.archive.org/web/19980429142514/http://www.apple.com/hypercard/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"developer-tools",
+		"graphics",
+		"productivity"
+	]
+}
