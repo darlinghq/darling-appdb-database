@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Myst Preview: the trap PurgeSpace is not served yet (pc 0x00522aca (CODE 1:0x1946))\n\n```"
+}
