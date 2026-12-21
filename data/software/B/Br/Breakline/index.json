@@ -1,0 +1,13 @@
+{
+	"name": "Breakline",
+	"links": {
+		"product": "https://macintoshgarden.org/games/breakline"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
