@@ -1,7 +1,10 @@
 {
-	"status": "garbage",
-	"description": "Opens a dialog \"There was a problem reading the cursor resources.\" and exits.",
+	"status": "bronze",
+	"description": "Eric's Ultimate Solitaire Sample is a 68K Mac OS game (it needs no PowerPC or Carbon support), and with a Darling build from late December 2026 or later it starts and can be played, but it is not in good shape yet. I'm rating it bronze, mainly because I couldn't find the pile of undealt cards.\n\n**How I ran it:** I unpacked the StuffIt archive with `unar` and copied the program into the prefix with `ditto --rsrc --extattr`, so its resource fork came along, then started it with `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp`. The game opens in a single window with its own menu bar.\n\n**What works:**\n- The board draws, and File > New Game (and Cmd+N) deals a fresh Klondike game every time.\n- Cards pick up and follow the pointer, an illegal drop snaps back, a legal drop works, and double-clicking an ace sends it to its foundation.\n- The File, Edit, Options, Game and Goodies menus open and look right with the pointer.\n- It quits from the File menu, and the game in progress is still there when I start it again.\n- I tried it on both X11 and Wayland, and it behaved the same on both.\n\n**What doesn't:**\n- The stock pile (the face-down cards you draw from) is never shown, and clicking where it should be does nothing, so I couldn't draw more cards.\n- The red cards (hearts and diamonds) are drawn in pale grey, and on several of them the pips or the rank are missing or barely visible.\n- Face cards are sometimes drawn as a garbled strip of noise or cut off, as in the last screenshot.\n- The window title shows `Eric???s Solitaire Sample`, because the file name has a curly apostrophe. The title bar inside the game is fine.\n\nThe Game menu lists Klondike and Eight Off. I only played Klondike. It is a sample, and I did not try to get round anything it limits.\n\nTested on a Linux desktop with X11 and with Wayland.",
 	"screenshots": [
-		"screenshot-0.jpg"
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png"
 	]
 }
