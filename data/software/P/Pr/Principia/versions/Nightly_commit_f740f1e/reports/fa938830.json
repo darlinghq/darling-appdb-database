@@ -1,0 +1,4 @@
+{
+	"status": "gold",
+	"description": "Game plays and renders fully correctly but there are problems with playing of levels from the community site. You will need to manually pass principia:// protocol links to the program as an argument to play community levels."
+}
