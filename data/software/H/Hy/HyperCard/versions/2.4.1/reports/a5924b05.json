@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Running the Installer doesn't work:\n```\nLaunchCFMApp: ./Installer: _LoadSeg: CODE 1 says its 25970 jump table entries start 43167 bytes into a table of 5336\n```"
+}
