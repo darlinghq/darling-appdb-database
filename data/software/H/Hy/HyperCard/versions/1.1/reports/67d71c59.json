@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./HyperCard: the trap PurgeSpace is not served yet (pc 0x00525f04 (CODE 1:0x5d80))\n```"
+}
