@@ -26,6 +26,7 @@ import json
 import re
 import subprocess
 import sys
+import unicodedata
 from dataclasses import dataclass, field
 from typing import Optional
 from urllib.parse import urlsplit
@@ -68,6 +69,13 @@ CATEGORY_ID = re.compile(r"[a-z0-9][a-z0-9-]*")
 # darling-appdb-backend (validation.go).
 MAX_DISPLAY_NAME = 100
 MAX_VERSION = 50
+
+# Keep the report "darling" and "failure" rules in sync with
+# darling-appdb-backend (validation.go).
+DARLING_REF = re.compile(r"[0-9a-f]{7,40}|v[0-9]+\.[0-9]+\.[0-9]+")
+FRAMEWORK_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+-]{0,99}")
+SIGNALS = {"SIGABRT", "SIGBUS", "SIGFPE", "SIGILL", "SIGKILL", "SIGSEGV", "SIGSYS", "SIGTRAP"}
+MAX_SYMBOL = 300
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 JPEG_MAGIC = b"\xff\xd8\xff"
@@ -210,6 +218,50 @@ def display_text_error(field: str, value, max_len: int) -> Optional[str]:
         return "%s must be a string of 1 to %d characters" % (field, max_len)
     if value != value.strip() or "  " in value or any(ord(c) < 0x20 or ord(c) == 0x7f for c in value):
         return "%s must not have leading, trailing or repeated spaces or control characters" % field
+    return None
+
+
+def object_error(field: str, value, allowed) -> Optional[str]:
+    if not isinstance(value, dict):
+        return "%s must be an object" % field
+    extra = sorted(set(value) - set(allowed))
+    if extra:
+        return "unknown field(s): %s" % ", ".join("%s.%s" % (field, k) for k in extra)
+    return None
+
+
+def darling_error(value) -> Optional[str]:
+    err = object_error("darling", value, {"ref", "modified"})
+    if err:
+        return err
+    ref = value.get("ref")
+    if not isinstance(ref, str) or not DARLING_REF.fullmatch(ref):
+        return "darling.ref must be 7 to 40 lowercase hex digits or a release tag (vN.N.N)"
+    if "modified" in value and not isinstance(value["modified"], bool):
+        return "darling.modified must be true or false"
+    return None
+
+
+def failure_error(value) -> Optional[str]:
+    err = object_error("failure", value, {"symbol", "framework", "signal"})
+    if err:
+        return err
+    if not value:
+        return "failure must not be empty"
+    if "symbol" in value:
+        symbol = value["symbol"]
+        # Cc: control characters; Zl, Zp: the Unicode line and paragraph separators.
+        if (not isinstance(symbol, str) or not 0 < len(symbol) <= MAX_SYMBOL or "`" in symbol
+                or any(unicodedata.category(c) in ("Cc", "Zl", "Zp") for c in symbol)):
+            return "failure.symbol must be one line of 1 to %d characters without backticks or control characters" % MAX_SYMBOL
+    if "framework" in value:
+        framework = value["framework"]
+        if not isinstance(framework, str) or not FRAMEWORK_NAME.fullmatch(framework):
+            return "failure.framework must be a file name such as AppKit or libfoo.dylib"
+    if "signal" in value:
+        signal = value["signal"]
+        if not isinstance(signal, str) or signal not in SIGNALS:
+            return "failure.signal must be one of %s" % ", ".join(sorted(SIGNALS))
     return None
 
 
@@ -392,7 +444,12 @@ def evaluate(repo: str, base: str, head: str, facts: dict, now=None) -> Result:
                 res.errors.append("%s: software %r does not exist" % (e.path, m["name"]))
 
         elif kind == "report":
-            unknown_keys(e, data, {"status", "description", "screenshots"}, res.errors)
+            unknown_keys(e, data, {"status", "description", "screenshots", "darling", "failure"}, res.errors)
+            for key, check in (("darling", darling_error), ("failure", failure_error)):
+                if data.get(key) is not None:
+                    err = check(data[key])
+                    if err:
+                        res.errors.append("%s: %s" % (e.path, err))
             if data.get("status") not in STATUSES:
                 res.errors.append("%s: status must be one of %s" % (e.path, ", ".join(sorted(STATUSES))))
             desc = data.get("description")
