@@ -5,12 +5,20 @@ The URLs come from pull requests, so they are untrusted: only http and https
 are followed, every address (of the URL and of each redirect) must be global,
 and the connection goes to the address that was checked.
 """
+import argparse
+import concurrent.futures
 import contextlib
 import errno
+import glob
+import hashlib
 import http.client
 import ipaddress
+import json
+import os
+import re
 import socket
 import ssl
+import sys
 import threading
 import time
 from dataclasses import dataclass
@@ -211,3 +219,120 @@ def probe(url: str, net: Net) -> Result:
             break
         net.sleep(result.retry_after or 2 ** (retry + 1))
     return result
+
+
+STATE_PREFIX = "<!-- appdb-linkcheck-state: "
+MARKER = "<!-- appdb-linkcheck -->"
+STATE_RE = re.compile(re.escape(STATE_PREFIX) + r"(\{.*?\}) -->")
+WORKERS = 8
+SECTIONS = [
+    ("dead", "Dead (two runs in a row)"),
+    ("suspect", "Suspect (failed once, checked again next run)"),
+    ("webpage", "Serves a web page, check by hand"),
+    ("unreachable", "Unreachable"),
+    ("unverified", "Cannot verify"),
+    ("skipped", "Not checked"),
+]
+
+
+def safe(text: str) -> str:
+    """PR-controlled text as a code span: no mentions or markup."""
+    return "`%s`" % re.sub(r"[\r\n<>`]", "", text)[:300]
+
+
+def state_key(url: str) -> str:
+    return hashlib.sha256(url.encode("utf-8", "surrogatepass")).hexdigest()[:16]
+
+
+def load_links(root: str) -> dict:
+    """URL -> the version files that use it."""
+    pattern = os.path.join("data", "software", "*", "*", "*", "versions", "*", "index.json")
+    paths = sorted(glob.glob(pattern, root_dir=root))
+    if not paths:
+        raise SystemExit("no version files found under %s" % root)
+    links = {}
+    for path in paths:
+        with open(os.path.join(root, path), encoding="utf-8") as f:
+            url = json.load(f)["download"]
+        if not isinstance(url, str):
+            raise SystemExit("download is not a string in %s" % path)
+        links.setdefault(url, []).append(path)
+    return links
+
+
+def load_state(body: str) -> dict:
+    """The state block of the previous report; an empty body is a first run."""
+    if not body.strip():
+        return {}
+    found = STATE_RE.findall(body)
+    if len(found) != 1:
+        raise SystemExit("unreadable state block in the previous report")
+    try:
+        state = json.loads(found[0])
+    except ValueError as e:
+        raise SystemExit("unreadable state block in the previous report") from e
+    if not all(v in ("suspect", "dead") for v in state.values()):
+        raise SystemExit("unreadable state block in the previous report")
+    return state
+
+
+def next_state(previous, kind: str):
+    if kind == "dead":
+        return "dead" if previous else "suspect"
+    if kind in ("ok", "webpage"):
+        return None
+    # An inconclusive answer keeps a reported link reported, so that it is not
+    # announced twice; a suspect needs two failures in a row.
+    return "dead" if previous == "dead" else None
+
+
+def entry(url: str, result: Result, files: list) -> str:
+    return "- %s (%s): %s" % (safe(url), result.detail, ", ".join(safe(f) for f in files))
+
+
+def report(links: dict, results: dict, previous: dict):
+    """(body.md, comment.md) for this run."""
+    state, sections, new = {}, {}, []
+    for url, files in links.items():
+        result, key = results[url], state_key(url)
+        now = next_state(previous.get(key), result.kind)
+        section = result.kind
+        if now:
+            state[key] = now
+        if result.kind == "dead":
+            section = now
+            if now == "dead" and previous.get(key) != "dead":
+                new.append(entry(url, result, files))
+        if section != "ok":
+            sections.setdefault(section, []).append(entry(url, result, files))
+    body = [MARKER, "%s%s -->" % (STATE_PREFIX, json.dumps(state, sort_keys=True)),
+            "Weekly check of the download links: %d URLs, %d answered normally. This text is rewritten on every run."
+            % (len(links), sum(r.kind == "ok" for r in results.values()))]
+    for section, title in SECTIONS:
+        if section in sections:
+            body += ["", "### %s (%d)" % (title, len(sections[section])), ""] + sections[section]
+    comment = ["Newly confirmed dead download links:", ""] + new if new else []
+    return "\n".join(body) + "\n", "".join(line + "\n" for line in comment)
+
+
+def main(argv=None, net=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--previous", help="file holding the current body of the tracking issue")
+    parser.add_argument("--root", default=".", help="repository root; body.md and comment.md are written there")
+    args = parser.parse_args(argv)
+    previous = {}
+    if args.previous:
+        with open(args.previous, encoding="utf-8") as f:
+            previous = load_state(f.read())
+    links = load_links(args.root)
+    net = net or Net()
+    with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
+        results = dict(zip(links, pool.map(lambda url: probe(url, net), links)))
+    for name, text in zip(("body.md", "comment.md"), report(links, results, previous)):
+        with open(os.path.join(args.root, name), "w", encoding="utf-8") as f:
+            f.write(text)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

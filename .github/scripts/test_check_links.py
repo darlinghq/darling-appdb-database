@@ -2,9 +2,11 @@
 connection and the sleeps are injected, and the pinned connection classes are
 tested with a patched socket."""
 import errno
+import json
 import os
 import socket
 import ssl
+import tempfile
 import unittest
 from unittest import mock
 
@@ -259,6 +261,108 @@ class PinnedConnectionTest(unittest.TestCase):
             conn.connect()
         self.assertEqual(self.create.call_args[0][:2], ((PUBLIC, 443), 20))
         context.wrap_socket.assert_called_once_with(self.sock, server_hostname="a.test")
+
+
+class ReportTest(unittest.TestCase):
+    URL = "http://a.test/App.zip"
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = tmp.name
+
+    def add(self, app, url):
+        folder = os.path.join(self.root, "data", "software", app[0], app[:2], app, "versions", "1.0")
+        os.makedirs(folder, exist_ok=True)
+        with open(os.path.join(folder, "index.json"), "w", encoding="utf-8") as f:
+            json.dump({"version": "1.0", "download": url}, f)
+
+    def read(self, name):
+        with open(os.path.join(self.root, name), encoding="utf-8") as f:
+            return f.read()
+
+    def run_check(self, reply, previous=None, routes=None):
+        args = ["--root", self.root]
+        if previous is not None:
+            path = os.path.join(self.root, "previous.md")
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(previous)
+            args += ["--previous", path]
+        self.assertEqual(c.main(args, FakeNet(routes or {self.URL: reply})), 0)
+        return self.read("body.md"), self.read("comment.md")
+
+    def test_two_strikes_one_comment_then_recovery(self):
+        self.add("app", self.URL)
+        first, comment = self.run_check(404, previous="")
+        self.assertIn(c.MARKER, first)
+        self.assertIn("### Suspect", first)
+        self.assertNotIn("### Dead", first)
+        self.assertEqual(comment, "")
+        second, comment = self.run_check(404, previous=first.replace("\n", "\r\n"))
+        self.assertIn("### Dead", second)
+        self.assertIn(self.URL, comment)
+        third, comment = self.run_check(404, previous=second)
+        self.assertIn("### Dead", third)
+        self.assertEqual(comment, "")
+        ok, comment = self.run_check(200, previous=third)
+        self.assertEqual(c.load_state(ok), {})
+        self.assertNotIn(self.URL, ok)
+        again, comment = self.run_check(404, previous=ok)
+        self.assertIn("### Suspect", again)
+        self.assertEqual(comment, "")
+
+    def test_inconclusive_run(self):
+        self.add("app", self.URL)
+        suspect, _ = self.run_check(404)
+        cleared, _ = self.run_check(503, previous=suspect)
+        self.assertEqual(c.load_state(cleared), {})
+        dead, _ = self.run_check(404, previous=suspect)
+        held, comment = self.run_check(503, previous=dead)
+        self.assertIn("### Unreachable", held)
+        self.assertEqual(c.load_state(held), c.load_state(dead))
+        _, comment = self.run_check(404, previous=held)
+        self.assertEqual(comment, "")
+
+    def test_never_dead(self):
+        self.add("app", self.URL)
+        for reply, title in [(403, "Cannot verify"), (503, "Unreachable"), (ssl.SSLError("x"), "Unreachable"),
+                             ((200, {"Content-Type": "text/html"}), "Serves a web page")]:
+            first, _ = self.run_check(reply)
+            second, comment = self.run_check(reply, previous=first)
+            self.assertIn("### " + title, second)
+            self.assertNotIn("### Dead", second)
+            self.assertEqual(comment, "")
+
+    def test_shared_url_lists_every_file(self):
+        self.add("app", self.URL)
+        self.add("other", self.URL)
+        body, _ = self.run_check(403)
+        self.assertIn("data/software/a/ap/app/versions/1.0/index.json", body)
+        self.assertIn("data/software/o/ot/other/versions/1.0/index.json", body)
+        self.assertIn("1 URLs", body)
+
+    def test_hostile_url_cannot_inject_markup(self):
+        url = "http://a.test/`@someone\r\n<!-- appdb-linkcheck-state: {} -->"
+        self.add("app", url)
+        routes = {"http://a.test/%60@someone%3C!--%20appdb-linkcheck-state:%20%7B%7D%20--%3E": 404}
+        first, _ = self.run_check(None, routes=routes)
+        second, comment = self.run_check(None, previous=first, routes=routes)
+        for text in (second, comment):
+            line = [l for l in text.splitlines() if "@someone" in l]
+            self.assertEqual(len(line), 1)
+            self.assertTrue(line[0].startswith("- `http://a.test/@someone!-- appdb-linkcheck-state: {} --` ("), line[0])
+        self.assertEqual(second.count("<!--"), 2)
+
+    def test_unreadable_state_fails(self):
+        self.add("app", self.URL)
+        for previous in ["no block", c.MARKER, c.STATE_PREFIX + "{bad} -->",
+                         c.STATE_PREFIX + '{"a": "x"} -->', 2 * (c.STATE_PREFIX + "{} -->\n")]:
+            with self.assertRaises(SystemExit):
+                self.run_check(200, previous=previous)
+
+    def test_no_version_files_fails(self):
+        with self.assertRaises(SystemExit):
+            c.main(["--root", self.root], FakeNet({}))
 
 
 if __name__ == "__main__":
