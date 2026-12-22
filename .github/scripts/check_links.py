@@ -12,8 +12,10 @@ import errno
 import glob
 import hashlib
 import http.client
+import io
 import ipaddress
 import json
+import math
 import os
 import re
 import socket
@@ -26,12 +28,16 @@ from urllib.parse import quote, urljoin, urlsplit
 
 USER_AGENT = "darling-appdb-linkcheck (+https://github.com/darlinghq/darling-appdb-database)"
 TIMEOUT = 20
+REQUEST_DEADLINE = 30
+RUN_DEADLINE = 35 * 60  # below the job's timeout-minutes, so the report still gets written
+BODY_LIMIT = 60000  # GitHub rejects issue bodies and comments over 65536 characters
 RETRIES = 2
 MAX_REDIRECTS = 5
 HOST_DELAY = 1.0
 FILE_EXTENSIONS = (".zip", ".dmg", ".sit", ".hqx", ".pkg", ".gz", ".xz", ".dsk")
 DEFAULT_PORTS = {"http": 80, "https": 443}
-NAT64 = ipaddress.ip_network("64:ff9b::/96")
+# IPv6 prefixes that carry an IPv4 address: compatible, mapped, SIIT, NAT64.
+EMBEDDED_V4 = [ipaddress.ip_network(n) for n in ("::/96", "::ffff:0:0/96", "::ffff:0:0:0/96", "64:ff9b::/96")]
 NO_ROUTE = (errno.ENETUNREACH, errno.EHOSTUNREACH, errno.EADDRNOTAVAIL)
 
 
@@ -39,38 +45,73 @@ class Refused(Exception):
     """A URL that must not be requested."""
 
 
+class Unreached(Exception):
+    """Given up without an answer: run deadline, or a host that already timed out."""
+
+
 def blocked(address: str) -> bool:
     ip = ipaddress.ip_address(address)
-    if ip.version == 6 and (ip.ipv4_mapped is not None or ip in NAT64):
+    if ip.version == 6 and any(ip in n for n in EMBEDDED_V4):
         return True
     return not ip.is_global or ip.is_multicast
+
+
+class TimedReader(io.RawIOBase):
+    def __init__(self, sock, left):
+        self.sock, self.left = sock, left
+
+    def readable(self):
+        return True
+
+    def readinto(self, buffer):
+        self.sock.settimeout(self.left())
+        return self.sock.recv_into(buffer)
+
+
+class TimedSocket:
+    """What http.client needs of a socket, with every wait bounded by left(),
+    so a server that drips bytes cannot outlast the deadline."""
+
+    def __init__(self, sock, left):
+        self.sock, self.left = sock, left
+
+    def sendall(self, data):
+        self.sock.settimeout(self.left())
+        self.sock.sendall(data)
+
+    def makefile(self, *args):
+        return io.BufferedReader(TimedReader(self.sock, self.left))
+
+    def close(self):
+        self.sock.close()
 
 
 # http.client never reads the proxy environment variables, so the pinned
 # address is the one really contacted.
 class PinnedHTTPConnection(http.client.HTTPConnection):
-    def __init__(self, host, ip, port, timeout):
-        super().__init__(host, port, timeout=timeout)
-        self.ip = ip
+    def __init__(self, host, ip, port, left):
+        super().__init__(host, port)
+        self.ip, self.left = ip, left
 
     def connect(self):
-        self.sock = socket.create_connection((self.ip, self.port), self.timeout)
+        self.sock = TimedSocket(socket.create_connection((self.ip, self.port), self.left()), self.left)
 
 
 class PinnedHTTPSConnection(http.client.HTTPSConnection):
-    def __init__(self, host, ip, port, timeout):
+    def __init__(self, host, ip, port, left):
         self.context = ssl.create_default_context()
-        super().__init__(host, port, timeout=timeout, context=self.context)
-        self.ip = ip
+        super().__init__(host, port, context=self.context)
+        self.ip, self.left = ip, left
 
     def connect(self):
-        sock = socket.create_connection((self.ip, self.port), self.timeout)
-        self.sock = self.context.wrap_socket(sock, server_hostname=self.host)
+        sock = socket.create_connection((self.ip, self.port), self.left())
+        sock.settimeout(self.left())  # bounds the whole handshake
+        self.sock = TimedSocket(self.context.wrap_socket(sock, server_hostname=self.host), self.left)
 
 
-def open_connection(scheme, host, ip, port, timeout):
+def open_connection(scheme, host, ip, port, left):
     cls = PinnedHTTPSConnection if scheme == "https" else PinnedHTTPConnection
-    return cls(host, ip, port, timeout)
+    return cls(host, ip, port, left)
 
 
 def resolve_host(host, port):
@@ -78,12 +119,21 @@ def resolve_host(host, port):
 
 
 class Net:
-    """The outside world, plus the one-request-per-host throttle."""
+    """The outside world, plus what one run shares: the per-host throttle, the
+    hosts that timed out and the run deadline."""
 
     def __init__(self, resolve=resolve_host, connect=open_connection, sleep=time.sleep, clock=time.monotonic):
         self.resolve, self.connect, self.sleep, self.clock = resolve, connect, sleep, clock
         self._guard = threading.Lock()
         self._hosts = {}
+        self.end = clock() + RUN_DEADLINE
+        self.timed_out = {}  # host -> the URL that may still retry it
+
+    def give_up(self, host, origin):
+        if self.clock() >= self.end:
+            raise Unreached("run deadline reached")
+        if self.timed_out.get(host, origin) != origin:
+            raise Unreached("host timed out earlier in this run")
 
     @contextlib.contextmanager
     def turn(self, host):
@@ -100,8 +150,32 @@ class Net:
                 slot[1] = self.clock()
 
 
+class Budget:
+    """Wall-clock allowance of one request across connect, TLS, reads, redirects
+    and all addresses. Waiting for the host's turn does not count."""
+
+    def __init__(self, net):
+        self.net, self.spent, self.since = net, 0.0, 0.0
+
+    @contextlib.contextmanager
+    def running(self):
+        self.since = self.net.clock()
+        try:
+            yield
+        finally:
+            self.spent += self.net.clock() - self.since
+
+    def left(self) -> float:
+        now = self.net.clock()
+        left = min(REQUEST_DEADLINE - self.spent - (now - self.since), self.net.end - now)
+        if left <= 0:
+            raise socket.timeout("deadline")
+        return min(left, TIMEOUT)
+
+
 def split_url(url: str):
     try:
+        url.encode("utf-8")  # a lone surrogate from JSON is not a URL
         parts = urlsplit(url)
         scheme, host = parts.scheme.lower(), parts.hostname
         if scheme not in DEFAULT_PORTS or not host:
@@ -117,9 +191,11 @@ def split_url(url: str):
     return scheme, host, port, target
 
 
-def send(url: str, method: str, net: Net):
+def send(url: str, method: str, net: Net, budget=None, origin=None):
     """One request to the checked address of url: (status, response headers)."""
+    budget, origin = budget or Budget(net), origin or url
     scheme, host, port, target = split_url(url)
+    net.give_up(host, origin)
     try:
         addresses = net.resolve(host, port)
     except ValueError as e:  # UnicodeError, embedded NUL
@@ -131,27 +207,31 @@ def send(url: str, method: str, net: Net):
         headers["Range"] = "bytes=0-0"
     errors = []
     with net.turn(host):
-        for ip in sorted(addresses, key=lambda a: ":" in a):
-            conn = net.connect(scheme, host, ip, port, TIMEOUT)
-            try:
-                conn.request(method, target, headers=headers)
-                response = conn.getresponse()
-                return response.status, response  # the body is never read
-            except ssl.SSLError:
-                raise
-            except OSError as e:
-                errors.append(e)
-            finally:
-                conn.close()
-    # "Refused" only if no address failed for another reason than a missing route.
-    other = [e for e in errors if not isinstance(e, ConnectionRefusedError) and e.errno not in NO_ROUTE]
-    refused = [e for e in errors if isinstance(e, ConnectionRefusedError)]
-    raise other[0] if other else (refused or errors)[0]
+        net.give_up(host, origin)
+        with budget.running():
+            for ip in sorted(addresses, key=lambda a: ":" in a):
+                conn = net.connect(scheme, host, ip, port, budget.left)
+                try:
+                    conn.request(method, target, headers=headers)
+                    response = conn.getresponse()
+                    return response.status, response  # the body is never read
+                except OSError as e:
+                    errors.append(e)
+                finally:
+                    conn.close()
+        # "Refused" only if no address failed for another reason than a missing route.
+        other = [e for e in errors if not isinstance(e, ConnectionRefusedError) and e.errno not in NO_ROUTE]
+        refused = [e for e in errors if isinstance(e, ConnectionRefusedError)]
+        error = other[0] if other else (refused or errors)[0]
+        if isinstance(error, socket.timeout) and net.clock() < net.end:
+            net.timed_out.setdefault(host, origin)
+        raise error
 
 
 def fetch(url: str, method: str, net: Net):
+    budget, origin = Budget(net), url
     for _ in range(MAX_REDIRECTS + 1):
-        status, response = send(url, method, net)
+        status, response = send(url, method, net, budget, origin)
         location = response.getheader("Location")
         if status not in (301, 302, 303, 307, 308) or not location:
             break
@@ -196,6 +276,8 @@ def attempt(url: str, net: Net) -> Result:
             status, response = fetch(url, "GET", net)
     except Refused as e:
         return Result("skipped", str(e))
+    except Unreached as e:
+        return Result("unreachable", str(e))
     except socket.gaierror as e:
         kind = "unreachable" if e.errno == socket.EAI_AGAIN else "dead"
         return Result(kind, "DNS failure", True)
@@ -215,9 +297,10 @@ def attempt(url: str, net: Net) -> Result:
 def probe(url: str, net: Net) -> Result:
     for retry in range(RETRIES + 1):
         result = attempt(url, net)
-        if not result.retry or retry == RETRIES:
+        delay = result.retry_after or 2 ** (retry + 1)
+        if not result.retry or retry == RETRIES or net.clock() + delay >= net.end:
             break
-        net.sleep(result.retry_after or 2 ** (retry + 1))
+        net.sleep(delay)
     return result
 
 
@@ -237,11 +320,11 @@ SECTIONS = [
 
 def safe(text: str) -> str:
     """PR-controlled text as a code span: no mentions or markup."""
-    return "`%s`" % re.sub(r"[\r\n<>`]", "", text)[:300]
+    return "`%s`" % re.sub(r"[\r\n<>`\ud800-\udfff]", "", text)[:300]
 
 
 def state_key(url: str) -> str:
-    return hashlib.sha256(url.encode("utf-8", "surrogatepass")).hexdigest()[:16]
+    return hashlib.sha256(json.dumps(url).encode("ascii")).hexdigest()[:16]
 
 
 def load_links(root: str) -> dict:
@@ -290,8 +373,23 @@ def entry(url: str, result: Result, files: list) -> str:
     return "- %s (%s): %s" % (safe(url), result.detail, ", ".join(safe(f) for f in files))
 
 
+def capped(head: list, blocks: list, limit: float = BODY_LIMIT) -> str:
+    """head, then the (heading, entries) blocks in order until limit; the rest is counted."""
+    text, omitted = "".join(line + "\n" for line in head), 0
+    for heading, entries in blocks:
+        for i, line in enumerate(entries):
+            more = "".join(x + "\n" for x in (heading if i == 0 else []) + [line])
+            if omitted or len(text) + len(more) > limit - 100:  # room for the count
+                omitted += 1
+            else:
+                text += more
+    if omitted:
+        text += "\nand %d more (see the run summary)\n" % omitted
+    return text
+
+
 def report(links: dict, results: dict, previous: dict):
-    """(body.md, comment.md) for this run."""
+    """(body.md, comment.md, summary.md) for this run; the summary is never cut."""
     state, sections, new = {}, {}, []
     for url, files in links.items():
         result, key = results[url], state_key(url)
@@ -305,20 +403,19 @@ def report(links: dict, results: dict, previous: dict):
                 new.append(entry(url, result, files))
         if section != "ok":
             sections.setdefault(section, []).append(entry(url, result, files))
-    body = [MARKER, "%s%s -->" % (STATE_PREFIX, json.dumps(state, sort_keys=True)),
+    head = [MARKER, "%s%s -->" % (STATE_PREFIX, json.dumps(state, sort_keys=True)),
             "Weekly check of the download links: %d URLs, %d answered normally. This text is rewritten on every run."
             % (len(links), sum(r.kind == "ok" for r in results.values()))]
-    for section, title in SECTIONS:
-        if section in sections:
-            body += ["", "### %s (%d)" % (title, len(sections[section])), ""] + sections[section]
-    comment = ["Newly confirmed dead download links:", ""] + new if new else []
-    return "\n".join(body) + "\n", "".join(line + "\n" for line in comment)
+    blocks = [(["", "### %s (%d)" % (title, len(sections[s])), ""], sections[s])
+              for s, title in SECTIONS if s in sections]
+    comment = capped(["Newly confirmed dead download links:", ""], [([], new)]) if new else ""
+    return capped(head, blocks), comment, capped(head, blocks, math.inf)
 
 
 def main(argv=None, net=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--previous", help="file holding the current body of the tracking issue")
-    parser.add_argument("--root", default=".", help="repository root; body.md and comment.md are written there")
+    parser.add_argument("--root", default=".", help="repository root; body.md, comment.md and summary.md are written there")
     args = parser.parse_args(argv)
     previous = {}
     if args.previous:
@@ -328,7 +425,7 @@ def main(argv=None, net=None) -> int:
     net = net or Net()
     with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
         results = dict(zip(links, pool.map(lambda url: probe(url, net), links)))
-    for name, text in zip(("body.md", "comment.md"), report(links, results, previous)):
+    for name, text in zip(("body.md", "comment.md", "summary.md"), report(links, results, previous)):
         with open(os.path.join(args.root, name), "w", encoding="utf-8") as f:
             f.write(text)
     return 0

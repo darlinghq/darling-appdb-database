@@ -4,6 +4,7 @@ tested with a patched socket."""
 import errno
 import json
 import os
+import re
 import socket
 import ssl
 import tempfile
@@ -22,6 +23,11 @@ class FakeResponse:
 
     def getheader(self, name, default=None):
         return self.headers.get(name.lower(), default)
+
+
+class Slow:
+    def __init__(self, seconds, reply=200):
+        self.seconds, self.reply = seconds, reply
 
 
 class FakeNet(c.Net):
@@ -46,7 +52,7 @@ class FakeNet(c.Net):
             raise got
         return got
 
-    def fake_connect(self, scheme, host, ip, port, timeout):
+    def fake_connect(self, scheme, host, ip, port, left):
         net = self
 
         class Conn:
@@ -59,6 +65,10 @@ class FakeNet(c.Net):
                 reply = replies.pop(0) if len(replies) > 1 else replies[0]
                 if isinstance(reply, dict):
                     reply = reply[method]
+                if isinstance(reply, Slow):
+                    net.now += reply.seconds
+                    left()  # what the real socket does before its next wait
+                    reply = reply.reply
                 if isinstance(reply, Exception):
                     raise reply
                 self.reply = reply
@@ -86,7 +96,8 @@ class AddressTest(unittest.TestCase):
         for addr in ["127.0.0.1", "10.1.2.3", "192.168.0.1", "172.16.0.1", "169.254.169.254",
                      "100.64.0.1", "0.0.0.0", "224.0.0.1", "::1", "::", "fe80::1", "fc00::1",
                      "ff0e::1", "::ffff:127.0.0.1", "::ffff:93.184.216.34", "64:ff9b::7f00:1",
-                     "64:ff9b::5db8:d822"]:
+                     "64:ff9b::5db8:d822", "::127.0.0.1", "::93.184.216.34", "::ffff:0:127.0.0.1",
+                     "::ffff:0:93.184.216.34"]:
             self.assertTrue(c.blocked(addr), addr)
 
     def test_global_addresses_pass(self):
@@ -116,6 +127,9 @@ class SendTest(unittest.TestCase):
             with self.assertRaises(c.Refused, msg=addrs):
                 self.send("http://evil.test/x", {}, {"evil.test": addrs})
             self.assertEqual(self.net.calls, [])
+
+    def test_host_is_idna_encoded(self):
+        self.assertEqual(self.send("http://b\u00fccher.test/x", {"http://xn--bcher-kva.test/x": 200}), 200)
 
     def test_url_is_percent_encoded(self):
         url = "http://a.test/a b\u00e9?q=1%202&r=[3]"
@@ -235,6 +249,92 @@ class ProbeTest(unittest.TestCase):
         self.assertEqual(got.kind, "skipped")
 
 
+class DripSocket:
+    """A server that sends one byte of an endless header every `pause` seconds."""
+
+    def __init__(self, clock, pause):
+        self.clock, self.pause, self.timeouts = clock, pause, []
+        self.data = iter(b"HTTP/1.1 200 OK\r\nX: " + b"a" * 1000)
+
+    def settimeout(self, seconds):
+        self.timeouts.append(seconds)
+
+    def sendall(self, data):
+        pass
+
+    def recv_into(self, buffer):
+        self.clock[0] += self.pause
+        buffer[0] = next(self.data)
+        return 1
+
+    def close(self):
+        pass
+
+
+class DeadlineTest(unittest.TestCase):
+    def test_slow_drip_server_is_cut_off(self):
+        clock = [0.0]
+        sock = DripSocket(clock, 2.0)
+        net = c.Net(resolve=lambda h, p: [PUBLIC], sleep=lambda s: None, clock=lambda: clock[0])
+        with mock.patch("socket.create_connection", return_value=sock):
+            with self.assertRaises(socket.timeout):
+                c.send("http://a.test/x", "HEAD", net)
+        self.assertEqual(clock[0], c.REQUEST_DEADLINE)
+        self.assertLessEqual(sock.timeouts[-1], 2.0)
+
+    def test_deadline_covers_all_redirects(self):
+        routes = {"http://h%d.test/" % i: Slow(12, redirect("http://h%d.test/" % (i + 1))) for i in range(6)}
+        net = FakeNet(routes)
+        self.assertEqual(c.probe("http://h0.test/", net).kind, "unreachable")
+        self.assertEqual(net.calls[:4][-1][1], "http://h0.test/")  # third hop expired, retried from the start
+
+    def test_deadline_covers_all_addresses(self):
+        clock, timeouts = [0.0], []
+
+        def drop(address, timeout, *args):
+            timeouts.append(timeout)
+            clock[0] += timeout
+            raise socket.timeout()
+
+        net = c.Net(resolve=lambda h, p: [PUBLIC, "8.8.8.8", "1.1.1.1"], sleep=lambda s: None,
+                    clock=lambda: clock[0])
+        with mock.patch("socket.create_connection", side_effect=drop):
+            with self.assertRaises(socket.timeout):
+                c.send("http://a.test/x", "HEAD", net)
+        self.assertEqual(timeouts, [20, 10])
+
+    def test_waiting_for_the_host_turn_is_not_counted(self):
+        routes = {"http://a.test/%d" % i: Slow(5.9, redirect("/%d" % (i + 1))) for i in range(5)}
+        routes["http://a.test/5"] = 200
+        net = FakeNet(routes)
+        self.assertEqual(c.probe("http://a.test/0", net).kind, "ok")
+        self.assertEqual(net.sleeps, [1.0] * 5)
+
+    def test_packet_drop_host_is_tried_for_one_url_only(self):
+        net = FakeNet({"http://a.test/1": Slow(20, socket.timeout()), "http://b.test/": 200,
+                       "http://b.test/r": redirect("http://a.test/1")})
+        first = c.probe("http://a.test/1", net)
+        self.assertEqual((first.kind, len(net.calls)), ("unreachable", 3))
+        for url in ["http://a.test/2", "http://b.test/r"]:
+            got = c.probe(url, net)
+            self.assertEqual((got.kind, got.detail), ("unreachable", "host timed out earlier in this run"), url)
+        self.assertEqual([u for _, u, _ in net.calls[3:]], ["http://b.test/r"])
+        self.assertEqual(c.probe("http://b.test/", net).kind, "ok")
+
+    def test_no_retry_past_the_run_deadline(self):
+        net = FakeNet({"http://a.test/x": 500})
+        net.now = c.RUN_DEADLINE - 1.5
+        c.probe("http://a.test/x", net)
+        self.assertEqual(net.methods(), ["HEAD", "GET"])
+        self.assertEqual(net.sleeps, [1.0])  # the per-host delay only
+
+    def test_run_deadline_cuts_a_request_short(self):
+        net = FakeNet({"http://a.test/x": Slow(6)})
+        net.now = c.RUN_DEADLINE - 5
+        self.assertEqual(c.probe("http://a.test/x", net).kind, "unreachable")
+        self.assertEqual(net.timed_out, {})
+
+
 class PinnedConnectionTest(unittest.TestCase):
     def setUp(self):
         self.sock = mock.MagicMock()
@@ -246,7 +346,7 @@ class PinnedConnectionTest(unittest.TestCase):
         sent = []
         self.sock.sendall.side_effect = sent.append
         with mock.patch.dict(os.environ, {"http_proxy": "http://127.0.0.1:1", "HTTP_PROXY": "http://127.0.0.1:1"}):
-            conn = c.open_connection("http", "a.test", PUBLIC, 80, 20)
+            conn = c.open_connection("http", "a.test", PUBLIC, 80, lambda: 20)
             conn.request("HEAD", "/x", headers={})
         self.assertEqual(self.create.call_args[0][:2], ((PUBLIC, 80), 20))
         self.assertIn(b"Host: a.test\r\n", b"".join(sent))
@@ -257,7 +357,7 @@ class PinnedConnectionTest(unittest.TestCase):
         self.assertTrue(real.check_hostname)
         with mock.patch("ssl.create_default_context", return_value=context), \
                 mock.patch.dict(os.environ, {"https_proxy": "http://127.0.0.1:1"}):
-            conn = c.open_connection("https", "a.test", PUBLIC, 443, 20)
+            conn = c.open_connection("https", "a.test", PUBLIC, 443, lambda: 20)
             conn.connect()
         self.assertEqual(self.create.call_args[0][:2], ((PUBLIC, 443), 20))
         context.wrap_socket.assert_called_once_with(self.sock, server_hostname="a.test")
@@ -359,6 +459,39 @@ class ReportTest(unittest.TestCase):
                          c.STATE_PREFIX + '{"a": "x"} -->', 2 * (c.STATE_PREFIX + "{} -->\n")]:
             with self.assertRaises(SystemExit):
                 self.run_check(200, previous=previous)
+
+    def test_after_the_run_deadline_the_report_is_still_written(self):
+        self.add("app", self.URL)
+        net = FakeNet({})
+        net.now = c.RUN_DEADLINE
+        self.assertEqual(c.main(["--root", self.root], net), 0)
+        self.assertEqual(net.calls, [])
+        self.assertIn("run deadline reached", self.read("body.md"))
+        self.assertIn("run deadline reached", self.read("summary.md"))
+
+    def test_lone_surrogate_is_not_checked(self):
+        self.add("app", "https://a.test/\ud800")
+        body, _ = self.run_check(None, routes={})
+        self.assertIn("### Not checked (1)", body)
+        self.assertIn("malformed URL", body)
+
+    def test_url_is_cut_at_300_characters(self):
+        self.assertEqual(c.safe("a" * 400), "`%s`" % ("a" * 300))
+
+    def test_long_report_is_capped_dead_first(self):
+        links = {"http://a.test/%04d/%s" % (i, "x" * 200): ["f"] for i in range(600)}
+        results = {u: c.Result("dead" if i >= 300 else "unreachable", "d") for i, u in enumerate(links)}
+        previous = {c.state_key(u): "suspect" for u in links}
+        body, comment, summary = c.report(links, results, previous)
+        for text in (body, comment):
+            self.assertLess(len(text), c.BODY_LIMIT)
+            shown = sum(line.startswith("- ") for line in text.splitlines())
+            more = int(re.search(r"and (\d+) more \(see the run summary\)", text).group(1))
+            self.assertEqual(shown + more, 600 if text is body else 300)
+        self.assertEqual(len(c.load_state(body)), 300)
+        self.assertNotIn("### Unreachable", body)  # dead links took all the room
+        self.assertEqual(sum(line.startswith("- ") for line in summary.splitlines()), 600)
+        self.assertNotIn("more (see", summary)
 
     def test_no_version_files_fails(self):
         with self.assertRaises(SystemExit):
