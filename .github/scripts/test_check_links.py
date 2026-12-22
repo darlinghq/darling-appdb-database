@@ -142,6 +142,97 @@ class SendTest(unittest.TestCase):
         self.assertEqual(net.sleeps, [1.0])
 
 
+class ProbeTest(unittest.TestCase):
+    def probe(self, url, routes, hosts=None):
+        self.net = FakeNet(routes, hosts)
+        return c.probe(url, self.net)
+
+    def test_head_ok_needs_no_get(self):
+        self.assertEqual(self.probe("http://a.test/x.zip", {"http://a.test/x.zip": 200}).kind, "ok")
+        self.assertEqual(self.net.methods(), ["HEAD"])
+        self.assertEqual(self.net.calls[0][2]["User-Agent"], c.USER_AGENT)
+
+    def test_head_405_then_ranged_get_206(self):
+        got = self.probe("http://a.test/x", {"http://a.test/x": {"HEAD": 405, "GET": 206}})
+        self.assertEqual(got.kind, "ok")
+        self.assertEqual(self.net.methods(), ["HEAD", "GET"])
+        self.assertEqual(self.net.calls[1][2]["Range"], "bytes=0-0")
+
+    def test_classes(self):
+        cases = {404: "dead", 410: "dead", 401: "unverified", 403: "unverified", 429: "unverified",
+                 451: "unverified", 400: "unreachable", 500: "unreachable", 503: "unreachable",
+                 (403, (("cf-mitigated", "challenge"),)): "unverified",
+                 (404, (("cf-mitigated", "challenge"),)): "unverified"}
+        for reply, kind in cases.items():
+            if isinstance(reply, tuple):
+                reply = (reply[0], dict(reply[1]))
+            got = self.probe("http://a.test/x", {"http://a.test/x": reply})
+            self.assertEqual(got.kind, kind, reply)
+
+    def test_network_errors(self):
+        cases = [(ConnectionRefusedError(), "dead"), (socket.timeout(), "unreachable"),
+                 (ssl.SSLCertVerificationError("bad chain"), "unreachable"),
+                 (ConnectionResetError(), "unreachable")]
+        for error, kind in cases:
+            self.assertEqual(self.probe("https://a.test/x", {"https://a.test/x": error}).kind, kind, error)
+
+    def test_dns_failure_is_dead_but_temporary_failure_is_not(self):
+        gone = socket.gaierror(socket.EAI_NONAME, "no such host")
+        self.assertEqual(self.probe("http://a.test/x", {}, {"a.test": gone}).kind, "dead")
+        flaky = socket.gaierror(socket.EAI_AGAIN, "try again")
+        self.assertEqual(self.probe("http://a.test/x", {}, {"a.test": flaky}).kind, "unreachable")
+
+    def test_file_url_serving_html(self):
+        html = (200, {"Content-Type": "text/html; charset=utf-8"})
+        for ext in c.FILE_EXTENSIONS:
+            url = "http://a.test/App" + ext.upper()
+            self.assertEqual(self.probe(url, {url: html}).kind, "webpage", ext)
+        self.assertEqual(self.probe("http://a.test/page", {"http://a.test/page": html}).kind, "ok")
+
+    def test_redirect_target_is_checked_and_pinned(self):
+        routes = {"http://a.test/x": redirect("http://b.test/y"), "http://b.test/y": 200}
+        self.assertEqual(self.probe("http://a.test/x", routes, {"b.test": ["8.8.8.8"]}).kind, "ok")
+        self.assertEqual(self.net.pinned, [("a.test", PUBLIC), ("b.test", "8.8.8.8")])
+        got = self.probe("http://a.test/x", routes, {"b.test": ["127.0.0.1"]})
+        self.assertEqual(got.kind, "skipped")
+        self.assertEqual(self.net.pinned, [("a.test", PUBLIC)])
+
+    def test_redirect_to_file_scheme_is_refused(self):
+        got = self.probe("http://a.test/x", {"http://a.test/x": redirect("file:///etc/passwd", 301)})
+        self.assertEqual(got.kind, "skipped")
+        self.assertEqual(len(self.net.calls), 1)
+
+    def test_relative_redirect_and_cap(self):
+        routes = {"http://a.test/%d" % i: redirect("/%d" % (i + 1), 307) for i in range(7)}
+        routes["http://a.test/5"] = 200
+        self.assertEqual(self.probe("http://a.test/0", routes).kind, "ok")
+        self.assertEqual(len(self.net.calls), 6)
+        loop = {"http://a.test/x": redirect("/x", 308)}
+        got = self.probe("http://a.test/x", loop)
+        self.assertEqual(got.kind, "unreachable")
+        self.assertEqual(len(self.net.calls), 2 * 6)  # HEAD then GET, each 1 + 5 redirects
+
+    def test_two_retries_with_backoff(self):
+        for reply in [500, 429, socket.timeout(), ConnectionRefusedError()]:
+            self.probe("http://a.test/x", {"http://a.test/x": {"HEAD": reply, "GET": reply}})
+            self.assertEqual(self.net.methods().count("HEAD"), 3, reply)
+        got = self.probe("http://a.test/x", {"http://a.test/x": [500, 500, 200]})
+        self.assertEqual(got.kind, "ok")
+
+    def test_no_retry_for_final_answers(self):
+        for reply in [404, 403, ssl.SSLError("x")]:
+            self.probe("http://a.test/x", {"http://a.test/x": reply})
+            self.assertEqual(self.net.methods().count("HEAD"), 1, reply)
+
+    def test_retry_after_is_capped(self):
+        self.probe("http://a.test/x", {"http://a.test/x": (429, {"Retry-After": "3600"})})
+        self.assertEqual(max(self.net.sleeps), 60)
+
+    def test_malformed_redirect_is_refused(self):
+        got = self.probe("http://a.test/x", {"http://a.test/x": redirect("http://[::1")})
+        self.assertEqual(got.kind, "skipped")
+
+
 class PinnedConnectionTest(unittest.TestCase):
     def setUp(self):
         self.sock = mock.MagicMock()
