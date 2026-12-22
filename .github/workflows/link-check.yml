@@ -1,0 +1,73 @@
+name: link-check
+
+# Weekly check of every version's download URL (.github/scripts/check_links.py).
+# The result is one tracking issue, rewritten on every run, with a comment only
+# when a link is newly confirmed dead. There is deliberately no pull request
+# trigger: this job has a token that can write issues.
+#
+# Repository setting this relies on: Issues enabled. Without it the run fails;
+# the report is still in the run's summary.
+
+on:
+  schedule:
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: link-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Read the tracking issue
+        id: issue
+        run: |
+          : > previous.md
+          enabled=$(gh api "repos/${GH_REPO}" --jq .has_issues)
+          echo "enabled=${enabled}" >> "$GITHUB_OUTPUT"
+          if [ "$enabled" = true ]; then
+            # Only the issue this workflow opened: anyone can copy the marker.
+            number=$(gh issue list --author app/github-actions --state all --limit 1000 --json number,body \
+              --jq 'map(select(.body | contains("<!-- appdb-linkcheck -->"))) | sort_by(.number) | .[0].number // empty')
+            if [ -n "$number" ]; then
+              gh issue view "$number" --json body --jq .body > previous.md
+              echo "number=${number}" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Check the links
+        run: |
+          python3 .github/scripts/check_links.py --previous previous.md
+          cat body.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Update the tracking issue
+        env:
+          ENABLED: ${{ steps.issue.outputs.enabled }}
+          NUMBER: ${{ steps.issue.outputs.number }}
+        run: |
+          if [ "$ENABLED" != true ]; then
+            echo "::error::Issues are disabled on ${GH_REPO}, so the tracking issue cannot be written. A repository admin must enable them (Settings, General, Features). The report is in this run's summary."
+            exit 1
+          fi
+          if [ -z "$NUMBER" ]; then
+            gh issue create --title "Broken download links" --body-file body.md
+            exit 0
+          fi
+          # Comment before rewriting the body: if the comment fails, the next run announces again.
+          if [ -s comment.md ]; then
+            gh issue comment "$NUMBER" --body-file comment.md
+          fi
+          gh issue edit "$NUMBER" --body-file body.md
