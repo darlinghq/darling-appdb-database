@@ -276,6 +276,17 @@ class ValidatePR(unittest.TestCase):
         self.assertError(r, base + ": darling.ref")
         self.assertError(r, base + ": failure.signal")
 
+    def test_surrogates_in_any_string_are_errors(self):
+        bad = "https://a.test/\ud800"
+        report = PC + "/versions/0.6.5a/reports/ab12cd34.json"
+        for files in ({SW + "/index.json": new_software(), SW + "/versions/1.1/index.json": new_version(download=bad)},
+                      {report: new_report(description="works \udfff")},
+                      {SW + "/index.json": new_software(links={"\ud800": "https://example.com"})}):
+            with self.subTest(files=list(files)):
+                r = self.evaluate(files)
+                self.assertError(r, "unpaired surrogate")
+                r.to_json().encode("utf-8")
+
     def test_report_referencing_a_missing_screenshot_is_an_error(self):
         base = PC + "/versions/0.6.5a/reports/ab12cd34.json"
         self.assertError(self.evaluate({base: new_report(["screenshot-0.png"])}), "screenshot")

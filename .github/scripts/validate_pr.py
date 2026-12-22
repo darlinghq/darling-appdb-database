@@ -191,6 +191,15 @@ def expected_shard(name: str):
     return name[0], (name[:2] if len(name) > 1 else "_")
 
 
+def has_surrogate(value) -> bool:
+    """True if any string or key holds a surrogate, which cannot be encoded as UTF-8."""
+    if isinstance(value, str):
+        return any(unicodedata.category(c) == "Cs" for c in value)
+    if isinstance(value, dict):
+        return any(has_surrogate(x) for pair in value.items() for x in pair)
+    return isinstance(value, list) and any(has_surrogate(x) for x in value)
+
+
 def load_json(repo, entry, errors):
     try:
         data = json.loads(blob(repo, entry.sha).decode("utf-8"))
@@ -199,6 +208,9 @@ def load_json(repo, entry, errors):
         return None
     if not isinstance(data, dict):
         errors.append("%s: JSON must be an object" % entry.path)
+        return None
+    if has_surrogate(data):
+        errors.append("%s: text contains an unpaired surrogate (\\ud800 to \\udfff)" % entry.path)
         return None
     return data
 
