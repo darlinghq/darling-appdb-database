@@ -392,9 +392,17 @@ class Unit(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertIn(text, check(value) or "")
 
+    def test_echoed_text_drops_invisible_characters(self):
+        for char in ("\u202e", "\u200b", "\ufeff", "\u2028", "\u2029", "\ud800"):
+            with self.subTest(char=ascii(char)):
+                self.assertEqual(v.clean("x" + char), "x")
+        err = v.darling_error({"ref": "0123abc", "x\u202e": 1})
+        self.assertNotIn("\u202e", v.Result(errors=[err]).markdown())
+
     def test_valid_darling_shapes(self):
         self.assertAccepted(v.darling_error, (
-            {"ref": "0123abc"}, {"ref": "a" * 40}, {"ref": "v0.1.20260608"},
+            {"ref": "0123abc"}, {"ref": "a" * 40}, {"ref": "v0.1.20260608"}, {"ref": "v0.1.20260222"},
+            {"ref": "v1234.1234.1234567890"},
             {"ref": "0123abc", "modified": True}, {"ref": "0123abc", "modified": False}))
 
     def test_invalid_darling_shapes(self):
@@ -404,7 +412,8 @@ class Unit(unittest.TestCase):
             ({"ref": None}, ref), ({"ref": 1234567}, ref), ({"ref": "0123ab"}, ref), ({"ref": "a" * 41}, ref),
             ({"ref": "0123ABC"}, ref), ({"ref": "0123abc\n"}, ref), ({"ref": "0123abc/.."}, ref),
             ({"ref": "v1.2"}, ref), ({"ref": "1.2.3"}, ref), ({"ref": "v1.2.3-rc1"}, ref),
-            ({"ref": "v\u0661.2.3"}, ref),
+            ({"ref": "v\u0661.2.3"}, ref), ({"ref": "v12345.1.1"}, ref), ({"ref": "v1.12345.1"}, ref),
+            ({"ref": "v0.1." + "1" * 11}, ref),
             ({"ref": "0123abc", "modified": 1}, "darling.modified"),
             ({"ref": "0123abc", "modified": "true"}, "darling.modified"),
             ({"ref": "0123abc", "modified": None}, "darling.modified"),
@@ -412,7 +421,8 @@ class Unit(unittest.TestCase):
 
     def test_valid_failure_shapes(self):
         self.assertAccepted(v.failure_error, [
-            {"symbol": "_OBJC_CLASS_$_NSFoo"}, {"symbol": "-[NSFoo bar:baz:]"}, {"symbol": "x" * 300},
+            {"symbol": "_OBJC_CLASS_$_NSFoo"}, {"symbol": "-[NSFoo bar:]"}, {"symbol": "x" * 300},
+            {"framework": "Electron Framework"},
             {"framework": "AppKit"}, {"framework": "libc++.1.dylib"}, {"framework": "a" * 100},
             {"symbol": "_f", "framework": "AppKit", "signal": "SIGABRT"},
             ] + [{"signal": s} for s in ("SIGABRT", "SIGBUS", "SIGFPE", "SIGILL", "SIGKILL", "SIGSEGV", "SIGSYS", "SIGTRAP")])
@@ -425,9 +435,17 @@ class Unit(unittest.TestCase):
             ({"symbol": "x" * 301}, symbol), ({"symbol": "a`b"}, symbol), ({"symbol": "a\nb"}, symbol),
             ({"symbol": "a\tb"}, symbol), ({"symbol": "a\x00b"}, symbol), ({"symbol": "a\x7fb"}, symbol),
             ({"symbol": "a\x85b"}, symbol), ({"symbol": "a\u2028b"}, symbol), ({"symbol": "a\u2029b"}, symbol),
+            ({"symbol": "a\u202eb"}, symbol), ({"symbol": "a\u200bb"}, symbol), ({"symbol": "\ufeffa"}, symbol),
+            ({"symbol": "a\ud800"}, symbol), ({"symbol": "NSF\u043e\u043e"}, symbol), ({"symbol": "   "}, symbol),
+            ({"symbol": " a"}, symbol), ({"symbol": "a "}, symbol), ({"symbol": "a  b"}, symbol),
+            ({"framework": "App\u202eKit"}, framework), ({"framework": "App\u200bKit"}, framework),
+            ({"framework": "\ufeffAppKit"}, framework), ({"framework": "AppKit\ud800"}, framework),
+            ({"framework": "\u0410ppKit"}, framework), ({"framework": "   "}, framework),
+            ({"framework": " AppKit"}, framework), ({"framework": "AppKit "}, framework),
+            ({"framework": "App  Kit"}, framework), ({"framework": "a " * 50 + "a"}, framework),
             ({"framework": ""}, framework), ({"framework": None}, framework), ({"framework": 1}, framework),
             ({"framework": "a" * 101}, framework), ({"framework": ".hidden"}, framework),
-            ({"framework": "A/B"}, framework), ({"framework": "App Kit"}, framework),
+            ({"framework": "A/B"}, framework), ({"framework": "App`Kit"}, framework),
             ({"framework": "AppKit\n"}, framework),
             ({"signal": "SIGFOO"}, signal), ({"signal": "sigsegv"}, signal), ({"signal": 11}, signal),
             ({"signal": ["SIGSEGV"]}, signal), ({"signal": None}, signal),

@@ -72,10 +72,13 @@ MAX_VERSION = 50
 
 # Keep the report "darling" and "failure" rules in sync with
 # darling-appdb-backend (validation.go).
-DARLING_REF = re.compile(r"[0-9a-f]{7,40}|v[0-9]+\.[0-9]+\.[0-9]+")
-FRAMEWORK_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+-]{0,99}")
+DARLING_REF = re.compile(r"[0-9a-f]{7,40}|v[0-9]{1,4}\.[0-9]{1,4}\.[0-9]{1,10}")
+# Printable ASCII with single inner spaces, so lengths are byte counts.
+SYMBOL_TEXT = re.compile(r"[\x21-\x7e]+(?: [\x21-\x7e]+)*")
+FRAMEWORK_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._+-]*(?: [A-Za-z0-9._+-]+)*")
 SIGNALS = {"SIGABRT", "SIGBUS", "SIGFPE", "SIGILL", "SIGKILL", "SIGSEGV", "SIGSYS", "SIGTRAP"}
 MAX_SYMBOL = 300
+MAX_FRAMEWORK = 100
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 JPEG_MAGIC = b"\xff\xd8\xff"
@@ -112,7 +115,9 @@ class Result:
 
 def clean(text: str) -> str:
     """Make PR-controlled text safe to quote in a comment (no backticks/newlines, bounded)."""
-    return str(text).replace("`", "'").replace("\n", " ").replace("\r", " ")[:300]
+    text = str(text).replace("`", "'").replace("\n", " ").replace("\r", " ")
+    # Format characters (bidi controls, zero-width), separators and surrogates.
+    return "".join(c for c in text if unicodedata.category(c) not in ("Cf", "Zl", "Zp", "Cs"))[:300]
 
 
 @dataclass
@@ -250,13 +255,12 @@ def failure_error(value) -> Optional[str]:
         return "failure must not be empty"
     if "symbol" in value:
         symbol = value["symbol"]
-        # Cc: control characters; Zl, Zp: the Unicode line and paragraph separators.
-        if (not isinstance(symbol, str) or not 0 < len(symbol) <= MAX_SYMBOL or "`" in symbol
-                or any(unicodedata.category(c) in ("Cc", "Zl", "Zp") for c in symbol)):
-            return "failure.symbol must be one line of 1 to %d characters without backticks or control characters" % MAX_SYMBOL
+        if not isinstance(symbol, str) or len(symbol) > MAX_SYMBOL or "`" in symbol or not SYMBOL_TEXT.fullmatch(symbol):
+            return ("failure.symbol must be 1 to %d printable ASCII characters without backticks "
+                    "or leading, trailing or repeated spaces" % MAX_SYMBOL)
     if "framework" in value:
         framework = value["framework"]
-        if not isinstance(framework, str) or not FRAMEWORK_NAME.fullmatch(framework):
+        if not isinstance(framework, str) or len(framework) > MAX_FRAMEWORK or not FRAMEWORK_NAME.fullmatch(framework):
             return "failure.framework must be a file name such as AppKit or libfoo.dylib"
     if "signal" in value:
         signal = value["signal"]
