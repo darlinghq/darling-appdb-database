@@ -2,6 +2,7 @@
 connection and the sleeps are injected, and the pinned connection classes are
 tested with a patched socket."""
 import errno
+import io
 import json
 import os
 import re
@@ -271,7 +272,56 @@ class DripSocket:
         pass
 
 
+class DripTlsSocket(DripSocket):
+    """Connected after 15 s, a 10 s handshake, then a header that drips for
+    minutes. makefile() is a plain socket's: no deadline of its own."""
+
+    def __init__(self, clock):
+        super().__init__(clock, 2.0)
+        self.data = iter(b"HTTP/1.1 200 OK\r\nX: " + b"a" * 100 + b"\r\n\r\n")
+        self.timeout = self.handshake_timeout = self.send_timeout = None
+
+    def connect(self, address, timeout, *args):
+        self.clock[0] += 15
+        self.timeout = timeout
+        return self
+
+    def wrap_socket(self, sock, server_hostname):
+        self.handshake_timeout = self.timeout
+        self.clock[0] += 10
+        return self
+
+    def settimeout(self, seconds):
+        self.timeout = seconds
+
+    def sendall(self, data):
+        self.send_timeout = self.timeout
+
+    def makefile(self, *args):
+        return io.BufferedReader(c.TimedReader(self, lambda: self.timeout))
+
+
 class DeadlineTest(unittest.TestCase):
+    def test_https_handshake_send_and_slow_drip_are_bounded(self):
+        clock = [0.0]
+        sock = DripTlsSocket(clock)
+        net = c.Net(resolve=lambda h, p: [PUBLIC], sleep=lambda s: None, clock=lambda: clock[0])
+        with mock.patch("socket.create_connection", side_effect=sock.connect), \
+                mock.patch("ssl.create_default_context", return_value=sock):
+            with self.assertRaises(socket.timeout):
+                c.send("https://a.test/x", "HEAD", net)
+        self.assertEqual(sock.handshake_timeout, c.REQUEST_DEADLINE - 15)
+        self.assertEqual(sock.send_timeout, c.REQUEST_DEADLINE - 25)
+        self.assertLessEqual(clock[0], c.REQUEST_DEADLINE + sock.pause)
+
+    def test_run_deadline_is_checked_again_after_the_host_turn(self):
+        net = FakeNet({"http://a.test/x": 200})
+        net.now = c.RUN_DEADLINE - 0.5
+        c.send("http://a.test/x", "HEAD", net)
+        with self.assertRaisesRegex(c.Unreached, "run deadline"):
+            c.send("http://a.test/x", "HEAD", net)  # the host delay crosses the deadline
+        self.assertEqual(len(net.calls), 1)
+
     def test_slow_drip_server_is_cut_off(self):
         clock = [0.0]
         sock = DripSocket(clock, 2.0)
@@ -492,6 +542,17 @@ class ReportTest(unittest.TestCase):
         self.assertNotIn("### Unreachable", body)  # dead links took all the room
         self.assertEqual(sum(line.startswith("- ") for line in summary.splitlines()), 600)
         self.assertNotIn("more (see", summary)
+
+    def test_cap_keeps_room_for_the_count(self):
+        lines = ["a" * 49, "b" * 49, "c" * 49]
+        self.assertEqual(c.capped([], [([], lines)], 200),
+                         "%s\n%s\n\nand 1 more (see the run summary)\n" % (lines[0], lines[1]))
+        self.assertEqual(c.capped([], [([], ["a" * 49, "b" * 50])], 200),  # one character over
+                         "%s\n\nand 1 more (see the run summary)\n" % lines[0])
+
+    def test_cap_stops_at_the_first_line_that_does_not_fit(self):
+        self.assertEqual(c.capped([], [([], ["a" * 49, "b" * 99, "c"])], 200),
+                         "%s\n\nand 2 more (see the run summary)\n" % ("a" * 49))
 
     def test_no_version_files_fails(self):
         with self.assertRaises(SystemExit):
