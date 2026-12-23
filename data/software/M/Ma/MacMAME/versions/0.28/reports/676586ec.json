@@ -1,0 +1,9 @@
+{
+	"status": "bronze",
+	"description": "MacMAME 0.28 starts on X11 and Wayland, shows its notice and its game-selection window, and quits cleanly. That is as far as I could take it: it needs arcade ROM images to play anything, and I did not supply any, so gameplay, video and sound are untested. Bronze reflects that limited scope.\n\n**What I saw:**\n- The \"do not distribute with ROM images\" notice appears and closes with OK or Return.\n- The selection window shows the size, full screen, interlace, sound and throttle options, with Quit and Play buttons. The game list is empty without ROMs.\n- Pressing Play with no usable game shows a message saying the game is not supported, and the program quits when you dismiss it. The Quit button quits cleanly.\n- The menu bar is drawn (File, Edit, Options, Debug). The menus do not react while these modal windows are open, as usual for a modal dialog.\n- The windows look right on both X11 and Wayland, and the program uses little processor time while it waits (below 10% of one core on my machine).\n\n**How I ran it:** the download is a BinHex-encoded StuffIt archive. I unpacked it with `unar -forks hidden`, copied the folder into the guest with `ditto --rsrc --extattr` so the resource forks came along, and started the program with `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp`. It is a PowerPC program, so it needs a PowerPC-enabled Darling from late December 2026 or newer.\n\nTested on Arch Linux with X11 and with Wayland (headless sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
