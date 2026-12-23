@@ -1,0 +1,13 @@
+{
+	"name": "Geekbench",
+	"links": {
+		"product": "https://www.geekbench.com/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"system"
+	]
+}

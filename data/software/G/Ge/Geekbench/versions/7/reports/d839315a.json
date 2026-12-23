@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Missing MetalPerformandeShadersGraph framework.\n\n```\n./Geekbench\\ 7.app/Contents/MacOS/Geekbench\\ 7 \ndyld: Library not loaded: /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Geekbench 7.app/Contents/MacOS/Geekbench 7\n  Reason: image not found\nabort_with_payload: reason: dyld: No shared cache present\nLibrary not loaded: /System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Geekbench 7.app/Contents/MacOS/Geekbench 7\n  Reason: image not found; code: 1\nAbort trap: 6 (core dumped)\n\n```",
+	"darling": {
+		"ref": "2a5784370"
+	}
+}
