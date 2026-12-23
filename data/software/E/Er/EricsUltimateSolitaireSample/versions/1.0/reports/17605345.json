@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "Eric's Ultimate Solitaire Sample now plays properly: I drew from the stock, dragged cards around, sent aces to the foundations, gave up a game and switched from Klondike to Eight Off, in colour and with readable cards. The statistics and About windows come up as they should. I'm rating it gold because it takes a couple of manual steps to get it running.\n\n**How I ran it:** unpack the StuffIt archive with `unar` and copy the folder into the prefix with `ditto --rsrc --extattr`, so the resource fork comes along, then start the program with `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchCFMApp`. It is a 68K program.\n\nIt runs in its own window with its own menu bar, shown at twice its original size. A program like this gets a 640x480 screen in 256 colours by default; the size and depth can be changed in System Settings > Darling > Classic (it also plays in black and white, but keep the 640x480 size or the draw pile is off the screen).\n\nDealing a new game takes a few seconds. I did not check sound.\n\nTested on Arch Linux with X11 and with Wayland (headless sway).",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	]
+}
