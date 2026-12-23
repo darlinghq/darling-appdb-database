@@ -1,0 +1,10 @@
+{
+	"status": "platinum",
+	"description": "Works well, no tweaks were needed to get this game working. Simply use hdiutil attach on the darling shell and copy the app over to Applications. No issues, although opengl mode is a little slow right now.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "a187a99405"
+	}
+}
