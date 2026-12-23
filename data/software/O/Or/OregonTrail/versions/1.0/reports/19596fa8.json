@@ -1,0 +1,13 @@
+{
+	"status": "gold",
+	"description": "This is the classic 68K Mac game, which Darling runs through its classic Mac OS layer. It is playable on X11 and on Wayland: registration, the general store, the trail, river crossings, forts, hunting (with sound), the status page, the guidebook with its index, the menus, saving, loading, exporting the trail log and quitting.\n\nSmall things: the title screen is silent because the game's own sound data there is silent, and I heard no sounds while travelling or crossing a river.\n\n**Setup:** unpack the archive with Darling's `unar` so that the resource forks and Finder information are kept (the game rejects its \"Oregon Config\" file if the file type is lost), and run the `Oregon Trail` file from its folder.\n\nYou need a current build: darling pull requests [#4912](https://github.com/darlinghq/darling/pull/4912) and [#4913](https://github.com/darlinghq/darling/pull/4913) and darling-cocotron pull requests [#2125](https://github.com/darlinghq/darling-cocotron/pull/2125) and [#2155](https://github.com/darlinghq/darling-cocotron/pull/2155) are all merged as of 2026-12-23. Until darling updates its cocotron submodule, build with the current darling-cocotron master.\n\nTested with X11 and with Wayland (headless sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	],
+	"darling": {
+		"ref": "977b83b43",
+		"modified": true
+	}
+}
