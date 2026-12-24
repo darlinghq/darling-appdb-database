@@ -1,0 +1,14 @@
+{
+	"name": "Tumult Hype",
+	"links": {
+		"product": "https://tumult.com/hype/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools",
+		"graphics"
+	]
+}
