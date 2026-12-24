@@ -1,0 +1,13 @@
+{
+	"name": "Xcode",
+	"links": {
+		"product": "https://developer.apple.com/xcode/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
