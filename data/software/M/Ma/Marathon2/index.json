@@ -1,0 +1,13 @@
+{
+	"name": "Marathon 2",
+	"links": {
+		"product": "https://trilogyrelease.bungie.org/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
