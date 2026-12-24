@@ -1,0 +1,13 @@
+{
+	"name": "Day of the Tentacle",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Day_of_the_Tentacle"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
