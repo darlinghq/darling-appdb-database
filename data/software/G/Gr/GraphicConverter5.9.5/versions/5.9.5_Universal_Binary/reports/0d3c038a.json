@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "GraphicConverter 5.9.5 (the official build, unregistered trial, run as the 32-bit Intel program) starts and handles the basics, but I rate it bronze: it takes a very current Darling and there are still rough spots.\n\n**What works on X11:**\n\n- Opening PNG, JPEG, TIFF and GIF pictures, several at once too\n- Drawing of pictures and palettes, the Information window with its tabs, the 50% view and the view size pop-up\n- Clicking in picture windows\n- Saving as PICT and opening it again, and Save As with a choice of format and its options\n- Listing folders in the browser window\n- Scanning (TWAIN) and rotating worked in an earlier build\n\n**On Wayland** it starts, opens PNG pictures (several at once too), draws the picture and palettes, and the view size pop-up and 50% view work.\n\n**Known problems:**\n\n- A newly opened picture can sometimes end up behind the previous one (seen on X11).\n- The browser window's toolbar shows labels without icons, and its folder tree has no disclosure triangles.\n\n**Setup:** because it is a 32-bit program you need `sudo sysctl vm.mmap_min_addr=4096`. You also need a current Darling built with the latest version of its keychain manager component; without that update the program does not launch at all.\n\nTested on Arch Linux, on X11 (Xfwm) and Wayland (Sway).",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "cb250a923",
+		"modified": true
+	}
+}
