@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "The installer complains that we don't have a PPC processor, but allows to run nevertheless. However, later on, it crashes: \n\n```\nLaunchCFMApp: Ferazel's Wand Demo Installer: memory fault accessing 0x4afc4b04 (read, 4 bytes) at pc 0x0055985c\n\n```"
+}
