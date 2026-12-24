@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not open a window:\nLaunchCFMApp: /Volumes/Indy 1/Indy™: memory fault accessing 0x000fcae0 (write, 2 bytes) at pc 0x0052de3a (CODE 6:0x0296)\n",
+	"darling": {
+		"ref": "56c465b26"
+	}
+}
