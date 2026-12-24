@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run - missing symbol",
+	"darling": {
+		"ref": "56c465b26"
+	},
+	"failure": {
+		"symbol": "_kWSHTTPExtraHeaders",
+		"framework": "CoreServices.framework"
+	}
+}
