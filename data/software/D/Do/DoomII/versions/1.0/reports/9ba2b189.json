@@ -1,0 +1,13 @@
+{
+	"status": "gold",
+	"description": "Doom II (the classic Mac OS version for PowerPC) is very playable. It starts, asks to switch to 256 colors, and you can start a new game, move around and shoot, with sound effects and music. Quitting works.\n\nSaving under the name the game suggests (\"Doom2 (E1/M1)\") and loading it again brought me back to where I was. Rechecked on 2026-12-24 with the latest Darling sources: title music, a new game, moving, shooting, sound effects, saving over an existing save, loading it on Wayland and quitting all work.\n\nThings to know:\n\n- **Music needs a General MIDI sound font** from your distribution (for example FluidR3_GM in `/usr/share/soundfonts`). Without one the game is silent apart from the effects.\n- With the settings I had, I moved with `I`, `J`, `L`; the arrow keys did nothing. `Ctrl` strafes.\n- The game has to be able to write to its own folder.\n- The Save dialog is Darling's standard file panel rather than a classic Mac one. When you save over an existing file it asks whether to replace it; the quotation marks around the name in that question show as stray characters.\n- You need a current, PowerPC-enabled Darling built with the latest versions of its components.\n\nTested on Arch Linux, on X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	],
+	"darling": {
+		"ref": "aef8727dc",
+		"modified": true
+	}
+}
