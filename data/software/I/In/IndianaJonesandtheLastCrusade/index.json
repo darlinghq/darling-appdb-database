@@ -1,0 +1,13 @@
+{
+	"name": "Indiana Jones and the Last Crusade",
+	"links": {
+		"product": "https://macintoshgarden.org/games/indiana-jones-and-the-last-crusade"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
