@@ -1,0 +1,14 @@
+{
+	"name": "Cookie Clicker",
+	"links": {
+		"product": "https://store.steampowered.com/app/1454400/Cookie_Clicker/"
+	},
+	"cpu": [
+		"x86-64",
+		"arm64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
