@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "LaunchCFMApp: ./Marathon ∞ 1.5: imported symbol not found: symbol \"GetNodeAddress\" not found in \"InterfaceLib\" (class 2)\n",
+	"darling": {
+		"ref": "56c465b26"
+	}
+}
