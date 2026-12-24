@@ -1,0 +1,13 @@
+{
+	"name": "Aperture",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Aperture_(software)"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
