@@ -1,0 +1,13 @@
+{
+	"name": "Shufflepuck Café",
+	"links": {
+		"product": "https://macintoshgarden.org/games/shufflepuck-cafe"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
