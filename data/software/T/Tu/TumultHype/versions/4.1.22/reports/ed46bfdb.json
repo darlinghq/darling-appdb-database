@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Tumult Hype 4.1.22 starts and the editor is usable on X11 and Wayland, but you need a current Darling: several of the fixes it relies on were merged only recently.\n\n**Works with a current Darling built with the latest versions of its components:**\n\n- Launching, the trial window with its web content, and \"Continue Trial\"\n- The main editor window: scenes list, toolbar, timeline, properties and Element inspector\n- Adding elements such as a rectangle (drawn on the canvas on Wayland)\n\n**Fixed in current Darling (broken in older builds):**\n\n- On X11 the canvas is black, and the window starts slightly above the screen so the menu bar is cut off.\n- On Wayland the selection handles of a selected element are missing.\n- Preview does nothing, because no default browser is offered to the app.\n\nWith a current build, a new rectangle shows on the white canvas with its selection handles on both backends (the screenshots show this), and Preview opens in your host browser.\n\n**Preview also needs one setting**, because Hype only offers browsers from its own list. Run this once in a Darling shell:\n\n`defaults write com.tumult.Hype4 showOnlyApprovedPreviewBrowsers -bool NO`\n\nStartup can take about two minutes.\n\nTested with the 14-day trial on Arch Linux, on X11 (Xfwm) and Wayland (Sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cb250a923",
+		"modified": true
+	}
+}
