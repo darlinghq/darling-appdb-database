@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run due to missing symbols in the DiscRecording framework.",
+	"darling": {
+		"ref": "56c465b26"
+	},
+	"failure": {
+		"symbol": "_kDRDevicePhysicalInterconnectKey",
+		"framework": "DiscRecording.framework"
+	}
+}
