@@ -1,0 +1,13 @@
+{
+	"name": "Doom II",
+	"links": {
+		"product": "https://store.steampowered.com/app/2300/"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
