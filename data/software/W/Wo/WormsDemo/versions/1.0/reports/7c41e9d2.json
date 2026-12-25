@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "The menus, team selection and a match work with sound on X11 and Wayland: firing, damage and passing the turn. The game moves its pointer by relative mouse movement. Sound is heard once the match plays its first effect.\n\nThe picture sits too high in its window: the top edge is cut off and there is a white strip at the bottom.\n\nNot tested: playing a match to its end.\n\nTested on Arch Linux with Darling master c3732fbd0 (25 December 2026).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "c3732fbd0",
+		"modified": true
+	}
+}
