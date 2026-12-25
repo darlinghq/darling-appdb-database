@@ -1,0 +1,13 @@
+{
+	"name": "Fastfetch",
+	"links": {
+		"product": "https://github.com/fastfetch-cli/fastfetch"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"system"
+	]
+}
