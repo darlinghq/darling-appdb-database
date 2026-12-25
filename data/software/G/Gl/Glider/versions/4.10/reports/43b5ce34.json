@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Glider no longer quits saying it needs a Mac Plus. It asks for 2 or 16 colours, says it switches to the default keyboard controls, shows its animated title screen, and **Game > New Game** starts the first room with the glider flying. This works on X11 and Wayland (sway).\n\nI did not check the flight controls or sound.\n\nTo run it, mount `Glider_4_10.dsk` with `hdiutil attach` in Darling and open **Glider 4.10** on it.\n\nThe Darling fixes this needs are merged ([#5267](https://github.com/darlinghq/darling/pull/5267), [#5290](https://github.com/darlinghq/darling/pull/5290) and [#5297](https://github.com/darlinghq/darling/pull/5297)), so you need a master build from 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "157abb8c5",
+		"modified": true
+	}
+}
