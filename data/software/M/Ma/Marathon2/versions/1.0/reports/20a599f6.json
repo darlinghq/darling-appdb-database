@@ -1,0 +1,13 @@
+{
+	"status": "silver",
+	"description": "Marathon 2 starts to its main menu and plays with sound: I moved around Lh'owon and fired on X11, and played on Wayland with keyboard and mouse too. Quitting with Cmd+Q to the menu and then **Quit** exits cleanly on X11.\n\nThe game draws at 640x480 in the top-left corner of its window. On sway the game window floats off-centre and an extra empty window is tiled behind it.\n\nSaving and loading are not tested. On the newest build I only rechecked that the main menu opens.\n\nThe Darling fixes this needs are merged ([#5176](https://github.com/darlinghq/darling/pull/5176), [#5177](https://github.com/darlinghq/darling/pull/5177) and [#5199](https://github.com/darlinghq/darling/pull/5199)), so you need a master build from 25 December 2026 or later. This is the PowerPC build of the game. Tested on Arch Linux.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png"
+	],
+	"darling": {
+		"ref": "ae86a92a1"
+	}
+}
