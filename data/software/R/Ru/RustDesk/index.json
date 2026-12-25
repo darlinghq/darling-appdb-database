@@ -1,0 +1,13 @@
+{
+	"name": "RustDesk",
+	"links": {
+		"product": "https://github.com/rustdesk/rustdesk"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
