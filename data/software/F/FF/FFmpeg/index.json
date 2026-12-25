@@ -1,0 +1,13 @@
+{
+	"name": "FFmpeg",
+	"links": {
+		"product": "https://evermeet.cx/ffmpeg/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"video"
+	]
+}
