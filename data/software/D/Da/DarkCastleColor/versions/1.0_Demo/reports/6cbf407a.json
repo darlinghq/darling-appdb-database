@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "The demo now gets through its title screen into the game: the Great Hall is drawn completely on both X11 and Wayland, and I could walk the hero around. Throwing rocks also worked in an earlier run, in which parts of the rooms still stayed black.\n\nI did not try sound or saving, and I have not played beyond a short session.\n\nThe Darling fixes this needs are merged ([#5198](https://github.com/darlinghq/darling/pull/5198), [#5235](https://github.com/darlinghq/darling/pull/5235), [#5286](https://github.com/darlinghq/darling/pull/5286) and [#5300](https://github.com/darlinghq/darling/pull/5300)), so you need a master build from 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "ae86a92a1",
+		"modified": true
+	}
+}
