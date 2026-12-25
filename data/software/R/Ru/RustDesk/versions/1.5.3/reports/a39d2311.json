@@ -1,0 +1,12 @@
+{
+	"status": "garbage",
+	"description": "A free and open-source remote desktop client and server built in Rust, using Flutter for GUI.",
+	"darling": {
+		"ref": "a187a99405"
+	},
+	"failure": {
+		"symbol": "_AVMediaTypeClosedCaption",
+		"framework": "AVFoundation",
+		"signal": "SIGABRT"
+	}
+}
