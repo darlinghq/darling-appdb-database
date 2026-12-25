@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "MacMAME 0.66.2 (a PowerPC Carbon program, run with LaunchCFMApp from its own folder) now launches and plays, on X11 and Wayland (sway).\n\n**What works:**\n- It starts, and the main window shows the game list with the ROMs folder found. Robby Roto can be selected, and the Info tab has the screenshot pop-up.\n- Robby Roto plays: the warning screen, coin, start and gameplay.\n- F11 shows the speed display.\n- An audio stream plays (a recording of the attract mode on X11 was not silent). I did not listen to it.\n\n**Known problems:**\n- The game window is as large as the display, with the game drawn small in its centre.\n- The icon in the game list has an odd mask, and an alert icon is missing.\n- The bundled PowerPC libHIDUtilities.dylib does not load (\"unknown local scattered relocation type\"), so there is no joystick support through it. Keyboard play works.\n- A few weakly imported functions are still missing; I saw nothing fail because of them.\n- The menu bar items are dimmed while the game list window is up.\n\nThe Darling changes this was tested with are merged ([#5329](https://github.com/darlinghq/darling/pull/5329), [#5330](https://github.com/darlinghq/darling/pull/5330), [#5331](https://github.com/darlinghq/darling/pull/5331), [#5332](https://github.com/darlinghq/darling/pull/5332) and [#5334](https://github.com/darlinghq/darling/pull/5334)), so a current master build has them.",
+	"darling": {
+		"ref": "009e4cecf",
+		"modified": true
+	}
+}
