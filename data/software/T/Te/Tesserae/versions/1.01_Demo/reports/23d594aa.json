@@ -1,0 +1,12 @@
+{
+	"status": "bronze",
+	"description": "The demo notice now shows (two of its text items overlap), and after **OK** the game reaches its title and mosaic screen on X11.\n\nI did not try playing. Wayland was not checked past the notice; in an earlier try there the menu bar was drawn in the top-left corner of the display, away from the game screen.\n\nThe Darling fixes this needs are merged ([#5266](https://github.com/darlinghq/darling/pull/5266) and [#5279](https://github.com/darlinghq/darling/pull/5279)), so you need a master build from 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "7942dd676",
+		"modified": true
+	}
+}
