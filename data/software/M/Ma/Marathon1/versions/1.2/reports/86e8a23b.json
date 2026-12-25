@@ -1,0 +1,14 @@
+{
+	"status": "silver",
+	"description": "Marathon plays well on X11 and Wayland: the main menu, the demo film and a new game all work, you can move, turn and fire, the aliens fight back and there is sound.\n\nOne small flaw: the first click on **Begin New Game** only redraws the window, and the second one starts the game. On Wayland the game is drawn at 640x480 in an undecorated window.\n\nSaving is not tested (it needs a pattern buffer terminal in the first level), and quitting from the menu was only tried on X11, where it exits cleanly.\n\nThe Darling fixes this needs are merged ([#5176](https://github.com/darlinghq/darling/pull/5176), [#5177](https://github.com/darlinghq/darling/pull/5177) and [#5197](https://github.com/darlinghq/darling/pull/5197)), so you need a master build from 25 December 2026 or later. This is the PowerPC build of the game. Tested on Arch Linux.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png",
+		"screenshot-4.png"
+	],
+	"darling": {
+		"ref": "ae86a92a1"
+	}
+}
