@@ -1,11 +1,12 @@
 {
-	"status": "garbage",
-	"description": "The demo gets past the memory warning, opens its window and starts its sound, and no longer crashes on X11 or Wayland. It is still not usable: the playfield stays black.\n\nThe Darling fixes this needs are merged ([#5265](https://github.com/darlinghq/darling/pull/5265) and [#5297](https://github.com/darlinghq/darling/pull/5297)), so you need a master build from 25 December 2026 or later.",
+	"status": "silver",
+	"description": "The demo is playable on X11, with music and sound: the intro, the title, the demonstration fight and the first level work, including sword fights, dying and starting again. On Wayland the intro, the title and the demonstration fight run with sound, but the level was not played there.\n\nThe first level was not finished. The area around the picture is white; whether a Mac shows it like that was not checked.\n\nThe Darling fixes this needs are merged ([#5358](https://github.com/darlinghq/darling/pull/5358) and [#5386](https://github.com/darlinghq/darling/pull/5386)), so you need a master build from the evening of 25 December 2026 or later.",
 	"screenshots": [
-		"screenshot-0.png"
+		"screenshot-0.png",
+		"screenshot-1.png"
 	],
 	"darling": {
-		"ref": "157abb8c5",
+		"ref": "82232560b",
 		"modified": true
 	}
 }
