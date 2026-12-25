@@ -1,0 +1,12 @@
+{
+	"status": "bronze",
+	"description": "The demo no longer crashes at start and plays its animated intro on X11.\n\nI did not check input, sound, playing past the intro, or Wayland.\n\nThe Darling fix this needs is merged ([#5278](https://github.com/darlinghq/darling/pull/5278)), so you need a master build from 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "7942dd676",
+		"modified": true
+	}
+}
