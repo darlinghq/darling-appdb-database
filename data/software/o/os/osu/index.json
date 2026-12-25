@@ -1,0 +1,13 @@
+{
+	"name": "osu!",
+	"links": {
+		"product": "https://osu.ppy.sh"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
