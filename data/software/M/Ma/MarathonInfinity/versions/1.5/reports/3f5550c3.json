@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Marathon Infinity shows its logo and menu, plays the prologue and a new game, and has sound, on both X11 and Wayland. Quitting with Cmd+Q and then **Quit** exits cleanly on X11.\n\nOn sway the game window floats off-centre and an extra empty window is tiled behind it. Once, one of several Wayland launches showed only a black screen; launching again worked.\n\nSaving and loading are not tested. On the newest build I only rechecked that the main menu opens.\n\nThe Darling fixes this needs are merged ([#5176](https://github.com/darlinghq/darling/pull/5176), [#5177](https://github.com/darlinghq/darling/pull/5177), [#5199](https://github.com/darlinghq/darling/pull/5199) and [#5201](https://github.com/darlinghq/darling/pull/5201)), so you need a master build from 25 December 2026 or later. This is the PowerPC build of the game. Tested on Arch Linux.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	],
+	"darling": {
+		"ref": "ae86a92a1"
+	}
+}
