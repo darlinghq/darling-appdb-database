@@ -1,0 +1,10 @@
+{
+	"status": "platinum",
+	"description": "Version 1.7.2 of fastfetch. Newer releases request unimplemented libraries or segfault at or during runtime.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "a187a99405"
+	}
+}
