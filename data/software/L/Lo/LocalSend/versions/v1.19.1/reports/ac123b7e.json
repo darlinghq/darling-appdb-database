@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "An open-source AirDrop alternative that's based on the Flutter framework. Latest version still supports macOS Big Sur.",
+	"darling": {
+		"ref": "a187a99405"
+	},
+	"failure": {
+		"framework": "PhotosUI",
+		"signal": "SIGABRT"
+	}
+}
