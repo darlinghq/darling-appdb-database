@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "The demo gets past the memory warning, opens its window and starts its sound, and no longer crashes on X11 or Wayland. It is still not usable: the playfield stays black.\n\nThe Darling fixes this needs are merged ([#5265](https://github.com/darlinghq/darling/pull/5265) and [#5297](https://github.com/darlinghq/darling/pull/5297)), so you need a master build from 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "157abb8c5",
+		"modified": true
+	}
+}
