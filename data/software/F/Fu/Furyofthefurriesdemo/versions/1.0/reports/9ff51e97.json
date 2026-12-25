@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "The demo is playable on X11 and Wayland, with music and sound effects. The intro, the menus, the map and the first level work, and the level starts again after a lost life.\n\nOnly the first level was played, and it was not finished.\n\nThe Darling fixes this needs are merged ([#5355](https://github.com/darlinghq/darling/pull/5355), [#5382](https://github.com/darlinghq/darling/pull/5382), [#5383](https://github.com/darlinghq/darling/pull/5383) and [#5385](https://github.com/darlinghq/darling/pull/5385)), so you need a master build from the evening of 25 December 2026 or later.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "82232560b",
+		"modified": true
+	}
+}
