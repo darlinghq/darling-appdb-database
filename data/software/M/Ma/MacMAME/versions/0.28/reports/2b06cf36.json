@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "An update on the two secondary features that did not work in the earlier silver report, on X11 and Wayland (sway):\n\n- **Open New Game** now works: the game selection dialog comes back with the ROM list (not dimmed). On X11, choosing Robby Roto and Play switches games; on Wayland I checked the dialog and the list.\n- **F11** now shows the speed display (\"FPS: 60/60 (100%) SKIP:0\" on X11).\n\nThe game selection dialog appears at launch and games play (Robby Roto, and my own \"pacman\" test program, which is not the arcade game). The dialog's \"Quit\" button quits MacMAME by the program's own design.\n\nSilver and not gold because nobody has listened to the sound on this build. Robby Roto has no sound in this MacMAME version.\n\nThe Darling changes this was tested with are merged ([#5329](https://github.com/darlinghq/darling/pull/5329), [#5330](https://github.com/darlinghq/darling/pull/5330), [#5331](https://github.com/darlinghq/darling/pull/5331), [#5332](https://github.com/darlinghq/darling/pull/5332) and [#5334](https://github.com/darlinghq/darling/pull/5334)), so a current master build has them.",
+	"darling": {
+		"ref": "009e4cecf",
+		"modified": true
+	}
+}
