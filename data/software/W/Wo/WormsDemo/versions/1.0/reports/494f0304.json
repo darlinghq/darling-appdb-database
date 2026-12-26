@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "A match can be started from the menu and played on both X11 and Wayland: several turns were taken in one match on each (walking, aiming, firing the bazooka), and the game was left through its quit menu and exit confirmation.\n\nThe game plays sound during the match on both; this was checked in a recording of its output, not by ear. No sound was recorded in the menus. The picture is a 640x400 game screen centred on a black display.\n\nOn X11 the in-game quit menu once did not react to the mouse for a while before it did; this was seen once and did not happen on Wayland.\n\nTested on Arch Linux with software OpenGL, Darling master 82818e553 plus [#5555](https://github.com/darlinghq/darling/pull/5555) (merged since).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "82818e553",
+		"modified": true
+	}
+}
