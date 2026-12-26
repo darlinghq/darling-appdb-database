@@ -1,0 +1,13 @@
+{
+	"status": "bronze",
+	"description": "Game runs. Moving the player works.\nThe cursor is drawn in white with a transparent inside. It should be filled in black.\nTrying to save the game, the save dialog is displayed partially off-screen. Some of the game's tiles are drawn through the dialog.\nPressing enter returns a disk error.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
