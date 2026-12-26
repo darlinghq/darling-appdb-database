@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Opens a dialog with garbled text and an exception report (see screenshot).\nOn stdout:\n```\n2026-12-26 09:25:33.431 Jack Demo[229:229] Error loading /System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents:  dlopen(/System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents, 262): Symbol not found: _ClockUpdateSoundSamples\n  Referenced from: /System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents\n  Expected in: /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon\n2026-12-26 09:25:33.454 Jack Demo[229:229] Error loading /System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents:  dlopen(/System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents, 262): Symbol not found: _ClockUpdateSoundSamples\n  Referenced from: /System/Library/Components/SoundManagerComponents.component/Contents/MacOS/SoundManagerComponents\n  Expected in: /System/Library/Frameworks/Carbon.framework/Versions/A/Carbon\n\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	}
+}
