@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Asks for Disk 2 when run from a folder where everything required should be.\nIn stdout, shows:\n```[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS```\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
