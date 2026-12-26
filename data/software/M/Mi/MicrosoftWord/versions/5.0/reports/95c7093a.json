@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\nLaunchCFMApp: ./Microsoft Word: the trap OSDispatch is not served yet (stub pc 0x00410784)\n",
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
