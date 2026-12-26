@@ -1,0 +1,14 @@
+{
+	"name": "Xbench",
+	"links": {
+		"product": "http://www.xbench.com/"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
