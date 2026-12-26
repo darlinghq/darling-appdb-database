@@ -1,0 +1,13 @@
+{
+	"name": "WordCraft",
+	"links": {
+		"product": "https://getartcraft.com/apps/wordcraft"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"productivity"
+	]
+}
