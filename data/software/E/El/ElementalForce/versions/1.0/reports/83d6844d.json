@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Japanese text in the menubar is not displayed.\nStarting a game shows one frame and freeze. \n\nIn the stdout:\n```[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS```\n\nSee the note on macintoshgarden about the game not playing well in emulators. The provided patch has not been tested.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
