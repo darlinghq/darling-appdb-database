@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Decompress Ultima3Original.sit inside the zip archive.\nRuns, but displays an empty modal (see screenshot).",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}

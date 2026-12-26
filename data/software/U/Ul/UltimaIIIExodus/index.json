@@ -1,0 +1,13 @@
+{
+	"name": "Ultima III: Exodus",
+	"links": {
+		"product": "https://macintoshgarden.org/games/ultima-iii-exodus-1985"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
