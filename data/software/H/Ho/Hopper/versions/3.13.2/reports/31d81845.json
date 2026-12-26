@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Segfaults",
+	"darling": {
+		"ref": "98387d1a3"
+	},
+	"failure": {
+		"signal": "SIGSEGV"
+	}
+}
