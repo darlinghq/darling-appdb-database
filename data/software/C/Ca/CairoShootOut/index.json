@@ -1,0 +1,13 @@
+{
+	"name": "Cairo ShootOut",
+	"links": {
+		"product": "https://macintoshgarden.org/games/cairo-shootout"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
