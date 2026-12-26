@@ -1,0 +1,13 @@
+{
+	"name": "OmniWeb",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/omniweb"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"internet"
+	]
+}
