@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "The demo plays with sound on X11 and Wayland. It asks to switch to 256 colours first; answer OK. In the Escape panel, choose with the arrow keys and Space, not Return. The demo has the SAVE entry, but saves nothing.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
