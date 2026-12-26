@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Shows its splash screen and a file open dialog. On file selection, segfaults.\nIn stdout: ``` [mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS ```\n",
+	"darling": {
+		"ref": "b4a9eaf95"
+	},
+	"failure": {
+		"signal": "SIGSEGV"
+	}
+}
