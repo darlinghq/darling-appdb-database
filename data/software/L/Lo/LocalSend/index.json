@@ -1,0 +1,13 @@
+{
+	"name": "LocalSend",
+	"links": {
+		"product": "https://github.com/localsend/localsend"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
