@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Doesn't run:\nLaunchCFMApp: ./Caesar™ II Demo: imported symbol not found: symbol \"setwtitle\" not found in \"InterfaceLib\" (class 2)\n",
+	"darling": {
+		"ref": "b4a9eaf95"
+	},
+	"failure": {
+		"symbol": "setwtitle",
+		"framework": "InterfaceLib"
+	}
+}
