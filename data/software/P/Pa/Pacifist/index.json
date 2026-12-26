@@ -1,0 +1,13 @@
+{
+	"name": "Pacifist",
+	"links": {
+		"product": "https://www.charlessoft.com/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
