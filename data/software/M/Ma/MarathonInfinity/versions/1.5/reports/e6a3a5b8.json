@@ -1,0 +1,11 @@
+{
+	"status": "silver",
+	"description": "Menu, new game, moving, firing and sound work on X11 and Wayland. On Wayland there is a white rectangle beside the game unless [#5575](https://github.com/darlinghq/darling/pull/5575) is applied; it is not merged yet. Quit with Command-Q; Escape does nothing in this game.\n\nNot tested: saving.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
