@@ -1,0 +1,13 @@
+{
+	"name": "Hopper",
+	"links": {
+		"product": "https://www.hopperapp.com"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
