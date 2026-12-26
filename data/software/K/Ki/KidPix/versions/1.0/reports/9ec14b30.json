@@ -1,0 +1,13 @@
+{
+	"status": "garbage",
+	"description": "Shows its splash screens, then aborts with a bus error.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	},
+	"failure": {
+		"signal": "SIGBUS"
+	}
+}
