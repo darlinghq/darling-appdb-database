@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run - missing symbol.",
+	"darling": {
+		"ref": "fb14f3125"
+	},
+	"failure": {
+		"symbol": "_ICCameraDeviceCanDeleteOneFile",
+		"framework": "ImageCaptureCore"
+	}
+}
