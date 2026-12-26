@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Playable: title, menu, demo and rooms work with sound. Moving through several rooms was tested on X11; on Wayland only the start of a game. Run it from a writable copy of both disks.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
