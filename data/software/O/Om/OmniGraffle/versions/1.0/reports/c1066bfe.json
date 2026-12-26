@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "The dmg is detected as a lif file and won't mount with hdiutil. Using dmg2img and mounting the img works.\n\nOn startup, aborts:\n```\nDarling [/Volumes/OmniGraffle]$ ./OmniGraffle.app/Contents/MacOS/OmniGraffle \ndyld: Symbol not found: _NSKeepAllocationStatistics\n  Referenced from: /Volumes/OmniGraffle/OmniGraffle.app/Contents/MacOS/../Frameworks/OmniFoundation.framework/Versions/2001A/OmniFoundation\n  Expected in: flat namespace\n\nabort_with_payload: reason: Symbol not found: _NSKeepAllocationStatistics\n  Referenced from: /Volumes/OmniGraffle/OmniGraffle.app/Contents/MacOS/../Frameworks/OmniFoundation.framework/Versions/2001A/OmniFoundation\n  Expected in: flat namespace\n; code: 4\nAbort trap: 6 (core dumped)\n\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	},
+	"failure": {
+		"symbol": "_NSKeepAllocationStatistics",
+		"framework": "flat namespace"
+	}
+}

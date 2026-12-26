@@ -1,0 +1,14 @@
+{
+	"name": "OmniGraffle",
+	"links": {
+		"product": "https://www.omnigroup.com/omnigraffle"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"graphics"
+	]
+}
