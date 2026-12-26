@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "LocalSend now starts and draws its main window, but **you can't do anything with it**: clicks inside the window have no effect, so you can't open Send or Settings. This is the same on X11 and Wayland. The menu bar at the top does react.\n\nIt was run without a network connection, so sending and receiving files were not tried.\n\nTested on Arch Linux with software OpenGL, on X11 and on Wayland.",
+	"darling": {
+		"ref": "5074a6b5b"
+	},
+	"screenshots": [
+		"screenshot-0.png"
+	]
+}
