@@ -1,0 +1,13 @@
+{
+	"name": "Warcraft: Orcs and Humans",
+	"links": {
+		"product": "https://macintoshgarden.org/games/warcraft-orcs-humans"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
