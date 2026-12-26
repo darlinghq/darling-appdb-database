@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Refuses to run, citing minimum machine, system version, RAM amount.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "fb14f3125"
+	}
+}
