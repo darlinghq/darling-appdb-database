@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Opens a full-screen-sized window filled in black and does nothing.",
+	"darling": {
+		"ref": "fb14f3125"
+	}
+}
