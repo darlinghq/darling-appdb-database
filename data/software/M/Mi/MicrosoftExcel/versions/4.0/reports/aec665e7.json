@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Attached the 7 disk images and ran the installer on disk 1: It exits after a wile, not displaying anything.\n",
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
