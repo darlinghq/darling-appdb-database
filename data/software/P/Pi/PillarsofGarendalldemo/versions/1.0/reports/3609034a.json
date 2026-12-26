@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "It starts, a character can be made and the game plays on X11 (the fix this needs, [#5517](https://github.com/darlinghq/darling/pull/5517), is merged). On Wayland it was only followed up to loading the characters. Small text looks thin.\n\nNot tested: sound, saving.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
