@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "Stacks and card navigation (X11 and Wayland), the alert sound and saving a stack work on X11 from a writable copy. From the read-only disk image the Home stack is locked.\n\nNot tested: saving on Wayland, `play` scripts.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
