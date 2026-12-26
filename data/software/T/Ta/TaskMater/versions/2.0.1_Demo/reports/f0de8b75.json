@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "Game runs, saving and loading works.\nTransition of the title screen is very slow.\nSome text is missing.\nSprites are missing (cannot see the player character).",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "fb14f3125"
+	}
+}

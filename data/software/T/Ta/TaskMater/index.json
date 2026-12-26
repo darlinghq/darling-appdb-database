@@ -1,0 +1,13 @@
+{
+	"name": "TaskMater",
+	"links": {
+		"product": "https://macintoshgarden.org/games/taskmaker"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
