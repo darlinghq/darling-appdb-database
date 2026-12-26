@@ -1,0 +1,13 @@
+{
+	"name": "Zoop",
+	"links": {
+		"product": "https://macintoshgarden.org/games/zoop"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
