@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nDarling [/Volumes/Pacifist 1.6.2]$ ./Pacifist/Pacifist.app/Contents/MacOS/Pacifist \ndyld: Symbol not found: _gGuidAppleCSP\n  Referenced from: /Volumes/Pacifist 1.6.2/Pacifist/Pacifist.app/Contents/MacOS/Pacifist\n  Expected in: /System/Library/Frameworks/Security.framework/Versions/A/Security\n\nabort_with_payload: reason: Symbol not found: _gGuidAppleCSP\n  Referenced from: /Volumes/Pacifist 1.6.2/Pacifist/Pacifist.app/Contents/MacOS/Pacifist\n  Expected in: /System/Library/Frameworks/Security.framework/Versions/A/Security\n; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	},
+	"failure": {
+		"symbol": "_gGuidAppleCSP",
+		"framework": "Security.framework"
+	}
+}
