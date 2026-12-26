@@ -1,0 +1,13 @@
+{
+	"name": "Shadow Keep",
+	"links": {
+		"product": "https://macintoshgarden.org/games/shadow-keep"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
