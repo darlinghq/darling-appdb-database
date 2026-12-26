@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "RustDesk now starts and draws its main window, but **you can't use it**: clicking and typing inside the window have no effect, so you can't enter a remote ID or open anything. This is the same on X11 and Wayland.\n\nIt was run without a network connection, so it stays at \"Connecting to the RustDesk network\" and no remote session was tried. The one-time password is blanked in the screenshot.\n\nTested on Arch Linux with software OpenGL, on X11 and on Wayland.",
+	"darling": {
+		"ref": "5074a6b5b"
+	},
+	"screenshots": [
+		"screenshot-0.png"
+	]
+}
