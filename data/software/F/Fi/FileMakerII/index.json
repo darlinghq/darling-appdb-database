@@ -1,0 +1,14 @@
+{
+	"name": "FileMaker II",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/filemaker-ii"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"productivity"
+	]
+}
