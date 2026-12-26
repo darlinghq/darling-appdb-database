@@ -1,0 +1,13 @@
+{
+	"name": "Speedometer",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/speedometer-402"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
