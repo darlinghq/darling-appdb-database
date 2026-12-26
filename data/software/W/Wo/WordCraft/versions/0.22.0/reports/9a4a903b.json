@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Retest of the report \"crashes on the first key press\": not reproduced with a current build. In a fresh prefix on X11 (German, US and US+Russian layouts) a blank document was created, typed into (including umlauts and Cyrillic), saved, closed and reopened with its text, and Options opened. On Wayland it was also run in a private KDE Plasma compositor (KWin 6.8.3, virtual output, keys sent through its emulated input interface) with German+US+Russian, Czech+US+German and US+Czech layouts, layout switching, a Compose key, dead keys, key repeat, function, media and modifier keys, and with an input method (fcitx5) running beside it; typing into a blank document worked and it did not crash. Not tried: a real desktop session, a physical keyboard, an input method that composes text, printing, export.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	],
+	"darling": {
+		"ref": "f2ef5b2da"
+	}
+}
