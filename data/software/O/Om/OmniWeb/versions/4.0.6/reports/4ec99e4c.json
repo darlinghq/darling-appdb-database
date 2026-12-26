@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "DMG file not recognized by hdiutil, but can be converted using dmg2img.\nOn startup, aborts:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac]$ /Volumes/OmniWeb/OmniWeb.app/Contents/MacOS/OmniWeb \ndyld: Symbol not found: _xdr__lu_hostent_ptr\n  Referenced from: /Volumes/OmniWeb/OmniWeb.app/Contents/MacOS/../Frameworks/OmniNetworking.framework/Versions/2001A/OmniNetworking\n  Expected in: flat namespace\n\nabort_with_payload: reason: Symbol not found: _xdr__lu_hostent_ptr\n  Referenced from: /Volumes/OmniWeb/OmniWeb.app/Contents/MacOS/../Frameworks/OmniNetworking.framework/Versions/2001A/OmniNetworking\n  Expected in: flat namespace\n; code: 4\nAbort trap: 6 (core dumped)\n\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	},
+	"failure": {
+		"symbol": "_xdr__lu_hostent_ptr",
+		"framework": "flat namespace"
+	}
+}
