@@ -1,0 +1,13 @@
+{
+	"name": "Lemmings",
+	"links": {
+		"product": "https://macintoshgarden.org/games/lemmings-oh-no-more-lemmings"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
