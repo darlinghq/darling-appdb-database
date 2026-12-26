@@ -1,0 +1,14 @@
+{
+	"name": "Kid Pix",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/kid-pix-10"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games",
+		"graphics"
+	]
+}
