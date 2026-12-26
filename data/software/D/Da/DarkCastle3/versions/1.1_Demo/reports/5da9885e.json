@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "The demo plays with sound on X11 and Wayland: intro, menu and the first level. It crashes when no sound server is running.\n\nThe Darling fixes this needs are merged ([#5515](https://github.com/darlinghq/darling/pull/5515), [#5535](https://github.com/darlinghq/darling/pull/5535), [#5536](https://github.com/darlinghq/darling/pull/5536) and [#5537](https://github.com/darlinghq/darling/pull/5537)); older builds do not start it.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
