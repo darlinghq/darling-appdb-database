@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```Darling [/Volumes/SystemRoot/mnt/stash/software/mac]$ ./Pacifist.app/Contents/MacOS/Pacifist \ndyld: Symbol not found: _NSMetadataItemAcquisitionMakeKey\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Pacifist.app/Contents/MacOS/../Frameworks/CSFoundation.framework/Versions/A/CSFoundation (which was built for Mac OS X 12.0)\n  Expected in: /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices\n\nabort_with_payload: reason: Symbol not found: _NSMetadataItemAcquisitionMakeKey\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Pacifist.app/Contents/MacOS/../Frameworks/CSFoundation.framework/Versions/A/CSFoundation (which was built for Mac OS X 12.0)\n  Expected in: /System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices\n; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	},
+	"failure": {
+		"symbol": "_NSMetadataItemAcquisitionMakeKey",
+		"framework": "CoreServices.framework"
+	}
+}
