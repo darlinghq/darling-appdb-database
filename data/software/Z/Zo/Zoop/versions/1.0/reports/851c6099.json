@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "After picking settings, and a loading screen, the screen remains black. Maybe sounds should play (my audio is broken in Darling), maybe there's a missing symbol:\n```\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\n2026-12-26 16:44:06.567 Zoop™[774:774] Error loading /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio:  dlopen(/System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio, 262): Symbol not found: _AudioUnitRenderSlice\n  Referenced from: /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio\n  Expected in: /System/Library/Frameworks/AudioUnit.framework/Versions/A/AudioUnit\n2026-12-26 16:44:17.789 Zoop™[774:774] Error loading /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio:  dlopen(/System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio, 262): Symbol not found: _AudioUnitRenderSlice\n  Referenced from: /System/Library/Components/CoreAudio.component/Contents/MacOS/CoreAudio\n  Expected in: /System/Library/Frameworks/AudioUnit.framework/Versions/A/AudioUnit\n```\n",
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
