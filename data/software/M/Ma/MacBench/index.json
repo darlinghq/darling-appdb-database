@@ -1,0 +1,13 @@
+{
+	"name": "MacBench",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/macbench-10"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
