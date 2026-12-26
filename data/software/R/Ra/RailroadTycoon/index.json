@@ -1,0 +1,13 @@
+{
+	"name": "Railroad Tycoon",
+	"links": {
+		"product": "https://macintoshgarden.org/games/railroad-tycoon"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
