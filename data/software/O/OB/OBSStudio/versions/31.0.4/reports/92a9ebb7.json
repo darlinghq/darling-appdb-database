@@ -1,0 +1,12 @@
+{
+	"status": "garbage",
+	"description": "The last version of OBS Studio with macOS Big Sur support.",
+	"darling": {
+		"ref": "a187a99405"
+	},
+	"failure": {
+		"symbol": "_OBJC_CLASS_$_MTLStageInputOutputDescriptor",
+		"framework": "Metal",
+		"signal": "SIGABRT"
+	}
+}
