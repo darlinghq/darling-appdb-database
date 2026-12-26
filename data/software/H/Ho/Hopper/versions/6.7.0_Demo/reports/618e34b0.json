@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nDarling [/Volumes/Hopper Disassembler]$ ./Hopper\\ Disassembler.app/Contents/MacOS/Hopper\n2026-12-26 08:33:50.661 Hopper[186:3e8] STUB: [\u003cNSMetadataQuery: 0x60000001c150\u003e init]\n2026-12-26 08:33:50.662 Hopper[186:3e8] STUB: [\u003cNSMetadataQuery: 0x60000001c150\u003e setPredicate:]\n2026-12-26 08:33:50.662 Hopper[186:3e8] STUB: [\u003cNSMetadataQuery: 0x60000001c150\u003e setSearchScopes:]\n2026-12-26 08:33:50.662 Hopper[186:3e8] STUB: [\u003cNSMetadataQuery: 0x60000001c150\u003e startQuery]\n2026-12-26 08:33:50.662 Hopper[186:3e8] query failed to start: kMDItemCFBundleIdentifier == 'com.cryptic-apps.hopper-web-4'\nHopper has not been found.\nPlease make sure that Spotlight is active in order for this tool to find Hopper's executable.\n\n```",
+	"darling": {
+		"ref": "98387d1a3"
+	}
+}
