@@ -1,0 +1,12 @@
+{
+	"status": "bronze",
+	"description": "Backgrounds are partially not drawn at start.\nI suspect collision checking is broken, as I could only break one target.\nBackground is not drawn in the about screen.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
