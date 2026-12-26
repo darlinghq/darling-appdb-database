@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Runs. Launching a test seems to hang after a while. Stopping the running test hangs, leaving us unable to run further tests without restarting the app.\nRunning the thread test hangs.\nRunning the CPU test, the memory test, the disk test, the user interface works.\nRunning the Quartz graphics test works slowly.\nRunning the OpenGL test causes a segmentation fault.\nIn the user interface test, what's presumably a quote is rendered as a character that doesn't make sense here.",
+	"darling": {
+		"ref": "fb14f3125"
+	}
+}
