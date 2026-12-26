@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Shows a modal \"Filesystem error -44 for :Levels\"\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
