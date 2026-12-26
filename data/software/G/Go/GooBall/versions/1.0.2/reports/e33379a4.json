@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "The trial runs on X11 and Wayland: configuration dialog, title screen, menus and the first level, rendered the right way up, with sound. The ball is steered with the arrow keys (IOKit HID), which needs [#5717](https://github.com/darlinghq/darling/pull/5717) (merged since). Only the start of the first level was played: no level was finished, and quitting, saving and high scores were not tried. The window is as large as the screen and has a menu bar inside it, so a strip of the HUD at the bottom is cut off. Frame rate was not measured (test sessions without a real screen); nothing was seen to stall. The application shows NOT REGISTERED and offers registration, which was not opened.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "a54a0235f",
+		"modified": true
+	}
+}
