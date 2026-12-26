@@ -1,0 +1,13 @@
+{
+	"name": "MacBOSS",
+	"links": {
+		"product": "https://macintoshgarden.org/games/boss-beyond-moria-aka-macboss"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
