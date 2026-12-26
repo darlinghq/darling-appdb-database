@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "Plays with sound. Saving at a pattern buffer and continuing the saved game work on X11. The Darling fixes this needs are merged ([#5573](https://github.com/darlinghq/darling/pull/5573) and [#5574](https://github.com/darlinghq/darling/pull/5574)).\n\nNot tested: saving on Wayland.\n\nTested on Arch Linux with Darling master a6ac52855 (25 December 2026) and changes that have been merged since.",
+	"darling": {
+		"ref": "a6ac52855",
+		"modified": true
+	}
+}
