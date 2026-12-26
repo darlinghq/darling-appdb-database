@@ -1,0 +1,13 @@
+{
+	"name": "Risk II",
+	"links": {
+		"product": "https://macintoshgarden.org/games/risk-ii"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

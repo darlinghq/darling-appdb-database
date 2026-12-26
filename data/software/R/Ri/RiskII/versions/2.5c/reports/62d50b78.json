@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "On stdout: ```[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS```\n\nGame runs.\nOn drawing the map, some white rectangles remain.\nA computer vs computer game plays, albeit quite slowly.\n\nWhen updating numbers on tiles, it seems to redraw only the parts of the number that have changed in the system font (?)\nThe text in the \"Fortify\" button is eaten in the extremities.\n\nThe inside of the mouse cursor is transparent. It should be filled.\nOn opening the Help dialog, some parts of its background aren't drawn.\nNot sure if restoring a saved game works.\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "b4a9eaf95"
+	}
+}
