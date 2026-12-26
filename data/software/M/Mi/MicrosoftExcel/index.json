@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Excel",
+	"links": {
+		"product": "https://excel.cloud.microsoft/fr-fr/"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
