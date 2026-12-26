@@ -1,0 +1,13 @@
+{
+	"name": "You Don't Know Jack",
+	"links": {
+		"product": "https://macintoshgarden.org/games/you-dont-know-jack"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
