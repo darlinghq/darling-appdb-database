@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "It opens and renders fine on CachyOS (KDE Plasma Wayland, x86-64), and I can click around the menus. However, as soon as I press any key on the keyboard while the window is focused, it crashes immediately. Because I can't type in it, it isn't usable right now.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "a187a9940"
+	}
+}
