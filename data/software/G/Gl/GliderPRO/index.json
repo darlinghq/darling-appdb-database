@@ -1,0 +1,13 @@
+{
+	"name": "Glider PRO",
+	"links": {
+		"product": "https://macintoshgarden.org/games/glider-pro"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

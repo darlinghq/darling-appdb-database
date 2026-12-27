@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "A dialog to pick color depth is briefly shown, then the apps abort with an illegal instruction error.\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Games/Glider PRO™ Demo]$ ./Glider\\ PRO*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nIllegal instruction: 4 (core dumped)\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
