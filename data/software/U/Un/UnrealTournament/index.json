@@ -1,0 +1,13 @@
+{
+	"name": "Unreal Tournament",
+	"links": {
+		"product": "https://www.epicgames.com/unrealtournament"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
