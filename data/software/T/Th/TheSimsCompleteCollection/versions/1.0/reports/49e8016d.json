@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run.\n```\nDarling [/Volumes/The Sims Complete.localized/The Sims]$ ./The\\ Sims\\ Complete\nLaunchCFMApp: ./The Sims Complete: imported symbol not found: parameter 1 of \"SetThreadTerminator\" in \"CarbonLib\" is a procedure pointer, and nothing converts a PEF transition vector for the Mach-O function\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
