@@ -1,0 +1,13 @@
+{
+	"status": "silver",
+	"description": "Goes full-screen and shows its intro and main menu.\nSelecting \"About\" before the app loads its custom menubar exits the app without resetting screen resolution.\nToggling fullscreen before the app loads its custom menubar does nothing.\nSelecting a menu and then closing it before the app loads its custom menubar, the menu title stays painted in blue. \nSelecting \"About\" after the app has loaded its custom menubar works.\nPlaying the game or the demo mode works.\nResizing the screen using xrandr while the app is still runnings results in a segmentation fault.\nUnselecting \"Full Screen\" in the settings doesn't reset screen resolution causes a segmentation fault too.\nQuitting the app normally does restore screen resolution.\nLoading a different house works.\n\nWhat makes the custom menubar show is not clear, playing around with the system menu bar seems to be involved.\n\nSaving was not tested.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
