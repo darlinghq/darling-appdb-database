@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Shows an error dialog and exits (see screenshot).\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
