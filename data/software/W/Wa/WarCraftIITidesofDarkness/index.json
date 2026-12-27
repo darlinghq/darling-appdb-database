@@ -1,0 +1,13 @@
+{
+	"name": "WarCraft II: Tides of Darkness",
+	"links": {
+		"product": "https://macintoshgarden.org/games/warcraft-ii-tides-of-darkness"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
