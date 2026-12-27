@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\ndyld: Symbol not found: _$s10AppIntents15IntentParameterCA2A0A6Entity9ValueTypeRpzrlE5title11description7default07requestF6Dialog0k14DisambiguationL023inputConnectionBehaviorACyxG10Foundation23LocalizedStringResourceV_APSg09UnwrappedG0QzSgYtAA0cL0VSgAwA05InputoP0OYttcfC\n  Referenced from: /Volumes/Afterglow/Afterglow.app/Contents/MacOS/Afterglow (which was built for Mac OS X 14.0)\n  Expected in: /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents\n\nabort_with_payload: reason: Symbol not found: _$s10AppIntents15IntentParameterCA2A0A6Entity9ValueTypeRpzrlE5title11description7default07requestF6Dialog0k14DisambiguationL023inputConnectionBehaviorACyxG10Foundation23LocalizedStringResourceV_APSg09UnwrappedG0QzSgYtAA0cL0VSgAwA05InputoP0OYttcfC\n  Referenced from: /Volumes/Afterglow/Afterglow.app/Contents/MacOS/Afterglow (which was built for Mac OS X 14.0)\n  Expected in: /System/Library/Frameworks/AppIntents.framework/Versions/A/AppIntents\n; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "f8d399674"
+	}
+}
