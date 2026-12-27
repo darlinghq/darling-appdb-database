@@ -1,8 +1,8 @@
 {
-	"status": "bronze",
-	"description": "OBS Studio starts, and its interface works: I added scenes and sources, opened the settings, recorded to a video file, resized the window and quit cleanly, on both X11 and Wayland. Adding a \"macOS Screen Capture\" source no longer makes OBS quit.\n\nThe **screen capture source stays empty** though, so I could not record my screen. While recording, the frame rate dropped to about 6 to 9 of 30 on my test machine, which renders in software. In some dialogs I had to click a text box before I could type in it. Some text has letters sitting slightly unevenly. On Wayland the settings window has no title bar. Streaming, sound and cameras were not tried.\n\nTested on Arch Linux with software OpenGL, on X11 and on Wayland.",
+	"status": "silver",
+	"description": "OBS Studio starts and its interface works: I added sources, opened the settings, recorded to a video file and quit cleanly on both X11 and Wayland, and resized the window on X11.\n\nOn X11 the \"macOS Screen Capture\" source shows the screen. A recording of a moving test picture had 30 frames per second with correct colours.\n\nOn Wayland that source **stays black** in a default build. Screen capture on Wayland is an opt-in build option, which I did not try with OBS.\n\nThe screen capture source records no sound. Microphones and other sound inputs, streaming and cameras were not tried.\n\nTested on Arch Linux with software OpenGL.",
 	"darling": {
-		"ref": "bc9200ec6"
+		"ref": "82f62befce0bfa192a3e1a012a35c9f052ccc5ed"
 	},
 	"screenshots": [
 		"screenshot-0.png",
