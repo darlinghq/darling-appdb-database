@@ -1,0 +1,13 @@
+{
+	"name": "The Even More Incredible Machine",
+	"links": {
+		"product": "https://macintoshgarden.org/games/the-even-more-incredible-machine"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
