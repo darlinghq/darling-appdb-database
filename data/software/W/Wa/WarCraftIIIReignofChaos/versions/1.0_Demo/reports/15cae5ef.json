@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "The installer doesn't run: \n\nThe installer is a weird file, mixing DOS, Windows, and Carbon things.\n\n```\n./Warcraft\\_I*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nLaunchCFMApp: ./Warcraft_III_Demo_Installer.bin: tag1 is not 'Joy!'\n\nstrings Warcraft_III_Demo_Installer.bin | head\nWarcraft III Demo Installer\nAPPLW3In\nmBIN\n!This program cannot be run in DOS mode.\nJRich\n.text\n`.rdata\n@.data\n.rsrc\nu\n Vh\n\n\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
