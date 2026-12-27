@@ -1,0 +1,13 @@
+{
+	"name": "Civilization",
+	"links": {
+		"product": "https://macintoshgarden.org/games/civilization"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
