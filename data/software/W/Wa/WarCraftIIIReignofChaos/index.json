@@ -1,0 +1,13 @@
+{
+	"name": "WarCraft III: Reign of Chaos",
+	"links": {
+		"product": "https://macintoshgarden.org/games/warcraft-iii-and-the-frozen-throne"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
