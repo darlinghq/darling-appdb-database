@@ -1,0 +1,10 @@
+{
+	"status": "bronze",
+	"description": "Game runs, shows its splash screen, draws its menu, plays its sound and music.\nSome of the wireframe graphics disappear after they finished moving to position.\n\nMoving the mouse doesn't work (I think it has to be in absolute mode), so couldn't test further.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "b2a6bb781"
+	}
+}
