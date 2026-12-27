@@ -1,0 +1,13 @@
+{
+	"name": "AerofoilX (Glider PRO OSS port)",
+	"links": {
+		"product": "https://github.com/elasota/Aerofoil"
+	},
+	"cpu": [
+		"i386"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
