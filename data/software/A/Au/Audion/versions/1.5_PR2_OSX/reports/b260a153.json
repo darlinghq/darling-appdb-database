@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\nLaunchCFMApp: ./Audion: imported symbol not found: parameter 1 of \"SetThreadTerminator\" in \"CarbonLib\" is a procedure pointer, and nothing converts a PEF transition vector for the Mach-O function\n",
+	"darling": {
+		"ref": "f8d399674"
+	}
+}
