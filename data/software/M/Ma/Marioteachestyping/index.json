@@ -1,0 +1,13 @@
+{
+	"name": "Mario teaches typing",
+	"links": {
+		"product": "https://macintoshgarden.org/games/mario-teaches-typing"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
