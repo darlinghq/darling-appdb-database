@@ -1,0 +1,13 @@
+{
+	"name": "Transmit",
+	"links": {
+		"product": "https://panic.com/transmit/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
