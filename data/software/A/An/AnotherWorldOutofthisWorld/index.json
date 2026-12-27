@@ -1,0 +1,13 @@
+{
+	"name": "Another World / Out of this World",
+	"links": {
+		"product": "https://macintoshgarden.org/games/another-world-aka-out-of-world"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

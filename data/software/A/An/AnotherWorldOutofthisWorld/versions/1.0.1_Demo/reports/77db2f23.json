@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Shows its help screen, splashes screen, then the start of the cut-scene.\nThen shows its help screen again and abort on its dismissal.\n\n```\nLaunchCFMApp: ./Out of this World™ Demo 1.0.1: the application took exception vector 11 at pc 0x00414cb6 (CODE 2:0x1a2e), which nothing handles\n\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
