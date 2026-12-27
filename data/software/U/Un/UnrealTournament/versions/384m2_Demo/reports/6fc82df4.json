@@ -1,0 +1,8 @@
+{
+	"status": "garbage",
+	"description": "Does not run - missing symbol:\n``` \nLaunchCFMApp: cannot load /System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox, an image of InterfaceLib's group: dlopen(/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox, 2): Symbol not found: _O2FontWeightTraitForWeightClass\n  Referenced from: /System/Library/Frameworks/CoreText.framework/Versions/A\n```",
+	"failure": {
+		"symbol": "_O2FontWeightTraitForWeightClass",
+		"framework": "HIToolbox.framework"
+	}
+}
