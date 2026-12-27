@@ -1,0 +1,17 @@
+{
+	"name": "Calculator",
+	"links": {
+		"product": "https://apps.apple.com/us/app/calculator/id1069511488"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"developer-tools",
+		"education",
+		"finance",
+		"productivity"
+	]
+}

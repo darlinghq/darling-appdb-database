@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Missing libObjCJava.A.dylib\n\n```\ndyld: Library not loaded: /usr/lib/java/libObjCJava.A.dylib\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/PublicBeta_Apps/Calculator.app/Contents/MacOS/Calculator\n  Reason: image not found\nabort_with_payload: reason: Library not loaded: /usr/lib/java/libObjCJava.A.dylib\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/PublicBeta_Apps/Calculator.app/Contents/MacOS/Calculator\n  Reason: image not found; code: 1\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
