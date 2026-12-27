@@ -1,0 +1,13 @@
+{
+	"name": "OmniOutliner",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/omnioutliner"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
