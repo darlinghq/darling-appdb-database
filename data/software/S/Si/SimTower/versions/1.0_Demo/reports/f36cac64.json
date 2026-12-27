@@ -1,0 +1,9 @@
+{
+	"status": "bronze",
+	"description": "The background of the scrollbars is blinking.\nBuilding tower elements work, but some graphics are missing (like the dirt under ground level) or drawn incorrectly (office spaces, construction cranes).\nClicking-and-holding a toolbar button does not make the sub-items appear as they should.\nAlt-tabbing to the main window does not work while other windows are open (alt-tabbing to the toolbox windows work).\nAt one point a black, square, titleless window stole the focus from writing this report and the app closed.\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	]
+}
