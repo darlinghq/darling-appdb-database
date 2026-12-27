@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Shows its splash screen.\nSelecting \"Preferences\" ticks its option but does nothing else. It also cannot be unticked.\nSelecting \"New\"  changes the cursor to a watch, but doesn't start a game.\nAfter New game has been selected, the menus can't be interacted with anymore.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
