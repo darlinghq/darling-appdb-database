@@ -1,0 +1,14 @@
+{
+	"status": "garbage",
+	"description": "Launches.\nWhen clicking through pages of the licensing agreement, the text of the new page is written over the previous page's content (without erasing it).\nAfter entering a name and company, the program segfaults.\n\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	},
+	"failure": {
+		"signal": "SIGSEGV"
+	}
+}
