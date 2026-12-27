@@ -1,12 +1,12 @@
 {
 	"status": "platinum",
-	"description": "A 4x4x4 tic-tac-toe game from 1985, made as a classic Mac OS desk accessory. Darling opens its file like an application, in a window of its own size with the menus inside the window.\n\nEverything tried works: playing against the computer or a second player, choosing who starts, moving the window, and closing it with the close box, the File menu, Cmd+W or Cmd+Q. At the end of a game the four winning cells flash one after another. The game makes no sound.\n\nTo run it, unpack the `.sit` archive with a tool that keeps the resource fork, and open the file with its full path: `open \"/Volumes/SystemRoot/<path>/3d tic tac toe\"` inside `darling shell`. Tested on Arch Linux with X11 and Wayland.",
+	"description": "A 4x4x4 tic-tac-toe game from 1985, made as a classic Mac OS desk accessory. Darling opens its file like an application, in a window of its own size with the menus inside the window.\n\nEverything tried works: playing against the computer or a second player, choosing who starts, moving the window, and closing it with the close box, the File menu, Cmd+W or Cmd+Q. At the end of a game the four winning cells flash one after another. The game makes no sound.\n\nTo run it, unpack the `.sit` archive with a tool that keeps the resource fork, and open the file from its folder: `open \"3d tic tac toe\"` inside `darling shell`. Tested on Arch Linux with X11 and Wayland.",
 	"screenshots": [
 		"screenshot-0.png",
 		"screenshot-1.png",
 		"screenshot-2.png"
 	],
 	"darling": {
-		"ref": "adb2b703f"
+		"ref": "6cf267289"
 	}
 }
