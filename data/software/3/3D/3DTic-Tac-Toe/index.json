@@ -1,0 +1,13 @@
+{
+	"name": "3D Tic-Tac-Toe",
+	"links": {
+		"product": "https://gardenmirror.oldapplestuff.com/games/3d_tic_tac_toe.sit"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
