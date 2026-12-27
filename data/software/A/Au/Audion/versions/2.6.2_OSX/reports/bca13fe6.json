@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\nLaunchCFMApp: ./Audion 2.app/Contents/MacOS/Audion 2: imported library not found: library \"MSL_All_Carbon.Shlb\" has no Mach-O mapping\n",
+	"darling": {
+		"ref": "f8d399674"
+	}
+}
