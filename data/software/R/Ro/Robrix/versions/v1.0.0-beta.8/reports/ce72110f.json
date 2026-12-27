@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Shows a window with nothing inside, crashes after:\n\nthread 'main' (173) panicked at /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core/src/panicking.rs:225:5:\npanic in a function that cannot unwind\nstack backtrace:\n   0:        0x105365bfa - __mh_execute_header\n   1:        0x10537ee27 - __mh_execute_header\n   2:        0x10536b84b - __mh_execute_header\n   3:        0x10533e41c - __mh_execute_header\n   4:        0x10535c027 - __mh_execute_header\n   5:        0x10535c4f6 - __mh_execute_header\n   6:        0x10533e502 - __mh_execute_header\n   7:        0x105333f19 - __mh_execute_header\n   8:        0x10533efc4 - __mh_execute_header\n   9:        0x1054b899c - __mh_execute_header\n  10:        0x1054b8907 - __mh_execute_header\n  11:        0x1054b8aa2 - __mh_execute_header\n  12:        0x104feecad - __mh_execute_header\n  13:     0x7fb5e1c795ce - -[NSWindow _updateTrackingAreasWithPointerOverWindow:]\n  14:     0x7fb5b4531a26 - -[CGSConnectionX11 refreshHardwareState]\n  15:     0x7fb5de964dd1 - _hardwareStateConnection\n  16:     0x7fb5de965094 - _CGEventSourceButtonState\n  17:     0x7fb5e1d1723a - +[NSEvent pressedMouseButtons]\n  18:        0x10507f867 - __mh_execute_header\n  19:        0x104ebdb00 - __mh_execute_header\n  20:        0x104ec1335 - __mh_execute_header\n  21:        0x104eaad89 - __mh_execute_header\n  22:        0x10507e658 - __mh_execute_header\n  23:        0x105078cb2 - __mh_execute_header\n  24:        0x104fef00d - __mh_execute_header\n  25:        0x104feec9d - __mh_execute_header\n  26:     0x7fb5e1c7438b - -[NSWindow sendEvent:]\n  27:        0x10507d291 - __mh_execute_header\n  28:        0x104eb933b - __mh_execute_header\n  29:        0x100838edb - __mh_execute_header\n  30:        0x100002006 - __mh_execute_header\n  31:        0x10000201c - __mh_execute_header\n  32:        0x10535a915 - __mh_execute_header\n  33:        0x10000206c - __mh_execute_header",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "4f16480bc4"
+	}
+}
