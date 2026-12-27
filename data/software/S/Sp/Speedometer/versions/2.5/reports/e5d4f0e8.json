@@ -1,0 +1,14 @@
+{
+	"status": "gold",
+	"description": "Works and runs tests.\n\nIn the \"Info\" dialog (accessed from the About... menu item), no text is drawn.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg",
+		"screenshot-4.jpg"
+	],
+	"darling": {
+		"ref": "b2a6bb781"
+	}
+}
