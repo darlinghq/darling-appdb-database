@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "The installer starts, shows an empty license agreement, then says that it requires a computer with a PowerPC CPU to run. It then says there is not enough disk space to install, while at the same time showing available space \u003e needed space (see screenshot).\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
