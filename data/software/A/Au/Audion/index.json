@@ -1,0 +1,14 @@
+{
+	"name": "Audion",
+	"links": {
+		"product": "https://download.panic.com/audion/"
+	},
+	"cpu": [
+		"i386",
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"audio"
+	]
+}
