@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Flashes a dialog and exits:\n```\nDarling [/Volumes/Lode Runner CD]$ ./Lode\\ Runner\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nclassic: \"Lode Runner\" (creator 'Lode') gets a 640x480 256-colour screen because it has colour resources (cicn, crsr, icl4, icl8, ics4, ics8); choose another depth or size for it in System Settings \u003e Darling \u003e Classic.\nLaunchCFMApp: ./Lode Runner: the trap DialogDispatch is not served yet (pc 0x0043e0d4)\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
