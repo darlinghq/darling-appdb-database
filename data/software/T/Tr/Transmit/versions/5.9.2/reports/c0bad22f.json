@@ -1,0 +1,12 @@
+{
+	"status": "garbage",
+	"description": "Last version of Transmit, a FTP client by Panic, Inc. supporting macOS Big Sur.",
+	"darling": {
+		"ref": "4f16480bc4"
+	},
+	"failure": {
+		"symbol": "_OBJC_CLASS_$_NSEntityMigrationPolicy",
+		"framework": "CoreData",
+		"signal": "SIGABRT"
+	}
+}
