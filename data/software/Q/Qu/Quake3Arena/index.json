@@ -1,0 +1,13 @@
+{
+	"name": "Quake 3 Arena",
+	"links": {
+		"product": "https://macintoshgarden.org/games/quake-iii-arena"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
