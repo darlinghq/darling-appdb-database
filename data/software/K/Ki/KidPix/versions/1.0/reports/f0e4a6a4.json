@@ -1,0 +1,14 @@
+{
+	"status": "gold",
+	"description": "Starts and works on X11 and Wayland: pencil, lines, shapes with fill patterns, paint bucket, stamps, letters and the wacky brush. Save As, New and Open bring a drawing back, and Print gives a US Letter page with the whole drawing (saving and printing were tried on X11 only).\n\nThe decorative fill patterns are Darling's own, so a filled shape looks a little different from its swatch in the palette. This version contains no sounds, so it is silent.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png",
+		"screenshot-4.png"
+	],
+	"darling": {
+		"ref": "82e079f28"
+	}
+}
