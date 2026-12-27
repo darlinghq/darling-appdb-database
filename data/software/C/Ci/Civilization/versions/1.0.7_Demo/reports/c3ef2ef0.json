@@ -1,0 +1,4 @@
+{
+	"status": "garbage",
+	"description": "Game draws its windows, shows its splash screen, but aborts a couple seconds in with:\n```LaunchCFMApp: ./Civilization™ Demo: the trap GetControlVariant is not served yet (pc 0x004158e0)\n ```"
+}
