@@ -1,0 +1,13 @@
+{
+	"name": "SimTower",
+	"links": {
+		"product": "https://macintoshgarden.org/games/simtower"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
