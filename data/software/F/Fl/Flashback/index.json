@@ -1,0 +1,13 @@
+{
+	"name": "Flashback",
+	"links": {
+		"product": "https://macintoshgarden.org/games/flashback-the-quest-identity-floppy-version"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
