@@ -1,6 +1,6 @@
 {
 	"status": "silver",
-	"description": "LocalSend starts and its Receive, Send and Settings pages work, on X11 and Wayland. Receiving a text message and a file from another computer works.\n\nTested with a script speaking the LocalSend protocol on the same machine, without a network connection; finding nearby devices and sending from LocalSend were not tried.\n\nTested on Arch Linux with software OpenGL.",
+	"description": "LocalSend starts and its Receive, Send and Settings pages work, on X11 and Wayland. Receiving a text message and a file works.\n\nThe sender was a script speaking the LocalSend protocol on the same machine, without a network connection; finding nearby devices and sending from LocalSend were not tried.\n\nTested on Arch Linux with software OpenGL.",
 	"darling": {
 		"ref": "4c7f05fd2"
 	},
