@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Game folder copied over to /Application.\nShows an error \"Unable to access the user list\", the user can't go further.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
