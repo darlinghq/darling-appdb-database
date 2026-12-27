@@ -1,0 +1,13 @@
+{
+	"name": "Lode Runner: The Legend Returns",
+	"links": {
+		"product": "https://macintoshgarden.org/games/lode-runner-the-legend-returns"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
