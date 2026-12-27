@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\nLaunchCFMApp: ./Audion: imported library not found: library \"PrivateInterfaceLib\" has no Mach-O mapping\n",
+	"darling": {
+		"ref": "f8d399674"
+	}
+}
