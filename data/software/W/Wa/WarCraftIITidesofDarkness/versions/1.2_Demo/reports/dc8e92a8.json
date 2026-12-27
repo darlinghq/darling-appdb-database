@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Warcraft II Demo 1.2: imported symbol not found: parameter 1 of \"SetThreadSwitcher\" in \"ThreadsLib\" is a procedure pointer, and nothing converts a PEF transition vector for the Mach-O function\n\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
