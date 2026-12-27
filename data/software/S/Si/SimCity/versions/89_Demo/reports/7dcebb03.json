@@ -1,0 +1,14 @@
+{
+	"status": "silver",
+	"description": "The vertical menu-bar is sometimes overdrawn in the middle of the screen.\nOn the Budget window, the button seems mis-placed.\nWhen creating a new city, text overlaps a button.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg",
+		"screenshot-4.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}

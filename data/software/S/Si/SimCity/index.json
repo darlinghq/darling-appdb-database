@@ -1,0 +1,13 @@
+{
+	"name": "SimCity",
+	"links": {
+		"product": "https://macintoshgarden.org/games/simcity"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
