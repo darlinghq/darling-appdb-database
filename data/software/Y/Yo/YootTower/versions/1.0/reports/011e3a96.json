@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```LaunchCFMApp: ./Yoot Tower: imported library not found: library \"ShPluginLib\" has no Mach-O mapping```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
