@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "Clang/LLVM 23.1.8 successfully built from source and tested under Darling on Debian Linux (x86_64). C and C++ compilation and execution were verified successfully, including C++17, C++20 and C++23.\n\nThe C++ runtime libraries libc++, libc++abi and libunwind 23.1.8 were also built and installed successfully. Tests confirmed standard containers, strings, dynamic memory allocation, exception handling, atomic operations and multithreading support.\n\nA minor compatibility workaround was required for Darwin system headers: machine/_types.h must be included before the C++ headers. The compiler configuration also specifies /usr/local/lib and an appropriate runtime search path.\n\nAll executed test programs completed successfully with exit code 0. Objective-C support and compatibility with large third-party projects have not yet been tested.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
