@@ -1,0 +1,13 @@
+{
+	"status": "gold",
+	"description": "Runs - sometimes the toolboxes and the main window fight for focus.\nAnimations are a bit slow (See the About screen for instance).\nFlood fill doesn't work.\nText in the \"Help\" window is a black box (As in KidPix 1.0)",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
