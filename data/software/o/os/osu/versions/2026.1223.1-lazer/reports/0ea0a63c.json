@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Happy to report it launches and renders now, but it's kinda a struggle with to disable high precision mouse in osu! to not get the mouse to teleport around the screen. Skip first-time setup with esc, close the login panel with esc, then Ctrl+O. Make sure you're in windowed mode (toggle with alt+enter), it's fullscreen by default. Go to Input =\u003e High precision mouse, disable that. You can then redo the first-time setup and get a tutorial beatmap. Audio also works. Screen also appears to be cut off, see screenshots.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "adb2b703fd"
+	}
+}
