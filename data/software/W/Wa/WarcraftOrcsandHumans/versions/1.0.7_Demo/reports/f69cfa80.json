@@ -1,0 +1,13 @@
+{
+	"status": "bronze",
+	"description": "On startup, the window moves around for a while (X11).\nWhen clicking through the menus, some rectangles stay white (couldn't screenshot, it repainted when I tried screenshotting)\nIn the mission briefing, I suspect the font color is wrong (See screenshot)\nThe game plays, albeit slowly.\nPressing \"Show menu\" (or F10) doesn't show the menu.\nTrying to save the game shows a Disk error (See screenshot)",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
