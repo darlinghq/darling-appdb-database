@@ -1,0 +1,11 @@
+{
+	"status": "silver",
+	"description": "RustDesk starts, and on X11 another computer can connect to it and control it: the picture is live, mouse movement, clicks, the wheel and typing in the default keyboard mode work, and disconnecting is clean.\n\nThe other keyboard mode, which sends characters instead of key positions, does not work: the characters stay stuck and repeat.\n\nThe second screenshot is the view of the connected client, after typing into RustDesk's ID field through the connection. The client was RustDesk 1.4.3 for Linux on the same machine, without a network connection. Controlling another computer from this RustDesk was not tried. On Wayland the screen cannot be captured, so control was only tested on X11.\n\nTested on Arch Linux with software OpenGL.",
+	"darling": {
+		"ref": "4c7f05fd2"
+	},
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	]
+}
