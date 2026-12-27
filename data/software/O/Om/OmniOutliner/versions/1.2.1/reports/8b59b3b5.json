@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\ndyld: Symbol not found: _xdr__lu_hostent_ptr\n  Referenced from: /Volumes/OmniOutliner/OmniOutliner.app/Contents/MacOS/../Frameworks/OmniNetworking.framework/Versions/2001A/OmniNetworking\n  Expected in: /usr/lib/libSystem.B.dylib\n\nabort_with_payload: reason: Symbol not found: _xdr__lu_hostent_ptr\n  Referenced from: /Volumes/OmniOutliner/OmniOutliner.app/Contents/MacOS/../Frameworks/OmniNetworking.framework/Versions/2001A/OmniNetworking\n  Expected in: /usr/lib/libSystem.B.dylib\n; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "f8d399674"
+	},
+	"failure": {
+		"symbol": "_xdr__lu_hostent_ptr",
+		"framework": "libSystem.B.dylib"
+	}
+}
