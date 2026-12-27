@@ -1,0 +1,13 @@
+{
+	"name": "SimCity 2000",
+	"links": {
+		"product": "https://macintoshgarden.org/games/simcity-2000-v10-11"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}

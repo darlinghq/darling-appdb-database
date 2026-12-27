@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Creates a square, black window and exits:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Games/SimCity 2000 Demo Folder]$ ./SimCi*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nclassic: \"SimCity2000� Interactive Demo\" (creator 'SCDD') gets a 640x480 256-colour screen because it has colour resources (clut, pltt, icl4, icl8, ics4, ics8); choose another depth or size for it in System Settings \u003e Darling \u003e Classic.\nLaunchCFMApp: ./SimCity2000™ Interactive Demo: the application took exception vector 12 at pc 0x0042f484, which nothing handles\n```",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
