@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Shows a dialog \"cannot launch on this system!\" \nOn stdout, ```[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS```\n",
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
