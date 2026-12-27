@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "The installer fails to validate its integrity and does not proceed.\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "f8d399674"
+	}
+}
