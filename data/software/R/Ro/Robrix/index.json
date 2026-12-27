@@ -1,0 +1,13 @@
+{
+	"name": "Robrix",
+	"links": {
+		"product": "https://github.com/project-robius/robrix/releases"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
