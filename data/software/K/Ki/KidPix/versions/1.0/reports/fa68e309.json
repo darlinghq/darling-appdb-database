@@ -1,0 +1,11 @@
+{
+	"status": "gold",
+	"description": "Saving and loading works, drawing works. \nOnly one issue. Text in the about screen is all black (see screenshot).\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "6c832f54e"
+	}
+}
