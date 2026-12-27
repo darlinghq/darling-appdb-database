@@ -1,0 +1,13 @@
+{
+	"name": "Lode Runner",
+	"links": {
+		"product": "https://macintoshgarden.org/games/lode-runner"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
