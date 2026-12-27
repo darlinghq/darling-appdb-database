@@ -1,0 +1,13 @@
+{
+	"name": "Create",
+	"links": {
+		"product": "https://www.stone.com/Create/Create.html"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}

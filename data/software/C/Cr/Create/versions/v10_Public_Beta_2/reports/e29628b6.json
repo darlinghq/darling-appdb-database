@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\ndyld: Library not loaded: /System/Library/Frameworks/Message.framework/Versions/B/Message\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/PublicBeta_Apps/StoneApps-000922/Applications/Applications/Apps by Stone Design/Create.app/Contents/MacOS/Create\n  Reason: no suitable image found.  Did find:\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: stat() failed with errno=22\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: no matching architecture in universal wrapper\nabort_with_payload: reason: Library not loaded: /System/Library/Frameworks/Message.framework/Versions/B/Message\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/PublicBeta_Apps/StoneApps-000922/Applications/Applications/Apps by Stone Design/Create.app/Contents/MacOS/Create\n  Reason: no suitable image found.  Did find:\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: no matching architecture in universal wrapper\n\t/System/Library/Frameworks/Message.framework/Versions/B/Message: Abort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "b2a6bb781"
+	}
+}
