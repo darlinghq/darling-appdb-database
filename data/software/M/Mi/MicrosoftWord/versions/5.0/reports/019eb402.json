@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Microsoft Word: the trap OSDispatch is not served yet (stub pc 0x00410784)\n  instruction words before 0x00410784: 4afc 4afc 4afc 4afc 4afc 4afc 4afc 4afc\n  instruction words at 0x00410784: 4afc 4afc 4afc 4afc 4afc 4afc 4afc 4afc\n  D0-D7: 0000ac8f 0000fffa 00000002 0060aabb 0041ae82 00423d00 0060a75c 00412238\n  A0-A7: 0042565c 00414128 0060aad2 0060a8f8 00413cd4 00811200 0041b188 00810fd4\n  stack at A7: 0042 565c 0002 0041 b022 0002 0a66 0081 0ffa 2e49 43ef fffc 2509 250e 4dea fffa 94fc 0010 4e90 a9f4 0041 0500 0000 0000\n  trap SetCursor (D0=0x0000ac51 A0=0x0042565c)\n  trap OpenPort (D0=0x0000ac6f A0=0x0042565c)\n  trap ClosePort (D0=0x0000ac7d A0=0x0042565c)\n  trap NewPtr from 0x004246ea (D0=0x0000006c A0=0x05210018)\n  trap OpenPort (D0=0x0000ac6f A0=0x0042565c)\n  trap GetTrapAddress from 0x004246ea (D0=0x0000009f A0=0x4ef40521)\n  trap GetTrapAddress from 0x004246ea (D0=0x0000008f A0=0x004107a2)\n  trap OSDispatch (D0=0x0000ac8f A0=0x0042565c)\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
