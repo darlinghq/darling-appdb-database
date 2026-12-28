@@ -1,0 +1,15 @@
+{
+	"name": "MacWrite",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/macwrite"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"education",
+		"productivity"
+	]
+}
