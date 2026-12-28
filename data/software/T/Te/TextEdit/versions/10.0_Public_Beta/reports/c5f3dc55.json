@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/PublicBeta_Apps]$ ./TextEdit.app/Contents/MacOS/Tex*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1002 is not translated: returning ENOSYS\n2026-12-28 11:20:15.348 TextEdit[261:3e8] Failed to open XIM, falling back to im=none\n2026-12-28 11:20:15.496 TextEdit[261:3e8] Terminating app due to uncaught exception 'NSException', reason: '-[NSFont widthOfString:]: unrecognized selector sent to instance 0x1353de90', stack: (null)\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
