@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Opens a window and starts playing the intro music (with stutters). The content of the window stay black.\n",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
