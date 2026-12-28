@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./SimCity2000™ Interactive Demo: the application took exception vector 12 at pc 0x0042f484, which nothing handles\n  instruction words before 0x0042f484: 22f0 0916 0004 5247 0c47 0031 6dce 42a7\n  instruction words at 0x0042f484: a924 265f 200b 6714 2f0b 2f39 0086 a892\n  D0-D7: 00000180 00000000 00413814 00000000 000000c8 000000eb 000001e0 00000031\n  A0-A7: 00000000 00000190 00417386 00413350 00000000 00870070 00868f64 00868f4a\n  stack at A7: 2004 0042 f484 0028 0000 0000 0404 f30b 0041 3350 0041 10ec 0087 0086 8f80 0041 7910 0000 0280 0850 0041 09a8 0000 0064\n  trap GetResource from 0x004133ac (CODE 1:0x0060) (D0=0x0404f30b A0=0x000001e0)\n  trap HGetState from 0x004133b4 (CODE 1:0x0068) (D0=0x004110ec A0=0x004110ec)\n  trap GetResource from 0x004133d2 (CODE 1:0x0086) (D0=0xffffffe0 A0=0x004110ec)\n  trap GetHandleSize from 0x004134c8 (CODE 1:0x017c) (D0=0x00411108 A0=0x00411108)\n  trap ReleaseResource from 0x004134e8 (CODE 1:0x019c) (D0=0x0000ffff A0=0x0042db58)\n  trap FlushCodeCache from 0x004135a2 (CODE 1:0x0256) (D0=0x004135a2 A0=0x004135a2)\n  trap TickCount from 0x0042f41c (D0=0x0404f30b A0=0x000001e0)\n  trap TickCount from 0x0042f42a (D0=0x0404f1e0 A0=0x000001e0)\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
