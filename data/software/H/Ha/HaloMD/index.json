@@ -1,0 +1,13 @@
+{
+	"name": "HaloMD",
+	"links": {
+		"product": "https://www.halomd.net/"
+	},
+	"cpu": [
+		"i386"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
