@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Opens a dialog saying there is not enough memory to run word and exits.",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
