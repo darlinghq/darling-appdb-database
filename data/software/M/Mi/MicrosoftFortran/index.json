@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Fortran",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/microsoft-fortran"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
