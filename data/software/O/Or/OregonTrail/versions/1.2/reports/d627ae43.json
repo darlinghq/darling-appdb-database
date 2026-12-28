@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "The game complains that it is on a locked disk and cannot run, even after copying it out of its disk image.",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
