@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Project",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/microsoft-project-3"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
