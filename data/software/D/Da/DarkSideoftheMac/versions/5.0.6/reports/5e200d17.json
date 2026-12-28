@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "App starts.\nThe setting screen has layout issues (see screenshot)\nPicking a fader and selecting Fade now leads to a black screen or a crash.\nOn stdout, lots of:\n```\nclassic: the control definition function at 0x11013000 did not run: 68k code at 0x138de00a: 68K code at 0x0000ff0d raised an illegal instruction (exception vector 4)\nclassic: the control definition function at 0x17c764c0 did not run: 68k code at 0x138de00a: 68K code at 0x0000ff0d raised an illegal instruction (exception vector 4)\n```\n\nTrying to run the Clock fader:\n```\nLaunchCFMApp: 68k code at 0x138de016: the trap R_X2Fix (0xa844) has no routine in this process\n\n```",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
