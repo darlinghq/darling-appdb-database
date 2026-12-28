@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\ndyld: Symbol not found: _OBJC_CLASS_$_MPSImageConvolution\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Utilities/benchmark/Geekbench 7.app/Contents/MacOS/Geekbench 7 (which was built for Mac OS X 15.0)\n  Expected in: /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders\n\nabort_with_payload: reason: Symbol not found: _OBJC_CLASS_$_MPSImageConvolution\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Utilities/benchmark/Geekbench 7.app/Contents/MacOS/Geekbench 7 (which was built for Mac OS X 15.0)\n  Expected in: /System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders\n; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
