@@ -1,0 +1,12 @@
+{
+	"status": "platinum",
+	"description": "It runs surprisingly smooth with no issues so far.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "589edfaa27"
+	}
+}

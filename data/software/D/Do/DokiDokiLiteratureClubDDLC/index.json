@@ -1,0 +1,13 @@
+{
+	"name": "Doki Doki Literature Club (DDLC)",
+	"links": {
+		"product": "https://ddlc.moe/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
