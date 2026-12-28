@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "Deimos Rising **1.0.3** (the game's own version number) runs and plays with a current development build of Darling. This is the edition that says in its Read Me that it is licensed as a bundle with Apple's consumer computers.\n\nI got through the menu and level selection into the first level, steered and fired with the keyboard, scored some points, and heard the music and effects. Quit in the main menu closes it cleanly, and it starts again fine. I did not play a level to the end.\n\nThe menu appears after about half a minute of black screen. One small flaw: the game draws at 640x480 in the middle of a black screen instead of filling it.\n\nTried on Arch Linux, both X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
