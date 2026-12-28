@@ -1,0 +1,13 @@
+{
+	"name": "Resorcerer",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/resorcerer-241"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
