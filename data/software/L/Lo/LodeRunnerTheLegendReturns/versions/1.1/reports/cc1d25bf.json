@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Flashes a dialog and aborts:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Games]$ /Volumes/Lode\\ Runner\\ CD/Lode*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nLaunchCFMApp: /Volumes/Lode Runner CD/Lode Runner: the trap DialogDispatch is not served yet (pc 0x0043e0d4)\n  instruction words before 0x0043e0d4: 266f 004c 7600 554f 486f 000e 303c 0203\n  instruction words at 0x0043e0d4: aa68 301f 3b40 e5a4 4a40 6718 7000 102d\n  D0-D7: 00000203 00000000 00000000 00000000 00000000 00000000 00003ec8 00001258\n  A0-A7: 0043de4c 00881ab5 00881d5e 00881d5c 0089cb18 00885ec8 0089cb18 00881cf8\n  stack at A7: 0043 e0d6 0088 1d0e 1000 0000 0000 0000 3e00 4244 0017 ffdf 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000\n  trap BlockMove from 0x004492c8 (D0=0x00000009 A0=0x00449ce3)\n  trap EqualString from 0x00448868 (D0=0x00050008 A0=0x00000013)\n  trap PBGetVInfoSync from 0x0043dda4 (D0=0x000000ff A0=0x00881cca)\n  trap GetResource from 0x0044929c (D0=0xffff0000 A0=0x00000000)\n  trap BlockMove from 0x004492c8 (D0=0x00000009 A0=0x00449ce3)\n  trap EqualString from 0x00448868 (D0=0x00050008 A0=0x00000013)\n  trap ModalDialog from 0x0043e00c (D0=0x0000ffdd A0=0x0043de4c)\n  trap DialogDispatch from 0x0043e0d4 (D0=0x00000203 A0=0x0043de4c)\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
