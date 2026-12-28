@@ -1,0 +1,13 @@
+{
+	"name": "Mouse Basics",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/mouse-basics"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"education"
+	]
+}

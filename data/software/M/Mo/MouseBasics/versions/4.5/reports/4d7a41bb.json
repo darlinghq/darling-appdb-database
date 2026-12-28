@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Mouse Basics]$ ./Mouse\\ Basics\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nLaunchCFMApp: ./Mouse Basics: UnloadSeg: 0x0060c2b2 is not a jump table entry (the table is 24 bytes at 0x008113c8)\n\n```",
+	"darling": {
+		"ref": "addcbf8ef"
+	}
+}
