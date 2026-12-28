@@ -1,0 +1,15 @@
+{
+	"name": "DarkSide of the Mac",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/darkside-of-the-mac-506"
+	},
+	"cpu": [
+		"ppc",
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics",
+		"system"
+	]
+}
