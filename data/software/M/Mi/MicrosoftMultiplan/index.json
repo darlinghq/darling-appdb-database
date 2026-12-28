@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Multiplan",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/multiplan-10"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
