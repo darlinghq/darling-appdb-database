@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Shows the desktop and an empty menu bar, then exits.",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
