@@ -1,0 +1,9 @@
+{
+	"status": "silver",
+	"description": "The **Glider PRO** demo (PowerPC Classic build) starts: it shows its title screen and menus, and a new game in the Demo House plays. The glider responds to the arrow keys, the status bar with the room name, gliders and score is shown, and several rooms were flown through without drawing errors.\n\nSound is not checked (the test machine had no sound server). Only the first rooms of the Demo House were played.\n\nOn Wayland the game plays and draws the same rooms, but the status bar at the top is not visible: the compositor places the program's windows itself, and the status bar's window ends up behind the game window.\n\nNeeds a Darling build of 28 December 2026 or newer (before that the sprites are drawn in white boxes and the status bar is missing on X11 too).\n\nTried on Arch Linux, X11 and Wayland (sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
