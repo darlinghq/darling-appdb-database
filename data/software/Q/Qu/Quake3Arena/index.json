@@ -4,7 +4,7 @@
 		"product": "https://macintoshgarden.org/games/quake-iii-arena"
 	},
 	"cpu": [
-		"ppc"
+		"68k/ppc"
 	],
 	"free": false,
 	"categories": [
