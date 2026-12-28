@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Stickies: memory fault accessing 0xdeadbeef (read, 2 bytes) at pc 0x10e34ac0\n  instruction words before 0x10e34ac0: 0000 0000 0000 0000 0000 0000 0000 0000\n  instruction words at 0x10e34ac0: 4ef9 dead beef 3535 0000 0000 0000 000a\n  D0-D7: 00053f7c 00000000 00000000 00674ebc 00410808 0041bbb8 00001480 000001c0\n  A0-A7: 0041bbb8 004167cc 0041bbb8 00000000 0041bd64 00676480 00674e7c 00674df4\n  stack at A7: 0041 0500 0000 0000 0003 0041 bbbc 0008 0000 0000 0041 8af0 0000 0000 0116 0000 0000 0808 007c 0067 4ebc 0041 bd64 0041\n  trap SetTrapAddress from 0x004144e2 (CODE 1:0x24aa) (D0=0x0000a91d A0=0x00414360)\n  trap NewRgn from 0x004188cc (D0=0x00000096 A0=0x0041bbb8)\n  trap SetRectRgn from 0x004188f0 (D0=0x00000061 A0=0x00411158)\n  trap SectRgn from 0x00418900 (D0=0x00000061 A0=0x004110e8)\n  trap EmptyRgn from 0x00418906 (D0=0x00000061 A0=0x004110e8)\n  trap DisposeRgn from 0x00418914 (D0=0x00000001 A0=0x004110e8)\n  trap PurgeSpace from 0x004137d6 (CODE 1:0x179e) (D0=0x00000000 A0=0x00674e50)\n  trap NewCWindow from 0x00418aee (D0=0x00053f7c A0=0x0041bbb8)\n\n```",
+	"darling": {
+		"ref": "addcbf8ef"
+	}
+}
