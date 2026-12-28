@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Games/Oxyd]$ ./Oxy*\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nLaunchCFMApp: ./Oxyd™: the application took exception vector 11 at pc 0x00000100, which nothing handles\n  instruction words before 0x00000100: 0041 057a 0041 057c 0041 057e 0041 0580\n  instruction words at 0x00000100: ffff 0048 0048 0050 0000 0000 0000 0000\n  D0-D7: 00f00140 0000ffff 0041050a ffff0000 00000000 00000000 00000000 000f4240\n  A0-A7: 00000000 0041298a 00446ae2 0075ed26 00412cae 00412b88 00446cf6 00852eee\n  stack at A7: 2008 0000 0100 002c 0042 eda6 0042 ee5e 0041 c6de 0041 2d2a 0041 2cae 0044 6cf6 0065 14fa 0041 2b88 0000 0000 0000 0000\n  trap PBReadSync from 0x00651a66 (CODE 4:0x059a) (D0=0x00000000 A0=0x00852e2a)\n  trap NewPtr from 0x00651996 (CODE 4:0x04ca) (D0=0x00008000 A0=0x0064fcc0)\n  trap PBReadSync from 0x00651a66 (CODE 4:0x059a) (D0=0x00000000 A0=0x00852e2a)\n  trap DisposePtr from 0x0064fda6 (CODE 3:0x035e) (D0=0xffffff00 A0=0x004616fc)\n  trap PBCloseSync from 0x00651a2c (CODE 4:0x0560) (D0=0x00000000 A0=0x00852e50)\n  trap NewPtr from 0x00651996 (CODE 4:0x04ca) (D0=0x0002ee00 A0=0x0064fe6a)\n  trap DisposePtr from 0x0064feaa (CODE 3:0x0462) (D0=0x00000000 A0=0x004616fc)\n  trap SetApplLimit from 0x0064fef8 (CODE 3:0x04b0) (D0=0x00000000 A0=0x0075ec26)\n\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}

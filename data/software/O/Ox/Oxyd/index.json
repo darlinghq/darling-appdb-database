@@ -1,0 +1,13 @@
+{
+	"name": "Oxyd",
+	"links": {
+		"product": "https://www.grenier-du-mac.net/fiches/Jeux/oxyd.htm"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
