@@ -1,0 +1,9 @@
+{
+	"status": "silver",
+	"description": "The **PlayerPRO 4.5.9** installer completes, and the installed program (the PowerPC side of the FAT build) starts, shows its information window and, after Continue, its editor windows. Opening the included module Freefall works: the song plays, the pattern scrolls, the timer and the track viewer move. Sound itself is not checked (the test machine had no sound server).\n\nWhat looks wrong: the strips behind the toolbar buttons (Music List, pattern and Tools windows) are black, where a screenshot from a real Mac (https://www.macintoshrepository.org/1078-playerpro-4-fat) shows light grey. The Oscilloscope window shows only the program's message that it does not support this video mode.\n\nNeeds a Darling build from 2026-12-28 or later.\n\nTried on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
