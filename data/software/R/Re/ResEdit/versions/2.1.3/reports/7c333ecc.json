@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/resedit_2.1.3.sea_]$ ./ResEdit\n[mldr/emu32] i386 ioctl 0xc0606610 on fd 1003 is not translated: returning ENOSYS\nLaunchCFMApp: ./ResEdit: _LoadSeg: CODE 8 says its 25970 jump table entries start 43167 bytes into a table of 3744\n\n```",
+	"darling": {
+		"ref": "addcbf8ef"
+	}
+}
