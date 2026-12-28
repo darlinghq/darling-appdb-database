@@ -1,0 +1,13 @@
+{
+	"name": "PowerPoint",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/powerpoint-20"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business"
+	]
+}
