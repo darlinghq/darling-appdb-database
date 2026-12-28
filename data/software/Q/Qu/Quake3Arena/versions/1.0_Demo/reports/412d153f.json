@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "The demo installs and plays. The main menu, the demo playback and the first arena look right, walking, aiming with the mouse and shooting work, and quitting from the menu closes the game cleanly. No licence key or registration is asked for beyond the installer's licence screen.\n\n- **A real graphics card is needed.** With software OpenGL the game says it could not initialize OpenGL.\n- Sound was not checked.\n- The installer's last message is cut off and the pop-up next to \"Install Location\" is empty; the installation still completes.\n\nSpeed is modest: the built-in timed demo ran at about 30 frames per second on a GeForce RTX 3060.\n\nTested on Arch Linux with an NVIDIA card, on Wayland and on Xwayland.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "8124a98790"
+	}
+}
