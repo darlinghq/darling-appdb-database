@@ -1,0 +1,13 @@
+{
+	"name": "ResEdit",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/resedit"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
