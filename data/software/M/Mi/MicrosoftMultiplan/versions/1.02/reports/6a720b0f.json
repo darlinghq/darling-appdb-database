@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Seems to hang mid-loading.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
