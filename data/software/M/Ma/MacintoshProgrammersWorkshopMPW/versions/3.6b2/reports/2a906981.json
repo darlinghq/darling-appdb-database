@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "MPW Shell doesn't run:\n```LaunchCFMApp: ./MPW Shell: imported library not found: library \"AppleScriptLib\" has no Mach-O mapping\n```",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}

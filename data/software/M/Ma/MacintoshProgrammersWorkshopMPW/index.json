@@ -1,0 +1,13 @@
+{
+	"name": "Macintosh Programmer's Workshop (MPW)",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/macintosh-programmers-workshop"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
