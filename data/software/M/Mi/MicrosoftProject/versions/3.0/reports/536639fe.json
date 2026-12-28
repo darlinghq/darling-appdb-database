@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Complains that it requires at least 1024K of memory to run and quits.",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
