@@ -4,7 +4,7 @@
 		"product": "https://macintoshgarden.org/games/railroad-tycoon-ii"
 	},
 	"cpu": [
-		"ppc"
+		"68k/ppc"
 	],
 	"free": false,
 	"categories": [
