@@ -4,7 +4,8 @@
 		"product": "https://macintoshgarden.org/apps/macmame-028-68k"
 	},
 	"cpu": [
-		"ppc"
+		"ppc",
+		"68k/ppc"
 	],
 	"free": true,
 	"categories": [
