@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Still rated silver because of the workarounds to do (Skip first-time setup with esc, close the login panel with esc, then Ctrl+O. Make sure you're in windowed mode (toggle with alt+enter), it's fullscreen by default. Go to Input =\u003e High precision mouse, disable that. You can then redo the first-time setup and get a tutorial beatmap). Screenshots taken from a screen recording.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "589edfaa27"
+	}
+}
