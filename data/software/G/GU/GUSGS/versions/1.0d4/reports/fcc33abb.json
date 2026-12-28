@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "LaunchCFMApp: ./Gus 1.0d4: imported symbol not found: symbol \"LMGetDrvQHdr\" not found in \"InterfaceLib\" (class 2)\n",
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
