@@ -1,0 +1,13 @@
+{
+	"name": "MacDraw",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/macdraw"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
