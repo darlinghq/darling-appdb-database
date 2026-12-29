@@ -1,0 +1,13 @@
+{
+	"name": "MorxTester (Apple font tool)",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/apple-font-tools"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
