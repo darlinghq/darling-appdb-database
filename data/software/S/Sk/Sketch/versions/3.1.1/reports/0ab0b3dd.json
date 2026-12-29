@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\ndyld: Symbol not found: _kJSClassDefinitionEmpty\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/CocoaScript.framework/Versions/A/CocoaScript\n  Expected in: /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\n in /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/CocoaScript.framework/Versions/A/CocoaScript\nabort_with_payload: reason: Symbol not found: _kJSClassDefinitionEmpty\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/CocoaScript.framework/Versions/A/CocoaScript\n  Expected in: /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\n in /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/CocoaScript.framework/Versions/A/CocoaScript; code: 4\nAbort trap: 6 (core dumped)\n\n```",
+	"darling": {
+		"ref": "8248b5537"
+	},
+	"failure": {
+		"symbol": "_kJSClassDefinitionEmpty",
+		"framework": "JavaScriptCore.framework"
+	}
+}
