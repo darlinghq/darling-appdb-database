@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Proceeding despite the install errors, and uncompressing the Hard Drive file, we can proceed further.\nAfter picking the C drive, the program aborts:\n```\nLaunchCFMApp: /Applications/SoftPC/SoftPC: the trap ADBOp is not served yet (pc 0x00424996 (CODE 1:0x281e))\n  instruction words before 0x00424996: e948 322e 0008 0241 0003 8041 0040 000c\n  instruction words at 0x00424996: a07c 203c 07ff ffff 223c 0000 03e8 4a6e\n  D0-D7: 0000000f 0000a07c 000001f0 00000000 00000000 0000e05b 00001000 00000000\n  A0-A7: 007c9e5e 00000482 0041065e 0042e5ec a052e5f4 007d087c 007c9e6e 007c9e2e\n  stack at A7: 0041 0042 0000 0003 0000 4400 0000 0482 0042 e610 007c 9e5e 2000 a07c 0042 4998 4400 0000 0000 e05b e610 e5ec e5f4 0000\n  trap GetMaxDevice from 0x004e606e (CODE 24:0x2376) (D0=0x004210e0 A0=0x005c9dd0)\n  trap LoadSeg (D0=0x00000009 A0=0x007d1f6e)\n  trap LoadSeg (D0=0x00000002 A0=0x0042ea3d)\n  trap TickCount from 0x0042669c (CODE 1:0x4524) (D0=0xe7597c6f A0=0x007cc808)\n  trap SecondsToDate from 0x00428358 (CODE 1:0x61e0) (D0=0xe7597c6f A0=0x007c9e5a)\n  trap TickCount from 0x004266a6 (CODE 1:0x452e) (D0=0x007c9e54 A0=0x007c9df8)\n  trap GetResource from 0x00423ff8 (CODE 1:0x1e80) (D0=0x00000024 A0=0x007cbfee)\n  trap ADBOp from 0x00424996 (CODE 1:0x281e) (D0=0x0000000f A0=0x007c9e5e)\n```",
+	"darling": {
+		"ref": "a64b91e96"
+	}
+}
