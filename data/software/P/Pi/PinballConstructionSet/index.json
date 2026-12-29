@@ -1,0 +1,13 @@
+{
+	"name": "Pinball Construction Set",
+	"links": {
+		"product": "https://archive.org/details/moofaday_Pinball_Construction_Set"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
