@@ -1,0 +1,15 @@
+{
+	"name": "Sketch",
+	"links": {
+		"product": "https://www.sketch.com/"
+	},
+	"cpu": [
+		"x86-64",
+		"i386",
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
