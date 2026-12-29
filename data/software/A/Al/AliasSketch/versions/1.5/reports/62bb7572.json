@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Installer aborts:\n```\nLaunchCFMApp: /Volumes/Load Me First/Installer (Click Me): memory fault accessing 0x4afc4afc (read, 2 bytes) at pc 0x004a73c0 (CODE 2:0x5ac4)\n  instruction words before 0x004a73c0: 4e5e 205f 4fef 000c 4ed0 2068 009c 2050\n  instruction words at 0x004a73c0: 3210 5340 b041 6f06 2078 0000 601e 5488\n  D0-D7: 00000004 00000000 000000ff 00000000 00000000 00000000 00000000 ffff2711\n  A0-A7: 4afc4afc 006b6a6e 006b84a0 00423ed4 00000000 006b8480 006b6b7e 006b6942\n  stack at A7: 004a 7426 0049 84da 0000 03ea 0004 0000 0000 0042 53c0 0042 53fc 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000\n  trap GetResource from 0x004b4bdc (CODE 1:0x5ed0) (D0=0xffffffff A0=0x0042411c)\n  trap BlockMove from 0x004b4c08 (CODE 1:0x5efc) (D0=0x00000057 A0=0x00427b7b)\n  trap GetDialogItem from 0x0049845a (CODE 7:0x0716) (D0=0x00000000 A0=0x00498448)\n  trap GetDialogItem from 0x00498498 (CODE 7:0x0754) (D0=0x00000000 A0=0x00498448)\n  trap GetDialogItem from 0x004a630a (CODE 2:0x4a0e) (D0=0x000000ff A0=0x00498448)\n  trap SetDialogItem from 0x004a6336 (CODE 2:0x4a3a) (D0=0x000000ff A0=0x00498448)\n  trap GetDialogItem from 0x004a630a (CODE 2:0x4a0e) (D0=0x000000ff A0=0x004984ba)\n  trap SetDialogItem from 0x004a6336 (CODE 2:0x4a3a) (D0=0x000000ff A0=0x004984ba)\n\n```",
+	"darling": {
+		"ref": "8248b5537"
+	}
+}
