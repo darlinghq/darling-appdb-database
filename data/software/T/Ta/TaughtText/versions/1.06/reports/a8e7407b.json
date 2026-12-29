@@ -1,0 +1,12 @@
+{
+	"status": "bronze",
+	"description": "App launches, writing text works.\nOn pressing return after typing, the text is overwritten by itself, with a smaller letter spacing (See screenshots).\nSaving and loading a file works. The text is legible then.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "f61daed94"
+	}
+}
