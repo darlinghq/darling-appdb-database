@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "The Unreal Tournament demo (PowerPC) is playable: you can start a practice match from the menu with the mouse, look around, walk and shoot, with sound effects and music, and quit from the menu. It draws with its own software renderer at 640x480 in 16-bit colour, at about 40 to 75 frames per second on our test machine. With the demo's own settings textures look coarse up close; for a sharper picture set World Texture Detail and Skin Detail to High under Options, Preferences, Video, and answer Yes when the demo asks to confirm. The settings are kept.\n\nWe tested one demo map, practice matches against bots. We did not test network play, the other renderers or full screen settings, and under Wayland we did not record sound or play a long match.\n\n**You need** a Darling development build from 29 December 2026 or later. Earlier builds can crash during a match or play sound with gaps.\n\n**Install:** download the archive and unpack it inside Darling with `unar`, then start `Unreal Tournament` and choose Start Practice Session from the Game menu.\n\nTested on Arch Linux under X11 and Wayland (sway).",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
