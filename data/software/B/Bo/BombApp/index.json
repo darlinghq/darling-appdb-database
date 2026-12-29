@@ -1,0 +1,13 @@
+{
+	"name": "BombApp",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/bombapp"
+	},
+	"cpu": [
+		"ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools"
+	]
+}
