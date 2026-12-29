@@ -1,0 +1,13 @@
+{
+	"name": "Virtual PC",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/connectix-virtual-pc-10fc2"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
