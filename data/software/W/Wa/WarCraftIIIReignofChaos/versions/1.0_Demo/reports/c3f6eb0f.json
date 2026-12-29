@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Segfaults.",
+	"darling": {
+		"ref": "cca9d807b"
+	}
+}
