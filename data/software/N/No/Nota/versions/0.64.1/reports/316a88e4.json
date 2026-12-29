@@ -1,0 +1,12 @@
+{
+	"status": "platinum",
+	"description": "Nota.app DAW works well in basic testing. Audio and microphone are working properly, along with audio file import and export. MIDI has not been tested yet.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "589edfaa27"
+	}
+}

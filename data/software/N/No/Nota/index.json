@@ -1,0 +1,13 @@
+{
+	"name": "Nota",
+	"links": {
+		"product": "https://nota-daw.github.io/nota-site/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"audio"
+	]
+}
