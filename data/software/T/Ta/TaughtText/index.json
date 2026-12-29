@@ -1,0 +1,14 @@
+{
+	"name": "Taught Text",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/taught-text"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools",
+		"productivity"
+	]
+}
