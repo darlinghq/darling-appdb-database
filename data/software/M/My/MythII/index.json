@@ -1,0 +1,15 @@
+{
+	"name": "Myth II",
+	"links": {
+		"product": "https://projectmagma.net/what/"
+	},
+	"cpu": [
+		"x86-64",
+		"i386",
+		"ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
