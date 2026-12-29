@@ -1,0 +1,14 @@
+{
+	"name": "Apple DocBuilder",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/apple-docviewer-1x"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"developer-tools",
+		"productivity"
+	]
+}
