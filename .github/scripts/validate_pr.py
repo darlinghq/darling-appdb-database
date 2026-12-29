@@ -35,7 +35,10 @@ MAX_FILES = 12
 MAX_TOTAL_BYTES = 1_000_000
 MAX_SCREENSHOT_BYTES = 150 * 1024
 MAX_SCREENSHOTS = 5
-MAX_DESCRIPTION = 5000
+# Reports may quote a whole crash log. Keep in sync with
+# maxReportDescriptionLength in darling-appdb-backend (validation.go) and
+# MAX_REPORT_DESCRIPTION_LENGTH in darling-appdb-frontend (src/app/submit-wizard).
+MAX_DESCRIPTION = 20000
 WISHLIST_MAX_DESCRIPTION = 80
 MAX_WISHLIST_NAME = 100
 MIN_ACCOUNT_AGE_DAYS = 7
@@ -469,8 +472,10 @@ def evaluate(repo: str, base: str, head: str, facts: dict, now=None) -> Result:
             if data.get("status") not in STATUSES:
                 res.errors.append("%s: status must be one of %s" % (e.path, ", ".join(sorted(STATUSES))))
             desc = data.get("description")
-            if not isinstance(desc, str) or not desc.strip() or len(desc) > MAX_DESCRIPTION:
-                res.errors.append("%s: description is required (at most %d characters)" % (e.path, MAX_DESCRIPTION))
+            if not isinstance(desc, str) or not desc.strip():
+                res.errors.append("%s: description is required" % e.path)
+            elif len(desc) > MAX_DESCRIPTION:
+                res.errors.append("%s: description is too long (%d characters, at most %d)" % (e.path, len(desc), MAX_DESCRIPTION))
             shots = data.get("screenshots")
             if shots is not None:
                 if not isinstance(shots, list) or len(shots) > MAX_SCREENSHOTS or not all(isinstance(s, str) and SHOT_NAME.fullmatch(s) for s in shots):

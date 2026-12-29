@@ -254,6 +254,14 @@ class ValidatePR(unittest.TestCase):
             d = v.version_directory(bad) or "x"
             self.assertError(self.evaluate({SW + "/index.json": new_software(), SW + "/versions/%s/index.json" % d: new_version(bad)}), "version")
 
+    def test_report_description_limits(self):
+        path = PC + "/versions/0.6.5a/reports/abcdef01.json"
+        # Counted in characters, not bytes.
+        self.assertEqual(self.evaluate({path: new_report(description="\u00e9" * 20000)}).errors, [])
+        self.assertError(self.evaluate({path: new_report(description="x" * 20001)}),
+                         "description is too long (20001 characters, at most 20000)")
+        self.assertError(self.evaluate({path: new_report(description=" \n")}), "description is required")
+
     def test_bad_report_status_and_empty_description_are_errors(self):
         base = PC + "/versions/0.6.5a/reports/ab12cd34.json"
         self.assertError(self.evaluate({base: new_report(status="shiny")}), "status")
