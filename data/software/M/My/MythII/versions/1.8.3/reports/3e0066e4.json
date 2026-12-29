@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Complains that it cannot set exclusive mode and exits.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "cca9d807b"
+	}
+}
