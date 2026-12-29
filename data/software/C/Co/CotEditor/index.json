@@ -1,0 +1,15 @@
+{
+	"name": "CotEditor",
+	"links": {
+		"product": "https://github.com/coteditor/CotEditor"
+	},
+	"cpu": [
+		"x86-64",
+		"arm64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools",
+		"productivity"
+	]
+}
