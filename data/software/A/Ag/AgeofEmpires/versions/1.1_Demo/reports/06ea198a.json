@@ -1,0 +1,11 @@
+{
+	"status": "silver",
+	"description": "Game loads, with music. \nSeems to play, but I was unable to move units (right-click maybe?)",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "cca9d807b"
+	}
+}
