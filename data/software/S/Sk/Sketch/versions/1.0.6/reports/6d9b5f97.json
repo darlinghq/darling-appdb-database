@@ -1,0 +1,8 @@
+{
+	"status": "garbage",
+	"description": "Does not start - missing symbol:\n```\ndyld: Symbol not found: _kJSClassDefinitionEmpty\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/JSTalk.framework/Versions/A/JSTalk\n  Expected in: /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\n in /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/JSTalk.framework/Versions/A/JSTalk\nabort_with_payload: reason: Symbol not found: _kJSClassDefinitionEmpty\n  Referenced from: /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/JSTalk.framework/Versions/A/JSTalk\n  Expected in: /System/Library/Frameworks/JavaScriptCore.framework/Versions/A/JavaScriptCore\n in /Volumes/SystemRoot/mnt/stash/software/mac/Sketch/Sketch.app/Contents/MacOS/../Frameworks/JSTalk.framework/Versions/A/JSTalk; code: 4\nAbort trap: 6 (core dumped)\n```",
+	"failure": {
+		"symbol": "_kJSClassDefinitionEmpty",
+		"framework": "JavaScriptCore.framework"
+	}
+}
