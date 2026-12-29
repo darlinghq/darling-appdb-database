@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Missing iAd framework.\n\n```dyld: Library not loaded: /System/iOSSupport/System/Library/Frameworks/iAd.framework/Versions/A/iAd\n  Referenced from: /Volumes/Craft/Craft.app/Contents/MacOS/Craft\n  Reason: image not found\n```",
+	"darling": {
+		"ref": "8248b5537"
+	}
+}
