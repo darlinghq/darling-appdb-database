@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "Runs and asks for its scenery datafile.\nThe 3d views keeps getting cleared and re-drawn.\nSound seems to work.\nThe mouse cursof is not visible, the menubar does nothing.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "8248b5537"
+	}
+}
