@@ -1,0 +1,14 @@
+{
+	"name": "Craft",
+	"links": {
+		"product": "https://www.craft.do"
+	},
+	"cpu": [
+		"x86-64",
+		"arm64"
+	],
+	"free": false,
+	"categories": [
+		"productivity"
+	]
+}
