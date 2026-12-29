@@ -1,0 +1,13 @@
+{
+	"name": "Ungoogled-Chromium",
+	"links": {
+		"product": "https://ungoogled-software.github.io/ungoogled-chromium-binaries/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
