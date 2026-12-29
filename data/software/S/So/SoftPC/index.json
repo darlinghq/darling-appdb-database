@@ -1,0 +1,13 @@
+{
+	"name": "SoftPC",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/softpc-13-small"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}

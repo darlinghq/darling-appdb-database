@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Error -47 in the installer, after mounting both disk images and selecting a destination inside /Applications/",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "a64b91e96"
+	}
+}
