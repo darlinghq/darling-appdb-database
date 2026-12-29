@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Draws a rectangular black window, and a dialog-shaped white window.",
+	"darling": {
+		"ref": "20cfd6396"
+	}
+}
