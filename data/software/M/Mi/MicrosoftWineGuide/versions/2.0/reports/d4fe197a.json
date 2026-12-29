@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Shows a loading screen, flashes an error, then aborts:\n```\nLaunchCFMApp: ./Microsoft Wine Guide: the trap DialogDispatch is not served yet (pc 0x0042da48)\n  instruction words before 0x0042da48: a874 2f0b a873 554f 486e fffc 303c 0203\n  instruction words at 0x0042da48: aa68 301f 3800 4a44 6624 554f 2f0b 3f3c\n  D0-D7: 00980203 00000000 00000003 00000000 ffff0003 00000834 636f6e66 00001980\n  A0-A7: 004311dc 0098bc62 0098bb12 009f3a48 00000000 00991070 0098bafa 0098bad8\n  stack at A7: 0042 da4a 0098 baf6 3a48 0000 000c ffff 0003 0099 10f8 0000 0000 0099 c508 0000 0000 0098 bb3c 0041 0500 0098 bb10 0098\n  trap BlockMove from 0x00423144 (CODE 1:0x0bfc) (D0=0x0000001c A0=0x00447174)\n  trap QDExtensions from 0x0042df3a (D0=0x00080005 A0=0x004311dc)\n  trap SetCursor from 0x0042df40 (D0=0x00080005 A0=0x004311dc)\n  trap ParamText from 0x0042df58 (D0=0x0098bb62 A0=0x004311dc)\n  trap Alert from 0x0042df66 (D0=0x0098bb62 A0=0x004311dc)\n  trap GetPort from 0x0042da38 (D0=0x0098bb62 A0=0x004311dc)\n  trap SetPort from 0x0042da3c (D0=0x0098bb62 A0=0x004311dc)\n  trap DialogDispatch from 0x0042da48 (D0=0x00980203 A0=0x004311dc)\n```",
+	"darling": {
+		"ref": "8248b5537"
+	}
+}
