@@ -1,0 +1,13 @@
+{
+	"name": "Microsoft Flight Simulator",
+	"links": {
+		"product": "https://macintoshgarden.org/games/flight-simulator-1"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

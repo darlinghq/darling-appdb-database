@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Wants to run off the startup disk.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "8248b5537"
+	}
+}
