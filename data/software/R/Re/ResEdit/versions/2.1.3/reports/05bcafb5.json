@@ -1,0 +1,14 @@
+{
+	"status": "bronze",
+	"description": "Works in Darling builds from 29 December 2026 on.\n\nTested on X11 and on Wayland with a small resource file of our own (one STR, one MENU, one ICON), on an x86_64 host.\n\nWorked:\n- starting ResEdit, opening the file from its file dialog, browsing the types and the resource lists\n- STR editor: typing a new string, File > Save, Quit; after restarting, the file opens without a warning and shows the new string (X11 and Wayland)\n- MENU editor (X11): the title and the items are shown; after changing the menu title, saving and restarting, the new title is shown\n- ICON editor (X11): opens and shows the icon; a click with the pencil sets a pixel (saving an icon was not tried)\n\nVisible defects:\n- the splash picture is cut off at the right edge of the 640x480 screen\n- windows narrower than the menu bar cut the menu off (\"Reso\", \"Transform\")\n- in the ICON editor two cells of the tool palette are empty\n- in the MENU list, the picture of the menu shows its title but not its items\n- while the splash picture is shown, the rest of the screen is black\n- on Wayland the windows have no title bars or frames\n- on Wayland one start of ResEdit showed only a black screen; it did not happen again in the next tries\n\nSeen in an earlier build and not in these runs, cause unknown: an alert with error -192 that came back repeatedly.\n\nNot tried: creating new resources or files, copy and paste, the other editors, printing, Get Info, preferences, sound.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png",
+		"screenshot-4.png"
+	],
+	"darling": {
+		"ref": "b68e8dc07"
+	}
+}
