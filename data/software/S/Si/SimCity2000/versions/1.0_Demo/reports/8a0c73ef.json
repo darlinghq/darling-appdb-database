@@ -1,0 +1,13 @@
+{
+	"status": "silver",
+	"description": "The SimCity 2000 demo now starts and can be played. It shows the demo city with its tool and status palettes; I picked the road tool and dragged a road, and the budget, map and graphs windows and the menus work. Saving and loading are switched off by the demo itself.\n\nYou need a Darling build from 29 December 2026 or later, built with PowerPC emulation, because classic programs run through it. On older builds the demo shows a black window and quits.\n\nWhat is not right yet:\n- The first month in the graphs window is cut off at the left edge (\"ct\" for \"Oct\").\n- Windows that the game places near the top, such as the graphs window, cover part of the menu bar.\n- On KDE under Wayland the palettes can end up behind the city window.\n\nSound: I recorded the audio output, and the opening music is in it with some short gaps. I did not listen to it live.\n\nNot tried: a long game, disasters, the newspaper and printing.\n\nTested on Arch Linux under X11 (Xfwm) and Wayland (sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png"
+	],
+	"darling": {
+		"ref": "20cfd63963"
+	}
+}
