@@ -1,0 +1,13 @@
+{
+	"name": "Age of Empires",
+	"links": {
+		"product": "https://macintoshgarden.org/games/age-of-empires"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
