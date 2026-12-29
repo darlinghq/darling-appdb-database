@@ -1,0 +1,13 @@
+{
+	"name": "SoftWindows",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/softwindows-10"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
