@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "Offers to open a file, on picking a file, complains that it can only open up to 16 files at once.\nAfter the registration screen, we are dropped to a blank window and the menubar doesn't work.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "20cfd6396"
+	}
+}
