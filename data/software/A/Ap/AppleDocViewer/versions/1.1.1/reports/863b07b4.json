@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Says that the computer lacks the required hardware and software to run the application and exits.",
+	"darling": {
+		"ref": "20cfd6396"
+	}
+}
