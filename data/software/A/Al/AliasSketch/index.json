@@ -1,0 +1,13 @@
+{
+	"name": "Alias Sketch!",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/alias-sketch"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
