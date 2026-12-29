@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "LaunchCFMApp: ./Virtual PC™: imported symbol not found: symbol \"DMUseScreenPrefs\" not found in \"DisplayLib\" (class 2)\n",
+	"darling": {
+		"ref": "cca9d807b"
+	},
+	"failure": {
+		"symbol": "DMUseScreenPrefs",
+		"framework": "DisplayLib"
+	}
+}
