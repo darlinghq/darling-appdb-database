@@ -1,0 +1,13 @@
+{
+	"name": "Quicktime Dumpster",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/quicktime-dumpster"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"video"
+	]
+}

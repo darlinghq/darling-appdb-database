@@ -1,0 +1,7 @@
+{
+	"status": "platinum",
+	"description": "Fix type and creator of video files so the app will let you open them:\n```setfile -t \"MooV\" -c \"TVOD\" file.mov```\n\nRuns.\nCan open QuickTime movies and edit fields.\nCan save. Changes persist on reload.\nCouldn't test changing the consequence of changing preferred rate value, as it's probably ignored by modern players. Should test on QuickTime Player.",
+	"darling": {
+		"ref": "20cfd6396"
+	}
+}
