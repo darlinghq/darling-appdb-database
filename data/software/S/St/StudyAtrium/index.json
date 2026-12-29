@@ -1,0 +1,13 @@
+{
+	"name": "StudyAtrium",
+	"links": {
+		"product": "https://github.com/lukislp/studyatrium-app"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"education"
+	]
+}
