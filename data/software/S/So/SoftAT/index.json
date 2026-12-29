@@ -1,0 +1,13 @@
+{
+	"name": "SoftAT",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/softat-25"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"system"
+	]
+}
