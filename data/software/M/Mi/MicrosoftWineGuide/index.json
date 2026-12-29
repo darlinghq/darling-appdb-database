@@ -1,0 +1,14 @@
+{
+	"name": "Microsoft Wine Guide",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/microsoft-wine-guide"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"education",
+		"hobby"
+	]
+}
