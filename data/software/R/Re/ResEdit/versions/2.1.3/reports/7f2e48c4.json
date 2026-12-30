@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Using the Get info feature leads to an endless flow of \"Missing editor or picker.(-192)\" errors.",
+	"darling": {
+		"ref": "3444dfb23"
+	}
+}
