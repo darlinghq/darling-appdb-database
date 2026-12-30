@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "Runs and can be played, but only from a copy in a folder you can write to. Started from the read-only disk image, it asks for write access to its own file and stops with the error dialog.\n\nSound was not checked.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}

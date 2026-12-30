@@ -1,0 +1,8 @@
+{
+	"status": "bronze",
+	"description": "The demo starts and shows its main menu, in a window and in fullscreen mode. Playing a game was not tried.\n\nDefect seen: the menu bar stays visible in fullscreen mode.\n\nNeeds darling-cocotron#2888.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
