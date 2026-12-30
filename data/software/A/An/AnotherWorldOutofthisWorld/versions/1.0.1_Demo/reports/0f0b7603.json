@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "The demo no longer crashes after its help screen. It shows the welcome screen and the window size dialog, plays the whole opening sequence and can be played: swimming up out of the pool, walking to the next screen, dying, continuing with the access code and quitting all work, on X11 and on Wayland (sway). The opening sequence repeats until you choose New Game in the File menu.\n\nI saw no drawing defects. There is sound in the opening and during play, but I only checked it in a recording and did not listen to it. Not tried: finishing the demo, the other window sizes, running and jumping, and pausing.\n\nYou need a Darling development build from 29 December 2026 or later, built with PowerPC emulation.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
