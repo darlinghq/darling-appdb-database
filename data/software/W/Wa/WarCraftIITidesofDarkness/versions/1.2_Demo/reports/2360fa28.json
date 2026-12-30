@@ -1,0 +1,14 @@
+{
+	"status": "silver",
+	"description": "The demo starts and plays on X11 and Wayland. The main menu, the mission briefing and the first Human mission work: units can be selected and answer, and the side panel is drawn correctly.\n\nSound effects and unit voices are played (checked in a recording, not by ear). We heard no music in the recording; we didn't check whether the demo has any.\n\nIn the \"Startup Options\" window at the start, the second tab has no title and the buttons can't be seen until darling#6759 is merged. Pressing Return continues.\n\nA build that includes darling#6658 is needed, otherwise the game crashes at the start.\n\nOnly the start of the first mission was played. Tested on Arch Linux, X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png",
+		"screenshot-4.png"
+	],
+	"darling": {
+		"ref": "6c55d051b"
+	}
+}
