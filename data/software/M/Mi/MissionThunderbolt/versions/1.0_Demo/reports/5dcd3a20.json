@@ -1,0 +1,8 @@
+{
+	"status": "gold",
+	"description": "**Mission Thunderbolt** demo (68k, classic): Special > Preferences opens the preferences window, its boxes tick and untick, and choosing the menu item again closes it. File > New shows the story pages, a character can be named and accepted, the game is playable (moving, looking, opening were tried) and the menus keep working. The startup sound plays.\n\nDefect seen: the title of the character window is cut to \"Characte\"; the game gives the window too little room for the word.\n\nNot tried: saving and loading a game, longer play, sound during play.\n\nNeeds darling#6834 (application events), darling#6846 (SetControlColor) and, for the spacing of the story text, darling#6852 (styles of bitmap fonts). Tried on Arch Linux: X11, and a start on Wayland.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	]
+}
