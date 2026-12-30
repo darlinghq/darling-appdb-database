@@ -1,0 +1,12 @@
+{
+	"status": "platinum",
+	"description": "Luanti (formerly known as Minetest) has been tested running and operates smoothly out of the box without any bugs or manual workarounds required. ",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "589edfaa27"
+	}
+}
