@@ -1,0 +1,8 @@
+{
+	"status": "gold",
+	"description": "The game starts and the player moves. The cursor is black with a white outline, the save dialog is fully on screen, and saving works. Tried from a copy in a folder that can be written to.\n\nSound was not checked.\n\nNeeds darling#6850.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}

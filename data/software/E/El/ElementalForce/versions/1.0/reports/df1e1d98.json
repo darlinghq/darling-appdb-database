@@ -1,0 +1,8 @@
+{
+	"status": "bronze",
+	"description": "Starting a game no longer freezes: the story text scrolls. Playing itself was not tried.\n\nThe Japanese text shows as Western characters, as on a Mac without the Japanese language kit. Long lines are cut at the right edge.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}

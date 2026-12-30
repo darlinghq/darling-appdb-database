@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "The game runs: a character can be created and played, Save & Quit works, and settings are kept for the next start.\n\nDefect seen: the option Cursor Beat shows no tick when it is on; Invert Screen and Wall Patterns do.\n\nNeeds darling#6843.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"status": "silver",
+	"description": "The demo starts a game and plays: the empire map, messages, the city view and the annual summary all appear.\n\nDefects seen: the city view was grey at first and got its colours later; the city window has empty white strips at its right and lower edge.\n\nSound was not checked.\n\nNeeds darling#6856 and darling#6859.\n\nTested on Arch Linux, X11.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	]
+}
