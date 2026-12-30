@@ -1,0 +1,14 @@
+{
+	"status": "platinum",
+	"description": "Mole CLI runs mostly well on Darling (x86_64), and it may also work on ARM64, though this was not tested. Installation was done using the official installation script from GitHub (the Homebrew method was not tested). Most features function as expected, though the \"Optimize\" feature does not appear to complete properly or work as intended.\n\nRepository: https://github.com/tw93/mole",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg",
+		"screenshot-4.jpg"
+	],
+	"darling": {
+		"ref": "589edfaa27"
+	}
+}
