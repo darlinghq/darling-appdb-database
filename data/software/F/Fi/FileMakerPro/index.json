@@ -1,0 +1,17 @@
+{
+	"name": "FileMaker Pro",
+	"links": {
+		"product": "https://www.claris.com/fr/filemaker/"
+	},
+	"cpu": [
+		"x86-64",
+		"i386",
+		"ppc",
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"business",
+		"productivity"
+	]
+}
