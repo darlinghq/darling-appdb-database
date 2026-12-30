@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Running the Classic Installer:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Claris]$ /System/Library/Frameworks/Carbon.framework/Versions/Current/Support/LaunchCFMApp /Volumes/FileMaker\\ Pro\\ 6/Start\\ Here\\ Mac\\ OS\\ Classic \nLaunchCFMApp: /Volumes/FileMaker Pro 6/Start Here Mac OS Classic: imported library not found: library \"AppleScriptLib\" has no Mach-O mapping\n\n```\nRunning the OS X installer:\n```\nDarling [/Volumes/SystemRoot/mnt/stash/software/mac/Claris]$ /System/Library/Frameworks/Carbon.framework/Versions/Current/Support/LaunchCFMApp /Volumes/FileMaker\\ Pro\\ 6/Start\\ Here\\ Mac\\ OS\\ X\nLaunchCFMApp: /Volumes/FileMaker Pro 6/Start Here Mac OS X: imported symbol not found: symbol \"LMGetCurApName\" not found in \"CarbonLib\" (class 2)\n\n```",
+	"darling": {
+		"ref": "3444dfb23"
+	}
+}
