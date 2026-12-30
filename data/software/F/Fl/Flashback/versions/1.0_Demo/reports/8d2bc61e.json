@@ -1,0 +1,9 @@
+{
+	"status": "gold",
+	"description": "The demo now works on X11 and Wayland (sway). It asks to switch the screen to 256 colours, plays its intro and shows the title menu and the self-running demo. A game started from the menu can be played with the keyboard: walking, jumping, climbing and moving between screens all work. QUIT shows the order screen, asks to restore the screen depth and ends cleanly (10 of 10 runs on X11).\n\nI saw no defects in about three minutes of play on each of X11 and Wayland. There is sound during the intro and the demo, but I only checked it in a recording and did not listen to it. The picture is small because the game draws it in the middle of a black screen.\n\nYou need a Darling development build from 30 December 2026 or later (older ones crash after a while), built with PowerPC emulation.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	]
+}
