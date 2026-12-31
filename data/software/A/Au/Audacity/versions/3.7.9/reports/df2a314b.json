@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Last version of Audacity supporting macOS 11.\nTwo things happen upon launch:\n- after ./Audacity, \"Unimplemented syscall (265)\"\n- error message appears, see screenshot",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "08f6a07d7a"
+	}
+}
