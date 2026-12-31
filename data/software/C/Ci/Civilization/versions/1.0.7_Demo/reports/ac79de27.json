@@ -1,6 +1,6 @@
 {
 	"status": "silver",
-	"description": "Starts, the welcome picture and notes are drawn cleanly, the map is shown and units move with the arrow keys. It no longer aborts after a few seconds.\n\nDefects with windows of the window system: the status window sits partly below the screen (X11) or in the middle over the map, where it covers parts of a diplomacy dialog (Wayland, sway); the last menu title is cut off at the right edge of the map window. On the classic screen the status window is off the screen. The notes are blue on grey and hard to read.\n\nOnly the first turns were played. Saving and sound were not checked.",
+	"description": "Starts, the welcome picture and notes are drawn cleanly, the map is shown and units move with the arrow keys. It no longer aborts after a few seconds.\n\nDefects with windows of the window system: the status window sits partly below the screen (X11) or in the middle over the map, where it covers parts of a diplomacy dialog (Wayland, sway); of another tool window only the title bar is visible at the bottom edge of the screen (X11); the last menu title is cut off at the right edge of the map window. On the classic screen the status window is off the screen. The notes are blue on grey and hard to read.\n\nOnly the first turns were played. Saving and sound were not checked.",
 	"screenshots": [
 		"screenshot-0.jpg",
 		"screenshot-1.jpg",
