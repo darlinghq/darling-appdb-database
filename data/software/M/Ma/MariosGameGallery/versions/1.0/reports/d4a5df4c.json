@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "Works fine but screen can go blank if you click off the window, check image 3 to see",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "08f6a07d7a"
+	}
+}
