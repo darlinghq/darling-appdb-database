@@ -1,0 +1,13 @@
+{
+	"name": "Audacity",
+	"links": {
+		"product": "https://github.com/audacity/audacity"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"audio"
+	]
+}
