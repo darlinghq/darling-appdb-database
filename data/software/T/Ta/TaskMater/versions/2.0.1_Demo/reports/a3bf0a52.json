@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "Starts, a new player is created and saved, and the tutorial map is shown; arrow keys move. The scroll bar of the information dialog now works (page clicks and dragging the box).\n\nDefects: the player character is drawn as a black blob, not as a picture. The title screen takes about a minute to appear, with a black screen meanwhile. The lines of the information text are spaced far apart.\n\nOpening a saved game and sound were not checked. Tried with X11 (windows and classic screen) and Wayland (windows).",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "492add1087"
+	}
+}
