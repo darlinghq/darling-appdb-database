@@ -1,6 +1,6 @@
 {
 	"status": "silver",
-	"description": "Starts, asks to set 256 colours, shows the start screen, and a new tower opens its map with the tool windows.\n\nDefects: loading is slow (about half a minute after the colour question and about three minutes for a map on a 4-core test machine); the tool windows stay empty for some seconds after the map appears; the title of the narrow tool window is cut off.\n\nBuilding and playing further, saving and sound were not checked. Tried with X11 only.",
+	"description": "Starts, asks to set 256 colours, shows the start screen, and a new tower opens its map with the tool windows.\n\nDefects: loading is slow (about half a minute after the colour question and about three minutes for a map on a 4-core test machine); the tool windows stay empty for some seconds after the map appears; the title of the narrow tool window is cut off; the message window covers the upper edge of the control window.\n\nBuilding and playing further, saving and sound were not checked. Tried with X11 only.",
 	"screenshots": [
 		"screenshot-0.jpg",
 		"screenshot-1.jpg"
