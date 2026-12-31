@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "GNU Automake 1.20 was successfully built from source and installed under /usr/local in Darling.\n\nBoth main executables, automake and aclocal, were successfully installed and verified, reporting version 1.20.\n\nFunctional integration tests were performed together with GNU Autoconf 2.72. The autoreconf process successfully executed aclocal, autoconf, autoheader, and automake, generating the required auxiliary build files.\n\nA sample C project was successfully configured, generating its Makefile and configuration header. GNU Make then compiled the project using Clang 23.1.8, and the resulting executable ran successfully with exit code 0.\n\nThe build and installation completed successfully. Some optional compiler checks were skipped because Fortran compilers were unavailable. A warning concerning GNU C++ test detection was also reported during configuration, without preventing successful installation or functional integration.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
