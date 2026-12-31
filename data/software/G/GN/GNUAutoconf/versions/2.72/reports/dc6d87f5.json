@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "GNU Autoconf 2.72 was successfully installed from source under /usr/local in Darling.\n\nAll seven main executables were verified: autoconf, autoheader, autom4te, autoreconf, autoscan, autoupdate, and ifnames.\n\nFunctional tests confirmed successful generation and execution of configuration scripts, header generation, macro processing, and integration with GNU Automake 1.20. A sample C project was successfully configured, compiled with Clang 23.1.8 using GNU Make, and executed.\n\nThe initial build required workarounds due to compatibility issues encountered during the configure and make stages. The Perl VERSIONER_PERL_VERSION warning appeared during some operations but did not prevent successful execution.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
