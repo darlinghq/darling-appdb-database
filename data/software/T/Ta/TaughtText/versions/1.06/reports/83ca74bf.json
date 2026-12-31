@@ -1,0 +1,10 @@
+{
+	"status": "bronze",
+	"description": "Starts; a new document is made with Command-N (X11) or File > New; typing, Return, saving and opening the saved file work. The text is no longer drawn over itself after Return.\n\nDefects: no document window is opened at start. The 9 point text is badly formed on the test machine, whose monospace font is FreeMono (for example, \"h\" loses its upper stem); an earlier run on a machine with another monospace font was readable.\n\nTried with X11 and Wayland; saving was tried with X11 only.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "492add1087"
+	}
+}
