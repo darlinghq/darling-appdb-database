@@ -1,0 +1,13 @@
+{
+	"name": "Mario's Game Gallery",
+	"links": {
+		"product": "https://macintoshgarden.org/games/marios-game-gallery"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": true,
+	"categories": [
+		"games"
+	]
+}
