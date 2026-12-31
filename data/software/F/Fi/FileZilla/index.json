@@ -1,0 +1,13 @@
+{
+	"name": "FileZilla",
+	"links": {
+		"product": "https://filezilla-project.org/index.php"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
