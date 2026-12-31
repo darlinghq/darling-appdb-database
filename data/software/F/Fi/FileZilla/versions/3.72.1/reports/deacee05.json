@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "All functionality works as-is. Downloading from and uploading to an SFTP (Linux) host tested. But, with a dark theme, the local and remote pane's paths are invisible unless selecting (white text on white bg). Also, entering a password spams the following in console output for every typed character:\n\n2026-12-31 17:06:44.305 filezilla[185:3e8] unknown glyph 12289\n2026-12-31 17:06:44.309 filezilla[185:3e8] unknown glyph 61632\n2026-12-31 17:06:44.309 filezilla[185:3e8] unknown glyph 32689\n2026-12-31 17:06:44.309 filezilla[185:3e8] unknown glyph 55936\n2026-12-31 17:06:44.309 filezilla[185:3e8] unknown glyph 32767\n2026-12-31 17:06:44.309 filezilla[185:3e8] unknown glyph 32551",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "08f6a07d7a"
+	}
+}
