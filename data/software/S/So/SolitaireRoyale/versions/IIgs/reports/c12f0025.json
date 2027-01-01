@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "A collection of solitaire card games with beautiful cards. I played Pyramid: the cards are dealt, pairs can be taken, and the score counts up. I tried only this one of its games, and I didn't check the sound.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/Solitaire.Sys16`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "32392b64c9",
+		"modified": true
+	}
+}

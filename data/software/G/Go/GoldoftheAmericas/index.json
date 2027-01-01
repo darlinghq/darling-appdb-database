@@ -1,0 +1,13 @@
+{
+	"name": "Gold of the Americas",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Gold_of_the_Americas"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

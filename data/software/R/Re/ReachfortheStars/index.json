@@ -1,0 +1,13 @@
+{
+	"name": "Reach for the Stars",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Reach_for_the_Stars_%28video_game%29"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

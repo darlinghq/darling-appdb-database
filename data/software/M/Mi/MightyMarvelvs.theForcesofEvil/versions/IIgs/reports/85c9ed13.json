@@ -1,0 +1,11 @@
+{
+	"status": "silver",
+	"description": "A tactical game with superheroes. I chose a map and two characters, got into the game and saved it.\n\nThe file dialogs are Darling's own and don't show what the game asks for. In a new game they ask in this order: the game, the map, and then a character for each side. I didn't play a whole round or check the sound.\n\nIt comes on two disks. Attach both images in Darling, copy each disk to its own folder, and start the program with `LaunchIIgsApp` so that it finds the second disk:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, and then `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchIIgsApp --volume ~/IIgs/<first disk> --disk ~/IIgs/<second disk> ~/IIgs/<first disk>/MM.SYS16`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "32392b64c9",
+		"modified": true
+	}
+}
