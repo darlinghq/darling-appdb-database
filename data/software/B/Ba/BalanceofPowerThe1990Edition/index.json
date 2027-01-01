@@ -1,0 +1,13 @@
+{
+	"name": "Balance of Power: The 1990 Edition",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Balance_of_Power%3A_The_1990_Edition"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

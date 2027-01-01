@@ -1,0 +1,13 @@
+{
+	"name": "Solitaire Royale",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Solitaire_Royale"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

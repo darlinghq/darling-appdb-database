@@ -1,0 +1,13 @@
+{
+	"name": "Sub Battle Simulator",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Sub_Battle_Simulator"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "Mahjong tiles, with many layouts and tile sets. The title and the board look right, tiles can be picked, and saving a game through the file dialog works. I didn't play a whole board or check the sound.\n\nIt comes on two disks. Attach both images in Darling, copy each disk to its own folder, and start the program with `LaunchIIgsApp` so that it finds the second disk:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, and then `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchIIgsApp --volume ~/IIgs/<first disk> --disk ~/IIgs/<second disk> ~/IIgs/<first disk>/Shanghai.II`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "32392b64c9",
+		"modified": true
+	}
+}
