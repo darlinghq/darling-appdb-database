@@ -1,0 +1,8 @@
+{
+	"status": "gold",
+	"description": "Audacity runs well now, and I could do everything with it that I would normally do. It starts without any tricks: copy it from the disk image to Applications and open it.\n\nI recorded a short melody, played it back, faded it out with an effect, imported a WAV and a FLAC file next to each other and exported the mix as WAV and as FLAC. The exported files were complete and sounded right. Saving a project, closing it and opening it again brought everything back.\n\nThe window looks as it should, with the waveform, the level meters and the whole set of menus.\n\nTwo small things I noticed, both only on Wayland:\n- In the lists that open from a button, the current choice is not placed over the button. The list simply opens below it.\n- Once, after I had closed the last project window, the menu bar didn't show up. Starting the program again helped.\n\nI said no to the update check on the first start, and I didn't try the online features (\"Share Audio\", \"Get Effects\") or plug-ins that don't come with Audacity.\n\n**Use a Darling build from January 2027 or later.** In older ones a recording stops right after it starts.\n\nTested on Arch Linux, with X11 and Wayland.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	]
+}
