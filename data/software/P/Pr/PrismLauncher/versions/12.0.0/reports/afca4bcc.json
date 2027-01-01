@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Crashes upon launch (heh)\n\n2027-01-01 16:57:28.231 prismlauncher[1215:3e8] Terminating app due to uncaught exception 'NSException', reason: '-[NSBundle initWithURL:]: nil URL argument', stack: (\n    1   CoreFoundation                      0x00007f4dba94f380 __exceptionPreprocess + 96,\n    2   libobjc.A.dylib                     0x00007f4dba7de7e7 objc_exception_throw + 55,\n    3   CoreFoundation                      0x00007f4dba94f4a9 -[NSException raise] + 9,\n    4   CoreFoundation                      0x00007f4dba94f57d +[NSException raise:format:] + 205,\n    5   Foundation                          0x00007f4dbac765d4 -[NSBundle initWithURL:] + 116,\n    6   Foundation                          0x00007f4dbac75c61 +[NSBundle bundleWithURL:] + 33,\n    7   QtWidgets                           0x00007f4dbce036ee _ZNK7QWizard4pageEi + 1358,\n    8   QtWidgets                           0x00007f4dbce0292a _ZNK7QWizard6pixmapENS_12WizardPixmapE + 74,\n    9   QtWidgets                           0x00007f4dbce012df _ZNK11QWizardPage12isCommitPageEv + 3135,\n    10  QtWidgets                           0x00007f4dbce0077f _ZNK11QWizardPage12isCommitPageEv + 223,\n    11  QtWidgets                           0x00007f4dbcdffcad _ZN7QWizard16currentIdChangedEi + 3037,\n    12  QtWidgets                           0x00007f4dbce048d7 _ZN7QWizard7restartEv + 87,\n    13  QtWidgets                           0x00007f4dbce05c16 _ZN7QWizard10setVisibleEb + 38,\n    14  QtWidgets                           0x00007f4dbcdc22e2 _ZN7QDialog4execEv + 258,\n    15  prismlauncher                       0x00000001007786d6 _ZN11ApplicationC2ERiPPc + 95110,\n    16  prismlauncher                       0x00000001001b95d0 main + 48,\n    17  libdyld.dylib                       0x00007f4db8ca5445 start + 1\n)\nlibc++abi: terminating due to uncaught exception of type NSException\nzsh: abort (core dumped)  ./prismlauncher",
+	"darling": {
+		"ref": "4ca758cba7"
+	},
+	"failure": {
+		"signal": "SIGABRT"
+	}
+}
