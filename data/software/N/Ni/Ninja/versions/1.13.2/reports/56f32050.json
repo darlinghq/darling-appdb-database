@@ -1,0 +1,10 @@
+{
+	"status": "platinum",
+	"description": "Ninja 1.13.2 was successfully built from source and installed in Darling on x86_64. The native bootstrap process completed successfully using Clang 23.1.8, with all 36 rebuild steps passing. The installed executable was verified and successfully executed a functional build test using a custom build manifest. No source modifications or compatibility workarounds were required. Installed under /usr/local/bin/ninja.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
