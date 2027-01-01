@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "TaskMaker is fun to play in Darling now. I made a new character, saved it, and on X11 went through the tutorial: switches, push-buttons, the drawbridge, the fire room and the walls you can walk through. Everything was drawn in the right colors, including your character, and the text in the message area was easy to follow. On Wayland I played the first rooms, and they looked the same. The actions make their sounds.\n\nThe information text at the start scrolls as it should, and the Commands and Spells menus show their little icons.\n\nSmall flaws: buttons and scroll bars have a modern look instead of the classic one, and the save dialog offers an Eject button that makes no sense for a hard disk. I haven't played beyond the tutorial.\n\nTried on Arch Linux with both X11 and Wayland, with a Darling build from the end of December 2026 that had fixes which may not all be in the main version yet.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cc3f9dd634",
+		"modified": true
+	}
+}
