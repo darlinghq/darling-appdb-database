@@ -1,0 +1,11 @@
+{
+	"name": "Triango",
+	"links": {},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
