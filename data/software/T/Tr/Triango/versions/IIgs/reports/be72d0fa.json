@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "A board game for up to four players, or for one against the computer. It plays: stones go where you click, the computer answers, and the menus work. I did not play a game to the end, try a capture, save or load a game, or check the sound.\n\nWhere a stone has left a player's stack, and in two boxes in the upper corners, the program paints solid black. I do not know whether a real Apple IIgs shows the same.\n\nAt the start the program asks a question about a word in its printed manual, so you need the manual.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/TRIANGO.SYS16`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cf65fb0359",
+		"modified": true
+	}
+}
