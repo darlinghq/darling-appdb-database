@@ -1,0 +1,13 @@
+{
+	"name": "qBittorrent",
+	"links": {
+		"product": "https://sourceforge.net/projects/qbittorrent/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}

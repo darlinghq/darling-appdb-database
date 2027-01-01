@@ -1,0 +1,13 @@
+{
+	"status": "bronze",
+	"description": "Launches, UI intact, but upon adding a LibreOffice torrent (any from https://www.libreoffice.org/download/) qBittorrent crashes and its own crash handler appears. See screenshot.\n\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "4ca758cba7"
+	},
+	"failure": {
+		"signal": "SIGSEGV"
+	}
+}
