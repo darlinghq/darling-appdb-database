@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Crashes upon launch:\n\ndev@archlinux MacOS % ./xdm-app \n[ Logger ] Logging to /Users/dev/Library/Application Support/xdm-app/logs/xdm-20270101-162407-548.log\n[ XDM ] Using Conscrypt 2.7.0 for TLS and digests\n[ main ] CDS: archive in use\n[ main ] Use OKHttp..\n[ main ] loading...\n[ main ] 25.0.4.1 26.4\n[ main ] Creating dir: /Users/dev/Library/Application Support/xdm-app/tmp\n[ main ] First run: enabling start-on-login\n[ main ] AutoStart: enabled (MacOS) -\u003e /Applications/xdm-app.app/Contents/MacOS/xdm-app --minimized\n[ main ] Setting up look-and-feel theme: system\n[0.929s][warning][os,thread] Attempt to protect stack guard pages failed (0x00007fffff5ff628-0x00007fffff603628).\n#\n# A fatal error has been detected by the Java Runtime Environment:\n# Native memory allocation (mprotect) failed to protect 16384 bytes. Error detail: memory to guard stack pages\n# An error report file with more information is saved as:\n# /Applications/xdm-app.app/Contents/MacOS/hs_err_pid964.log\n#\n# If you would like to submit a bug report, please visit:\n#   https://bell-sw.com/support\n#\nzsh: abort (core dumped)  ./xdm-app",
+	"darling": {
+		"ref": "4ca758cba7"
+	},
+	"failure": {
+		"signal": "SIGABRT"
+	}
+}
