@@ -1,13 +1,13 @@
 {
 	"status": "silver",
-	"description": "The trial runs on X11 and Wayland: configuration dialog, title screen, menus and the first level, rendered the right way up, with sound. The ball and the camera follow the arrow keys. With NVIDIA's driver the 3D scene is complete in all six quality settings, in a window and full screen, on X11, KWin and sway; this needs [#7147](https://github.com/darlinghq/darling/pull/7147) and [#7148](https://github.com/darlinghq/darling/pull/7148) (before, only the text was visible, see [#7106](https://github.com/darlinghq/darling/issues/7106)). The dialog lists all display modes on X11 and KWin, and full screen switches to the chosen one and back when quitting; this needs [#7149](https://github.com/darlinghq/darling/pull/7149). It is slow: on a GeForce GTX 970 with an old four-core processor the first level runs at 14 to 23 frames per second in a window of 1024 x 768 with the quality \"Good\", and at 42 to 100 with the simplest quality. In a window as large as the screen, the title bar and the menu bar push a strip of the HUD off the bottom edge; a smaller window or full screen shows all of it. Only the start of the first level was played: no level was finished, and saving and high scores were not tried. The application shows NOT REGISTERED and offers registration, which was not opened.",
+	"description": "The trial runs on X11 and Wayland: configuration dialog, title screen, menus and the first level, rendered the right way up, with sound. The ball and the camera follow the arrow keys. With NVIDIA's driver the 3D scene is complete in all six quality settings, in a window and full screen, on X11, KWin and sway; this needs [#7147](https://github.com/darlinghq/darling/pull/7147) and [#7148](https://github.com/darlinghq/darling/pull/7148) (before, only the text was visible, see [#7106](https://github.com/darlinghq/darling/issues/7106)). The dialog lists all display modes on X11 and KWin, and full screen switches to the chosen one and back when quitting; this needs [#7149](https://github.com/darlinghq/darling/pull/7149). On a GeForce GTX 970 with an old four-core processor (Core i5-3570K) the first level runs, in a window of 1024 x 768 on X11, at about 52 frames per second with the quality \"Good\", at about 50 with \"Fantastic\" and at 115 to 130 with the simplest quality; this needs [#7247](https://github.com/darlinghq/darling/pull/7247), [#7248](https://github.com/darlinghq/darling/pull/7248), [#7249](https://github.com/darlinghq/darling/pull/7249) and [#7311](https://github.com/darlinghq/darling/pull/7311) (before, 14 frames per second with \"Good\"). In a window as large as the screen, the title bar and the menu bar push a strip of the HUD off the bottom edge; a smaller window or full screen shows all of it. Only the start of the first level was played: no level was finished, and saving and high scores were not tried. The application shows NOT REGISTERED and offers registration, which was not opened.",
 	"screenshots": [
 		"screenshot-0.png",
 		"screenshot-1.png",
 		"screenshot-2.png"
 	],
 	"darling": {
-		"ref": "801206818",
-		"modified": true
+		"ref": "a4987a4f8",
+		"modified": false
 	}
 }
