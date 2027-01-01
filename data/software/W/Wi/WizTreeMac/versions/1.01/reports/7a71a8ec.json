@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "Black or gray text on a gray background everywhere except the menu bar, making text hard to see. The message about full disk access being required can be ignored. Otherwise able to generate a summary of disk usage inside the darlingprefix. (30gb in 34.14 seconds)",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "4ca758cba7"
+	}
+}
