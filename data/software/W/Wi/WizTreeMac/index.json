@@ -1,0 +1,13 @@
+{
+	"name": "WizTreeMac",
+	"links": {
+		"product": "https://diskanalyzer.com/download"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"system"
+	]
+}
