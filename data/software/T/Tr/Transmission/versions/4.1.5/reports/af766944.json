@@ -1,0 +1,10 @@
+{
+	"status": "platinum",
+	"description": "UI intact, able to download and seed a random LibreOffice torrent I took from their website.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "4ca758cba7"
+	}
+}
