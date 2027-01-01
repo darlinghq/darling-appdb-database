@@ -1,0 +1,11 @@
+{
+	"name": "Panzer Battles",
+	"links": {},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
