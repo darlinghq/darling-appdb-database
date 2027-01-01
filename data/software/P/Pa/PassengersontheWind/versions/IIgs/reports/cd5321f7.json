@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "An illustrated adventure. It runs well: I followed the first scene through a few exchanges, with the portraits, the choice of what to say, the inserted pictures and the menus. I did not finish it or try saving and loading. The sound is there (I measured its level, I did not listen to it). Once the menu bar is hidden, a short black line stays at the top right corner of the picture.\n\nClick a person in the picture to get the portrait, change the portrait with the narrow bar beside it, and click the portrait to speak. When there is a choice, click the line you want.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/LPDV`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cf65fb0359",
+		"modified": true
+	}
+}
