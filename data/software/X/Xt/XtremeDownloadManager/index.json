@@ -1,0 +1,13 @@
+{
+	"name": "Xtreme Download Manager",
+	"links": {
+		"product": "https://github.com/subhra74/xdm"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
