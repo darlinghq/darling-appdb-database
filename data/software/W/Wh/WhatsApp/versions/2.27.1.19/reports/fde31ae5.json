@@ -1,0 +1,10 @@
+{
+	"status": "gold",
+	"description": "WhatsApp for Mac starts, can be linked to a phone with the QR code, loads the chats and kept running for 21 hours until it was stopped.\n\nThese things were used and work: reading chats, the \"+\" menu, the \"New chat\" window, the settings window, emoji reactions, and video calls. They were made with a generated picture and sound instead of a real camera and microphone.\n\nKnown flaws: switching to another chat takes about a second with software rendering, longer than on macOS. The \"Settings\" item in the menu of the application is grey until something in the window has been clicked. Memory use is about 850 MB.\n\nWhatsApp is a Mac Catalyst application, so a Darling build of January 2027 or later is needed. All names and messages in the screenshot were replaced before it was published.\n\nTested on Arch Linux, on X11 with software OpenGL.",
+	"darling": {
+		"ref": "b7067742f6"
+	},
+	"screenshots": [
+		"screenshot-0.png"
+	]
+}
