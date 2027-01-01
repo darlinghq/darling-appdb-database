@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "The SimTower demo plays nicely. I followed its whole tutorial: a lobby, several floors of offices, stairs, a restaurant and an elevator that I extended to a new floor. The tenants move in and ride the elevator, and the sound works. Saving is switched off in the demo itself.\n\nThe flaws are only cosmetic: the words in the message bar stand close together, the scroll bars and the alert buttons have a modern look, and one warning has an empty place where an icon belongs.\n\nTried on Arch Linux with both X11 and Wayland, with a Darling build from the end of December 2026 that had fixes which may not all be in the main version yet.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cc3f9dd634",
+		"modified": true
+	}
+}
