@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "A puzzle game with blocks. The title, the level selection and the first level work: I moved the cursor and pushed a block, with the keys and with a game controller. The text in the top row of the screen loses its upper edge. I did not finish a level or check the sound.\n\nPress Return to get to the level selection and the space bar to start. The arrow keys move the cursor; hold the space bar and press left or right to push a block. A game controller does the same with its stick and first button.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/PUZ.SYS16`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cf65fb0359",
+		"modified": true
+	}
+}
