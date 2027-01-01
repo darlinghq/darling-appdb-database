@@ -1,0 +1,12 @@
+{
+	"status": "silver",
+	"description": "Yoot Tower is well playable. I built a lobby, offices and an elevator, watched the first tenants move in while day turned to night, changed the rent, saved the tower and opened it again. The sample map opens as well, and the sound works.\n\nWhat you'll notice:\n- a thin orange square sometimes stays in the lower part of the tool window after a dialog closes\n- there are light grey stripes beside the New, Open and Quit buttons of the start screen\n- the letters of some texts are spaced unevenly, and buttons and scroll bars have a modern look\n- memory use grows a little with every tower you open, so quit and start again now and then if you open many\n\nI played the first game months only, not a big tower.\n\nTried on Arch Linux with both X11 and Wayland, with a Darling build from the end of December 2026 that had fixes which may not all be in the main version yet.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "cc3f9dd634",
+		"modified": true
+	}
+}
