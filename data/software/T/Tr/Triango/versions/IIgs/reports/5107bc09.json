@@ -1,0 +1,11 @@
+{
+	"status": "garbage",
+	"description": "The title screen appears with music playing, and then the game reports an error of the LineEdit tool and ends.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/TRIANGO.SYS16`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11, including darling pull requests #7281 to #7285 and #7306 to #7308.",
+	"screenshots": [
+		"screenshot-0.png"
+	],
+	"darling": {
+		"ref": "792810c9ca",
+		"modified": true
+	}
+}

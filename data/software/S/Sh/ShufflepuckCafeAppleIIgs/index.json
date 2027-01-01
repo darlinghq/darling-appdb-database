@@ -1,0 +1,13 @@
+{
+	"name": "Shufflepuck Cafe (Apple IIgs)",
+	"links": {
+		"product": "https://en.wikipedia.org/wiki/Shufflepuck_Caf%C3%A9"
+	},
+	"cpu": [
+		"65c816"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}

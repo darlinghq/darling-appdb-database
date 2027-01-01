@@ -1,0 +1,12 @@
+{
+	"status": "gold",
+	"description": "Two card games on one disk. Both start: the menus work, a new game deals the cards, and in Cribbage I put cards into the crib and came to the play. I did not play a whole game or check the sound. After the intro screen, press a key; each game then takes about half a minute before File > New Game.\n\nThe copy I tested is a cracked one.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/CRIBKING` (or `GIN.KING`)\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11, including darling pull requests #7281 to #7285 and #7306 to #7308.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png"
+	],
+	"darling": {
+		"ref": "792810c9ca",
+		"modified": true
+	}
+}

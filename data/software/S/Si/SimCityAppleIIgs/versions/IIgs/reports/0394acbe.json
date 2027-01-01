@@ -1,0 +1,9 @@
+{
+	"status": "garbage",
+	"description": "Nothing happens: no window appears, and the program ends without a message.\n\nTo run it, attach the disk image in Darling, copy the disk to a folder and start the program from the copy:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, `open ~/IIgs/<disk>/SIMCITY`\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [],
+	"darling": {
+		"ref": "792810c9ca",
+		"modified": true
+	}
+}
