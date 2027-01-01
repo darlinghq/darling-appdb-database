@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "GNU Coreutils 9.13 provides essential command-line file, directory, text, and system utilities. Successfully built and installed in Darling on x86_64 using Clang 23.1.8. Functional testing confirmed the operation of major utilities, including cp, mv, touch, rm, mkdir, chmod, ln, ls, sort, and checksum tools. Two targeted compatibility adaptations were required for timestamp handling and rename operations. Installed under /usr/local, with 100 executables, GNU Info documentation, and 119 manual pages. Full upstream test suite not performed.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
