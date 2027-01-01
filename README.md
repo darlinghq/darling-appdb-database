@@ -15,3 +15,8 @@ A report may name the Darling build it was tested with: `"darling": {"ref": "012
 A report may also describe how the app failed: `"failure": {"symbol": "_OBJC_CLASS_$_NSFoo", "framework": "AppKit", "signal": "SIGSEGV"}`. Give at least one of the three, in printable ASCII with no leading, trailing or repeated spaces: `symbol` as dyld prints it (up to 300 characters, no backticks), `framework` as a file name without a path (up to 100 characters), and `signal` as one of `SIGABRT`, `SIGBUS`, `SIGFPE`, `SIGILL`, `SIGKILL`, `SIGSEGV`, `SIGSYS`, `SIGTRAP`.
 
 All pull requests are checked by automated CI and merged once validated.
+
+## Broken Download Links
+
+A weekly workflow (`link-check`) checks every version's download URL and rewrites the tracking issue "Broken download links", commenting only when a link failed two runs in a row.
+Please fix or replace dead links with a pull request; the other sections (unreachable, cannot verify) need a look by hand before changing anything.
