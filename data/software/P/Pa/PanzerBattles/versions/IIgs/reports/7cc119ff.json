@@ -1,0 +1,13 @@
+{
+	"status": "gold",
+	"description": "A war game. It is playable: I loaded the Minsk scenario, started it, ended the orders of the first turn, clicked through the combat reports and reached the second turn. I did not play a whole game.\n\nTo start a game, choose Open in the File menu and pick a scenario, then choose Play in the Environ menu. The Game Preparation window has no button of its own for this.\n\nThe game sends sound (I measured the level; I did not listen to it). The map window sits under the menu bar and reaches past the bottom of the screen, as the program places it: the title of the panel next to the map is half hidden, and the horizontal scroll bar of the map shows only a few rows.\n\nIt comes on two disks. Attach both images in Darling, copy each disk to its own folder, and start the program with `LaunchIIgsApp` so that it finds the second disk:\n`hdiutil attach SomeDisk.2mg`, `ditto --rsrc --extattr /Volumes/<disk> ~/IIgs/<disk>`, and then `/System/Library/Frameworks/Carbon.framework/Versions/A/Support/LaunchIIgsApp --volume ~/IIgs/<first disk> --disk ~/IIgs/<second disk> ~/IIgs/<first disk>/PANZER.BATTLES`\n\nNeeds a Darling build of 2 January 2027 or newer.\n\nTested with Darling of 1 January 2027 on Debian 13, X11.",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png"
+	],
+	"darling": {
+		"ref": "cf65fb0359",
+		"modified": true
+	}
+}
