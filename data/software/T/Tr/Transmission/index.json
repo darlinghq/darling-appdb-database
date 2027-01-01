@@ -1,0 +1,13 @@
+{
+	"name": "Transmission",
+	"links": {
+		"product": "https://github.com/transmission/transmission/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"internet"
+	]
+}
