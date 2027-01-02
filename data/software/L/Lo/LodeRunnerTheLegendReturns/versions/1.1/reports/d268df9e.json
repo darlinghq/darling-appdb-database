@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Asks to insert the CD-ROM (when launched from its image)",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
