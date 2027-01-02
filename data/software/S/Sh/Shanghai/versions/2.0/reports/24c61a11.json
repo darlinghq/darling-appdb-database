@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "The splash image displays, but title music does not play, and game stays stuck on the title screen.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
