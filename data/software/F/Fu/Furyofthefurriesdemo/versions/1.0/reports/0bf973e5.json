@@ -1,0 +1,10 @@
+{
+	"status": "silver",
+	"description": "Text is missing on the Sound Options dialog (Also menu text in other option screens)\nThe rest works.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
