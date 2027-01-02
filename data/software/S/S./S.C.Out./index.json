@@ -1,0 +1,13 @@
+{
+	"name": "S.C. Out.",
+	"links": {
+		"product": "https://macintoshgarden.org/games/scout"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
