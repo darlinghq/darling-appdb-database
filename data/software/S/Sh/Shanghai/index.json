@@ -1,0 +1,13 @@
+{
+	"name": "Shanghai",
+	"links": {
+		"product": "https://macintoshgarden.org/games/shanghai"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
