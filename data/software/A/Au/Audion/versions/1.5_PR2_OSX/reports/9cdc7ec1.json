@@ -1,0 +1,13 @@
+{
+	"status": "silver",
+	"description": "Playing audio works.\nThere is no checkbox to enable/disable the equalizer. And the list of eq presets is empty. Pressing \"Reset\" redraws the contents, offset to the top-left by some pixels. Closing the equalizer doesn't work.\nThe info window is properly sized, but has some refresh issues.\n\n\nThe playlist window doesn't open.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
