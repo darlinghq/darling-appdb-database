@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "The splash screen is still drawn partially, and partially off-screen.\nDoing \"Get info\" now works without an error.\nDoing \"Get info\", then clicking in the top-right corner to close the window, acts as if the Apple menu was selected (see screenshot)\nTrying to close a resource editor does the same thing. Using File \u003e Close works.\nResizing a window to a size bigger than the virtual screen's size, parts of the window stay black (see screenshot)\nAfter resizing the window, when trying to close it, an error -192 happened, and the program hung.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
