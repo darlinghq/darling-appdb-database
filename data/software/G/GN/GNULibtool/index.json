@@ -1,0 +1,13 @@
+{
+	"name": "GNU Libtool",
+	"links": {
+		"product": "https://www.gnu.org/software/libtool/"
+	},
+	"cpu": [
+		"x86-64"
+	],
+	"free": true,
+	"categories": [
+		"developer-tools"
+	]
+}
