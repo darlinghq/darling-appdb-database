@@ -1,0 +1,10 @@
+{
+	"status": "bronze",
+	"description": "At launch, plays music without showing a window.\nThen (after a while) two windows are created, music is stopped, and the splash screens are drawn to one of the windows.\nThe other window stays black.\nIn game, sounds work, but not at the same time as music. Clicking on the menubar stops the music.\nDisabling and reeinabling music in the menu, the menubar was hung for more than 10 seconds.\nWhen the music is not playing, the game handles clicks quickly. If music is playing, clicking won't have an effect until the music stops.\n",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
