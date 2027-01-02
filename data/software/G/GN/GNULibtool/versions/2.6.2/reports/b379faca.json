@@ -1,0 +1,10 @@
+{
+	"status": "bronze",
+	"description": "GNU Libtool is a generic library support script that hides the complexity of using shared libraries behind a consistent, portable interface. It provides a unified way to build and manage shared libraries across different platforms. GNU Libtool also includes GNU libltdl, a library that provides a portable interface for loading dynamic modules at runtime.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "3447ff5ab"
+	}
+}
