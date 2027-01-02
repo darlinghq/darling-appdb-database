@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Start the demo, it plays with sound.\nAfter clicking, the demo stops. If a sound was playing, it keeps on playing until a new sound effect is played.",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
