@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "The games' accessory windows are not put in the right place, relative to the main window.\n\nIt is not always possible to put the game's windows in focus. They appear while alt-tabbing, but alt-tabbing to one of them doesn't put it in focus.\n\nIn the city view, selecting an item to build turns it black.\nIt is not possible to select another item than the settler.\n\nTicking / unticking options in the menu doesn't change their tick-box.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	]
+}
