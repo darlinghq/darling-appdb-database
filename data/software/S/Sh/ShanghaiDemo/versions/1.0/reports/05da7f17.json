@@ -1,0 +1,11 @@
+{
+	"status": "platinum",
+	"description": "Game runs and plays.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
