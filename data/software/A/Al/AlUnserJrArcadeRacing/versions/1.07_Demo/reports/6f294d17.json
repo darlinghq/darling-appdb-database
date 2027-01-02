@@ -1,0 +1,11 @@
+{
+	"status": "bronze",
+	"description": "Music plays.\nDisplays black with fading white pixels at the bottom. Later, moving the mouse uncovers parts of the display (that seems quite broken).\nA 3d scene of the race shows, but trying to screenshot it makes it end.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}

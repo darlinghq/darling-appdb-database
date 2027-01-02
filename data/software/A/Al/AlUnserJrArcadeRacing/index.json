@@ -1,0 +1,13 @@
+{
+	"name": "Al Unser Jr Arcade Racing",
+	"links": {
+		"product": "https://macintoshgarden.org/games/al-unser-jr-arcade-racing"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
