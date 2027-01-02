@@ -1,0 +1,13 @@
+{
+	"status": "silver",
+	"description": "Opens. \nThe eList Signup dialog has no OK button.\nThe Information screen is not properly lay out.\n\nThe parts of the player that are supposed to be invisible are black, and the top of the window is truncated.\nDragging the window to move it doesn't work very well.\nOn pressing play, a file picker appears after a long time, opening an mp3 works.\nThe mp3 plays, but the info window is not large enough to display its ID3. ^^\nOn the equalizer window, there appears to be an invisible checkbox. Dragging sliders doesn't work.\n\nPlaying a CD was not attempted.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg",
+		"screenshot-3.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
