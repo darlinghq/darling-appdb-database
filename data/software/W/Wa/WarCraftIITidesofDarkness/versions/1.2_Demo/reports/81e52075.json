@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Missing symbol:\n```\nLaunchCFMApp: ./Warcraft II Demo 1.2: imported symbol not found: symbol \"SRGetSpeechSource\" not found in \"SpeechRecognitionLib\" (class 2)\n```",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
