@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "Complains that it must be run from an HFS+ volume.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
