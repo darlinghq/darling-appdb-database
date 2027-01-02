@@ -1,0 +1,12 @@
+{
+	"status": "bronze",
+	"description": "Black and white version works (with screen set to 2 colors), but in the about screen, there's no text drawn.\nColor version displays a white screen (with the screen set to 256 colors) and doesn't go in-game.\n\nNote that both versions have the same creator code, so only one of them is shown in Darling's preferences.",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
