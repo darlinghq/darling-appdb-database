@@ -1,0 +1,13 @@
+{
+	"name": "Alias upFRONT",
+	"links": {
+		"product": "https://macintoshgarden.org/apps/alias-upfront-20"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"graphics"
+	]
+}
