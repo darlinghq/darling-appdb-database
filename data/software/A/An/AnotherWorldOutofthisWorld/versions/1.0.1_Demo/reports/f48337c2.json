@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Playing through the first two screens worked, with garbled audio. On transition to the third screen, \n```\nLaunchCFMApp: ./Out of this World™ Demo 1.0.1: the application took exception vector 11 at pc 0x00424d46 (CODE 2:0x1a2e), which nothing handles\n  instruction words before 0x00424d46: fffa 3d40 fff8 3d40 fff6 2f0c 0000 2f2e\n  instruction words at 0x00424d46: fffc a873 285f 4e5e 4e75 4ead 0182 4e75\n  D0-D7: 008473be 00000000 0000004f 00000000 00000000 00000000 00000003 00000000\n  A0-A7: 00645fd4 00527d2c 00423350 00000000 008473b6 00848578 00846f90 00846f76\n  stack at A7: 2008 0042 4d46 002c 0084 73b6 0000 0000 0000 2001 0084 0084 73b6 0084 6fd2 0042 4bd4 0000 0000 0000 0000 0000 0000 6748\n  trap LocalToGlobal from 0x004238c0 (CODE 2:0x05a8) (D0=0x00000128 A0=0x008472a6)\n  trap PtInRgn from 0x004238cc (CODE 2:0x05b4) (D0=0x00000128 A0=0x008472a6)\n  trap GetPort from 0x00424ce2 (CODE 2:0x19ca) (D0=0x0000000c A0=0x008472a6)\n  trap BeginUpdate from 0x00424cea (CODE 2:0x19d2) (D0=0x0000000c A0=0x008472a6)\n  trap Palette2CTab from 0x00428cb0 (CODE 5:0x2570) (D0=0x0000000c A0=0x008472a6)\n  trap AnimatePalette from 0x00428d10 (CODE 5:0x25d0) (D0=0x0000000c A0=0x008f66b4)\n  trap SetPort from 0x00424cf2 (CODE 2:0x19da) (D0=0x0000000c A0=0x00645fd4)\n  trap SetPort from 0x00425b06 (CODE 2:0x27ee) (D0=0x008473b6 A0=0x00645fd4)\n```",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
