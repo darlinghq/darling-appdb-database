@@ -1,0 +1,10 @@
+{
+	"status": "garbage",
+	"description": "The program says it's damaged and quits.",
+	"screenshots": [
+		"screenshot-0.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
