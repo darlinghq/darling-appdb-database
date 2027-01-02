@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Does not run:\n```\nLaunchCFMApp: ./Mouse Basics: the trap SoundDispatch is not served yet (pc 0x004275da)\n  instruction words before 0x004275da: 42a7 2f2e fff6 487a 0698 203c 0004 0004\n  instruction words at 0x004275da: a800 301f 3d40 fffa 4a40 6706 302e fffa\n  D0-D7: 00040004 00000000 00000004 00000000 00000000 00000000 00000000 00000001\n  A0-A7: 00421134 00427a86 00000000 00421128 004274c0 0061769a 00820ee8 00820ec8\n  stack at A7: 0042 75dc 0042 7c6a 0042 1134 0000 0000 6d35 6469 0000 0042 1134 0000 0000 0000 0082 0efe 0042 752c 0042 74c0 0000 0000\n  trap HUnlock from 0x00427172 (D0=0x00000000 A0=0x0042112c)\n  trap RecoverHandle from 0x004274f4 (D0=0x004274c0 A0=0x004274c0)\n  trap HLock from 0x00427a22 (D0=0x00000000 A0=0x00421130)\n  trap GetTrapAddress from 0x00427a58 (D0=0x0000a800 A0=0x00427520)\n  trap GetTrapAddress from 0x00427a46 (D0=0x0041a89f A0=0x0041067c)\n  trap SoundDispatch from 0x004275a0 (D0=0x00000004 A0=0x004107a2)\n  trap GetNamedResource from 0x004275ba (D0=0x00000000 A0=0x004107a2)\n  trap SoundDispatch from 0x004275da (D0=0x00040004 A0=0x00421134)\n```",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
