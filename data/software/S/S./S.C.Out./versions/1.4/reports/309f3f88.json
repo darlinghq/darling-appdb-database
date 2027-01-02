@@ -1,0 +1,12 @@
+{
+	"status": "garbage",
+	"description": "Takes a long time to load.\nGet info opens a blank window.\nStarting the game, colors are wrong, there is no mouse cursor, and clicking around does nothing.\n",
+	"screenshots": [
+		"screenshot-0.jpg",
+		"screenshot-1.jpg",
+		"screenshot-2.jpg"
+	],
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
