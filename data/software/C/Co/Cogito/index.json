@@ -1,0 +1,13 @@
+{
+	"name": "Cogito",
+	"links": {
+		"product": "https://macintoshgarden.org/games/cogito"
+	},
+	"cpu": [
+		"68k/ppc"
+	],
+	"free": false,
+	"categories": [
+		"games"
+	]
+}
