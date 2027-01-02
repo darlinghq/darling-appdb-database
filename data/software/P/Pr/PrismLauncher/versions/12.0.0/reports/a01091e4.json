@@ -1,0 +1,14 @@
+{
+	"status": "bronze",
+	"description": "Prism Launcher 12.0.0 now starts and its own screens work, where it used to crash right at launch. **I could not test signing in, downloading anything or playing Minecraft**: I ran it without network access and without an account. So this rating only covers the launcher itself, and it is on the careful side.\n\nWhat worked, on both X11 and Wayland: the first-start wizard, the main window, the menus, all the settings pages, the New Instance window and quitting with Cmd+Q. The wizard comes back on the \"Add Microsoft account\" page on each start while there is no account. On X11 I also imported an instance from a zip file I made by hand, wrote a note with umlauts in it and copied and pasted it, and quit with the window's close button.\n\nProblems:\n\n- **On Wayland, New Instance looks frozen when the version list cannot be fetched** (I saw this offline). The error message opens underneath the New Instance window, which then ignores clicks; only an empty grey strip sticks out above it. Click that strip to bring the message forward and press OK. A fix has been merged into Darling since this build.\n- On the second start the question \"Check for updates automatically?\" takes over the menu bar, which is cut off inside the small window, and the main window has no menu bar until you answer.\n- While the setup wizard is open, a bar with only \"Prism Launcher\" sits at the top of the screen.\n- On X11 the window that \"Edit\" opens for an instance came up partly below the bottom of my 900 pixel high screen.\n\nDownload the [macOS zip of 12.0.0](https://github.com/PrismLauncher/PrismLauncher/releases/download/12.0.0/PrismLauncher-macOS-12.0.0.zip), unpack it and start the app.\n\nTested with the Darling nightly of 2027-01-02 on Arch Linux, X11 (Xfwm) and Wayland (Sway).",
+	"screenshots": [
+		"screenshot-0.png",
+		"screenshot-1.png",
+		"screenshot-2.png",
+		"screenshot-3.png",
+		"screenshot-4.png"
+	],
+	"darling": {
+		"ref": "ff854fea79"
+	}
+}
