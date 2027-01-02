@@ -1,0 +1,7 @@
+{
+	"status": "garbage",
+	"description": "Displays an \"Unexpected internal error\" (CApplication.cp:1387) dialog, then another dialog offering to associate with file types, then segfaults.\n",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
