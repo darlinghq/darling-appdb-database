@@ -1,0 +1,7 @@
+{
+	"status": "bronze",
+	"description": "Doing an alt-tab while the about screen is open hides the main (root) window.",
+	"darling": {
+		"ref": "bc11abf3ad"
+	}
+}
